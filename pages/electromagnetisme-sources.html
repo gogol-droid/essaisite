@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' https://cdn.jsdelivr.net; connect-src 'self'; base-uri 'none'">
+    <meta name="site-index" content="false">
+    <title>Sources des champs &#233;lectromagn&#233;tiques — Toute la Physique</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] },
+        svg: { fontCache: 'global' }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel topic-page">
+        <p class="eyebrow">Sous-page 1</p>
+        <h1>Sources des champs &#233;lectromagn&#233;tiques</h1>
+        
+        <div class="topic-content"><h2>Sous-page 1 — Sources des champs &#233;lectromagn&#233;tiques</h2>
+<h3>1. Charges &#233;lectriques : la source du champ &#233;lectrique</h3>
+<p>La charge &#233;lectrique est &#224; l&#39;origine du champ &#233;lectrique. Une charge ponctuelle immobile $q$, plac&#233;e en un point, cr&#233;e dans le vide un champ &#233;lectrique de Coulomb :</p>
+<p>$$\vec E(\vec r)=\frac{q}{4\pi\varepsilon_0}\frac{\vec e_r}{r^2}$$</p>
+<p>o&#249; $\vec e_r$ est le vecteur unitaire orient&#233; de la charge vers le point d&#39;observation.</p>
+<p>Pour une distribution continue de charges, d&#233;crite par la densit&#233; volumique $\rho(\vec r\,')$, le champ devient la somme des contributions de toutes les charges :</p>
+<p>$$\vec E(\vec r)=\frac{1}{4\pi\varepsilon_0} \int \rho(\vec r\,') \frac{\vec r-\vec r\,'}{|\vec r-\vec r\,'|^3}\,dV'$$</p>
+<p>La densit&#233; de charge $\rho$ s&#39;exprime en coulombs par m&#232;tre cube ($\mathrm{C\,m^{-3}}$).</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro11.png" alt="Champ &#233;lectrique cr&#233;&#233; par une charge ponctuelle et principe de superposition." loading="lazy"><figcaption>Champ &#233;lectrique cr&#233;&#233; par une charge ponctuelle et principe de superposition.</figcaption></figure>
+<hr>
+<h3>2. Charges en mouvement : le courant &#233;lectrique</h3>
+<p>Lorsqu&#39;une charge se d&#233;place, son mouvement constitue un courant &#233;lectrique. &#192; l&#39;&#233;chelle macroscopique, on d&#233;crit ce mouvement par la densit&#233; de courant $\vec j$, exprim&#233;e en amp&#232;res par m&#232;tre carr&#233; $\mathrm{A\,m^{-2}}$.</p>
+<p>Pour un courant stationnaire, la loi de Biot-Savart permet de calculer le champ magn&#233;tique :</p>
+<p>$$\vec B(\vec r)=\frac{\mu_0}{4\pi} \int \vec j(\vec r\,')\times \frac{\vec r-\vec r\,'}{|\vec r-\vec r\,'|^3}\,dV'$$</p>
+<p>Dans le cas d&#39;un fil rectiligne infiniment long parcouru par un courant $I$, &#224; une distance $r$ du fil :</p>
+<p>$$B(r)=\frac{\mu_0 I}{2\pi r}$$</p>
+<p>Le champ magn&#233;tique s&#39;enroule autour du fil. Son sens est donn&#233; par la r&#232;gle de la main droite.</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro12.png" alt="Champ magn&#233;tique cr&#233;&#233; autour d&#39;un fil parcouru par un courant." loading="lazy"><figcaption>Champ magn&#233;tique cr&#233;&#233; autour d&#39;un fil parcouru par un courant.</figcaption></figure>
+<p>Le courant &#233;lectrique et le champ magn&#233;tique sont donc intimement li&#233;s. Mais cette relation ne se limite pas aux courants stationnaires : les charges en mouvement, m&#234;me lorsqu&#39;elles ne suivent pas un trajet ferm&#233;, produisent &#233;galement des champs &#233;lectromagn&#233;tiques.</p>
+<hr>
+<h3>3. Charges, courants et conservation de la charge &#233;lectrique</h3>
+<p>La charge &#233;lectrique ne peut ni appara&#238;tre ni dispara&#238;tre spontan&#233;ment. Elle se conserve.</p>
+<p>Cette conservation s&#39;exprime localement par l&#39;&#233;quation de continuit&#233; :</p>
+<p>$$\boxed{\frac{\partial \rho}{\partial t}+\vec\nabla\cdot\vec j=0}$$</p>
+<p>Elle signifie que si la charge contenue dans une r&#233;gion diminue, c&#39;est n&#233;cessairement parce qu&#39;un courant net sort de cette r&#233;gion ; si elle augmente, un courant net y entre.</p>
+<p>Cette relation est coh&#233;rente avec les &#233;quations de Maxwell : en prenant la divergence de l&#39;&#233;quation d&#39;Amp&#232;re-Maxwell et en utilisant la loi de Gauss, on retrouve pr&#233;cis&#233;ment l&#39;&#233;quation de continuit&#233;.</p>
+<p>La conservation de la charge n&#39;est donc pas une r&#232;gle ajout&#233;e arbitrairement &#224; l&#39;&#233;lectromagn&#233;tisme : elle est directement li&#233;e &#224; la structure de ses &#233;quations.</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro13.png" alt="Bilan local de charge et &#233;quation de continuit&#233;." loading="lazy"><figcaption>Bilan local de charge et &#233;quation de continuit&#233;.</figcaption></figure>
+<hr>
+<h3>4. Le champ d&#39;une charge en mouvement uniforme</h3>
+<p>Une charge &#233;lectrique en mouvement uniforme ne rayonne pas : elle n&#39;est pas acc&#233;l&#233;r&#233;e. Pourtant, son champ &#233;lectrique diff&#232;re de celui d&#39;une charge immobile.</p>
+<p>Le champ n&#39;est plus isotrope. Il est renforc&#233; dans les directions transversales au mouvement et diminu&#233; dans la direction du mouvement.</p>
+<p>Pour une charge se d&#233;pla&#231;ant &#224; vitesse constante $v$, le champ &#233;lectrique observ&#233; dans le r&#233;f&#233;rentiel du laboratoire peut s&#39;&#233;crire :</p>
+<p>$$\boxed{ \vec E(\vec r,t)= \frac{q}{4\pi\varepsilon_0} \frac{1-\beta^2} {(1-\beta^2\sin^2\theta)^{3/2}} \frac{\vec e_r}{r^2} }$$</p>
+<p>avec :</p>
+<ul>
+<li>$\beta=v/c$ ;</li>
+<li>$\theta$, l&#39;angle entre la vitesse de la charge et la direction charge-observateur ;</li>
+<li>$r$, la distance entre la position instantan&#233;e de la charge et l&#39;observateur ;</li>
+<li>$\vec e_r$, le vecteur unitaire orient&#233; de la position instantan&#233;e de la charge vers l&#39;observateur.</li>
+</ul>
+<p>Lorsque $v=0$, on retrouve le champ de Coulomb.</p>
+<p>Lorsque $v$ approche $c$, le champ se concentre de plus en plus dans les directions perpendiculaires au mouvement. Il devient fortement comprim&#233; dans un plan transverse.</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro14.png" alt="D&#233;formation transverse du champ d&#39;une charge en mouvement uniforme." loading="lazy"><figcaption>D&#233;formation transverse du champ d&#39;une charge en mouvement uniforme.</figcaption></figure>
+<p>Le champ magn&#233;tique associ&#233; &#224; cette charge en mouvement uniforme est :</p>
+<p>$$\boxed{\vec B=\frac{1}{c^2}\vec v\times\vec E}$$</p>
+<p>Cette relation illustre le lien entre champs &#233;lectrique et magn&#233;tique : le mouvement d&#39;une charge &#233;lectrique est associ&#233; &#224; l&#39;apparition d&#39;un champ magn&#233;tique.</p>
+<hr>
+<h3>5. Une charge acc&#233;l&#233;r&#233;e : le rayonnement &#233;lectromagn&#233;tique</h3>
+<p>Lorsqu&#39;une charge est acc&#233;l&#233;r&#233;e, son champ &#233;lectromagn&#233;tique &#233;volue. Les modifications du champ ne se transmettent pas instantan&#233;ment : elles se propagent &#224; la vitesse de la lumi&#232;re.</p>
+<p>Une charge acc&#233;l&#233;r&#233;e peut ainsi &#233;mettre un rayonnement &#233;lectromagn&#233;tique qui transporte de l&#39;&#233;nergie &#224; distance.</p>
+<p>&#192; grande distance de la charge, le champ radiatif d&#233;cro&#238;t en $1/r$, contrairement au champ &#233;lectrostatique ou au champ associ&#233; au mouvement uniforme, qui d&#233;croissent en $1/r^2$.</p>
+<p>Pour une charge ponctuelle, le champ radiatif lointain peut s&#39;&#233;crire :</p>
+<p>$$\boxed{ \vec E_{\mathrm{rad}}= \frac{q}{4\pi\varepsilon_0 c^2 r} \left[\vec e_r\times(\vec e_r\times\vec a)\right]_{\mathrm{ret}} }$$</p>
+<p>o&#249; $\vec a$ est l&#39;acc&#233;l&#233;ration de la charge &#233;valu&#233;e au temps retard&#233;, et $\vec e_r$ la direction charge-observateur.</p>
+<p>Le rayonnement est transverse : seule la composante de l&#39;acc&#233;l&#233;ration perpendiculaire &#224; la direction d&#39;observation contribue au champ radiatif lointain.</p>
+<p>Le champ magn&#233;tique radiatif est alors :</p>
+<p>$$\boxed{\vec B_{\mathrm{rad}}=\frac{1}{c}\vec e_r\times\vec E_{\mathrm{rad}}}$$</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro15.png" alt="Rayonnement &#233;lectromagn&#233;tique produit par une charge acc&#233;l&#233;r&#233;e." loading="lazy"><figcaption>Rayonnement &#233;lectromagn&#233;tique produit par une charge acc&#233;l&#233;r&#233;e.</figcaption></figure>
+<hr>
+<h3>6. La formule de Heaviside-Feynman</h3>
+<p>La formule de Heaviside-Feynman est une expression particuli&#232;rement &#233;l&#233;gante du champ &#233;lectrique cr&#233;&#233; par une charge ponctuelle en mouvement quelconque. Elle permet de r&#233;unir dans une m&#234;me formule le champ de type Coulomb, les effets li&#233;s &#224; l&#39;&#233;volution du mouvement et le rayonnement.</p>
+<p>On choisit ici $\vec e_{r'}$ orient&#233; de la charge vers l&#39;observateur. Toutes les grandeurs sont &#233;valu&#233;es au temps retard&#233; $t_r$, d&#233;fini implicitement par :</p>
+<p>$$\boxed{t_r=t-\frac{r'(t_r)}{c}}$$</p>
+<p>La formule s&#39;&#233;crit :</p>
+<p>$$\boxed{ \vec E(\vec r,t)=\frac{q}{4\pi\varepsilon_0} \left[ \frac{\vec e_{r'}}{r'^2} +\frac{r'}{c}\frac{d}{dt_r} \left(\frac{\vec e_{r'}}{r'^2}\right) +\frac{1}{c^2}\frac{d^2\vec e_{r'}}{dt_r^2} \right]_{\mathrm{ret}} }$$</p>
+<p>Les d&#233;riv&#233;es sont prises par rapport au temps retard&#233; $t_r$, tandis que les crochets indiquent que toutes les grandeurs sont &#233;valu&#233;es &#224; ce temps. Cette distinction est importante : le temps retard&#233; d&#233;pend lui-m&#234;me de la position de la charge et de celle de l&#39;observateur.</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro16.png" alt="Temps retard&#233; et g&#233;om&#233;trie de la formule de Heaviside-Feynman." loading="lazy"><figcaption>Temps retard&#233; et g&#233;om&#233;trie de la formule de Heaviside-Feynman.</figcaption></figure>
+<p>On peut lire la formule comme une somme de trois contributions :</p>
+<h4>Premier terme : le champ de type Coulomb</h4>
+<p>$$\frac{\vec e_{r'}}{r'^2}$$</p>
+<p>Il rappelle le champ d&#39;une charge ponctuelle, mais &#233;valu&#233; &#224; la position et au temps retard&#233;s de la charge.</p>
+<h4>Deuxi&#232;me terme : &#233;volution du champ et retard</h4>
+<p>$$\frac{r'}{c}\frac{d}{dt_r} \left(\frac{\vec e_{r'}}{r'^2}\right)$$</p>
+<p>Ce terme tient compte de l&#39;&#233;volution de la direction et de la distance entre la charge et l&#39;observateur, ainsi que du retard de propagation. Il ne faut pas l&#39;interpr&#233;ter comme une simple correction ind&#233;pendante : il participe avec les autres termes au champ exact.</p>
+<h4>Troisi&#232;me terme : variation de la direction</h4>
+<p>$$\frac{1}{c^2}\frac{d^2\vec e_{r'}}{dt_r^2}$$</p>
+<p>Ce terme fait appara&#238;tre directement les variations de la direction charge-observateur. Il joue un r&#244;le essentiel dans l&#39;apparition du rayonnement, mais ne constitue pas, &#224; lui seul et dans tous les cas, le champ radiatif : c&#39;est la d&#233;composition du champ total, notamment &#224; grande distance, qui permet d&#39;isoler rigoureusement le rayonnement.</p>
+<p>La formule est exacte pour le mouvement arbitraire d&#39;une charge ponctuelle. Elle est &#233;quivalente &#224; une &#233;criture des champs de Li&#233;nard-Wiechert, mais sous une forme particuli&#232;rement intuitive.</p>
+<p>Le champ magn&#233;tique associ&#233; s&#39;&#233;crit simplement :</p>
+<p>$$\boxed{\vec B=\frac{1}{c}\vec e_{r'}\times\vec E}$$</p>
+<p>avec la convention de direction adopt&#233;e ici.</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro17.png" alt="Champ magn&#233;tique associ&#233; au champ &#233;lectrique d&#39;une charge en mouvement." loading="lazy"><figcaption>Champ magn&#233;tique associ&#233; au champ &#233;lectrique d&#39;une charge en mouvement.</figcaption></figure>
+<hr>
+<h3>7. Ce qu&#39;il faut retenir</h3>
+<ul>
+<li>Les charges &#233;lectriques sont les sources du champ &#233;lectrique.</li>
+<li>Les charges en mouvement constituent des courants et sont associ&#233;es &#224; des champs magn&#233;tiques.</li>
+<li>La charge &#233;lectrique est conserv&#233;e : cette conservation est exprim&#233;e par l&#39;&#233;quation de continuit&#233;.</li>
+<li>Une charge en mouvement uniforme poss&#232;de un champ anisotrope, mais ne rayonne pas.</li>
+<li>Une charge acc&#233;l&#233;r&#233;e peut &#233;mettre un rayonnement &#233;lectromagn&#233;tique.</li>
+<li>Les champs se propagent &#224; vitesse finie : les champs observ&#233;s d&#233;pendent de l&#39;&#233;tat pass&#233; de la charge, au temps retard&#233;.</li>
+<li>La formule de Heaviside-Feynman rassemble ces ph&#233;nom&#232;nes dans une expression unique du champ &#233;lectrique d&#39;une charge en mouvement quelconque.</li>
+</ul>
+<p>La formule de Heaviside-Feynman constitue une remarquable synth&#232;se : le champ &#233;lectromagn&#233;tique d&#39;une charge n&#39;est pas seulement li&#233; &#224; sa position, mais &#224; l&#39;histoire de son mouvement, transmise &#224; l&#39;observateur avec un retard correspondant &#224; la vitesse de la lumi&#232;re.</p></div>
+        <p><a href="electromagnetisme.html">← Retour à &#201;lectromagn&#233;tisme</a></p>
+      </section>
+    </main>
+  </body>
+</html>

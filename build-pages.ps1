@@ -10,6 +10,8 @@ $pages = @(
   @{ Page = "thermodynamique-statistique-exemples-potentiel.html"; Title = "Potentiel chimique et équilibre thermodynamique"; Text = "ThermoStat_potentielchimique.md"; Parent = "thermodynamique-statistique.html"; ParentTitle = "Thermodynamique statistique"; Index = $false; Eyebrow = "Approfondissement" },
   @{ Page = "mecanique-quantique.html"; Title = "Mécanique quantique"; Text = "MecaniqueQuantique.md"; Photo = "illustMecaQ.png"; Width = 1125; Height = 630 },
   @{ Page = "electromagnetisme.html"; Title = "Électromagnétisme"; Text = "Electromag.md"; Photo = "illustElectromag.png"; Width = 818; Height = 630 },
+  @{ Page = "electromagnetisme-sources.html"; Title = "Sources des champs électromagnétiques"; Text = "sources_champs_electromagnetiques.md"; Parent = "electromagnetisme.html"; ParentTitle = "Électromagnétisme"; Index = $false; Eyebrow = "Sous-page 1" },
+  @{ Page = "electromagnetisme-matiere.html"; Title = "Le champ électromagnétique et la matière"; Text = "champ_electromagnetique_matiere.md"; Parent = "electromagnetisme.html"; ParentTitle = "Électromagnétisme"; Index = $false; Eyebrow = "Sous-page 2" },
   @{ Page = "relativite-restreinte.html"; Title = "Relativité restreinte"; Text = "Relativite.md"; Photo = "illustRelatRest.png"; Width = 832; Height = 682 },
   @{ Page = "relativite-generale.html"; Title = "Relativité générale"; Text = "RelativiteGen.md"; Photo = "IllustRelatGen.png"; Width = 700; Height = 487 },
   @{ Page = "optique.html"; Title = "Optique"; Text = "Optique.md"; Photo = "illustOptic.png"; Width = 4032; Height = 3024 },
@@ -20,7 +22,7 @@ $pages = @(
 function Convert-Paragraph([string]$text) {
   # 1. On protège les formules LaTeX avant tout encodage
   $latexBlocks = [Collections.Generic.List[string]]::new()
-  $protected = [Regex]::Replace($text, '\$\$.+?\$\$|\$.+?\$', {
+  $protected = [Regex]::Replace($text, '(?s:\$\$.*?\$\$|\\\[.*?\\\]|\$.*?\$|\\\(.*?\\\))', {
     param($m)
     $formula = [Regex]::Replace($m.Value, '\\\\', '\')
     $latexBlocks.Add($formula)
@@ -80,7 +82,7 @@ function Convert-Markdown([string]$content) {
   $result = [Collections.Generic.List[string]]::new()
   $paragraph = [Collections.Generic.List[string]]::new()
   $listItems = [Collections.Generic.List[string]]::new()
-  $content = [Regex]::Replace($content, '\\([#*_{}\[\]().])', {
+  $content = [Regex]::Replace($content, '\\([#*_{}])', {
     param($m)
     $m.Groups[1].Value
   })
@@ -144,6 +146,13 @@ function Convert-Markdown([string]$content) {
       $lineIndex--
       $tableHtml.Add('</tbody></table></div>')
       $result.Add(($tableHtml -join "`n"))
+      continue
+    }
+
+    if ($line -match '^\s*(?:-{3,}|\*{3,}|_{3,})\s*$') {
+      Write-List
+      Write-Paragraph
+      $result.Add("<hr>")
       continue
     }
 
