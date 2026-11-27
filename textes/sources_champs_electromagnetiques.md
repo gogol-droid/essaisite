@@ -1,6 +1,6 @@
-# Sous-page 1 — Sources des champs électromagnétiques
+# d'où vient le champ électromagnétique?
 
-## 1. Charges électriques : la source du champ électrique
+## 1. Charges électriques
 
 La charge électrique est à l'origine du champ électrique. Une charge ponctuelle immobile $q$, placée en un point, crée dans le vide un champ électrique de Coulomb :
 

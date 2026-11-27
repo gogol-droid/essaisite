@@ -1,4 +1,4 @@
-# Sous-page 2 — Le champ électromagnétique et la matière
+# Interactions matière et rayonnement
 
 Les champs électromagnétiques ne sont pas seulement produits par les charges électriques : ils agissent sur elles et modifient le comportement de la matière.
 
