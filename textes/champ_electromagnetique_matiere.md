@@ -44,7 +44,8 @@ $$
 
 Un champ magnétique seul peut modifier la direction du mouvement, mais pas la valeur de la vitesse ni l'énergie cinétique d'une particule.
 
-Schéma à ajouter : force électrique et force magnétique sur une particule chargée, avec v, E, B et F.
+![action du champ magnéque sur une charge.](../photos/ShemaSousPageElectro22.png)
+
 ---
 
 ## 2. Le mouvement des charges dans les champs
@@ -67,7 +68,8 @@ Une particule positive accélère dans le sens de $\vec E$ ; une particule néga
 
 Le champ électrique peut ainsi accélérer des particules, comme dans les tubes électroniques, les accélérateurs ou certains dispositifs de spectrométrie.
 
-Schéma à ajouter : trajectoire d'une charge positive et d'une charge négative dans un champ électrique uniforme.
+![action du champ electrique sur une charge.](../photos/ShemaSousPageElectro21.png)
+
 ### 2.2 Une charge dans un champ magnétique uniforme
 
 Dans un champ magnétique uniforme, avec $\vec E=\vec 0$, le mouvement vérifie :
@@ -86,9 +88,6 @@ $$
 
 Si la vitesse possède aussi une composante parallèle à $\vec B$, cette composante reste constante tandis que la composante perpendiculaire décrit un cercle : la trajectoire est alors hélicoïdale.
 
-Schéma à ajouter : trajectoire circulaire puis hélicoïdale d'une particule dans un champ magnétique uniforme.
-Ces mouvements sont utilisés notamment pour guider, sélectionner ou confiner des particules chargées.
-
 ### 2.3 Champs électrique et magnétique combinés
 
 Lorsque les deux champs sont présents, leurs actions peuvent se compenser ou se combiner. Un exemple important est celui du sélecteur de vitesse : dans une configuration où les champs sont perpendiculaires et où la particule traverse la région sans déviation, les forces électrique et magnétique se compensent.
@@ -103,7 +102,6 @@ $$
 \boxed{v=\frac{E}{B}}
 $$
 
-Schéma à ajouter : sélecteur de vitesse avec E et B perpendiculaires, forces opposées sur une particule.
 ---
 
 ## 3. Induction électromagnétique
@@ -127,6 +125,7 @@ Le signe moins est associé à la loi de Lenz : les effets du courant induit s'o
 Une variation du flux peut être obtenue en modifiant le champ magnétique, la surface du circuit, ou l'orientation de cette surface par rapport au champ.
 
 Schéma à ajouter : aimant déplacé vers une bobine, variation du flux et courant induit dont le sens s'oppose à la variation.
+
 ### 3.1 La force électromotrice induite
 
 Dans un circuit conducteur fermé, le champ électrique induit peut mettre les charges en mouvement et produire un courant. La force électromotrice induite (f.e.m.) est :
@@ -166,6 +165,7 @@ $$
 Le potentiel électrique est alors uniforme dans le conducteur. Un excès ou un défaut de charge se place sur sa surface, dans le cas idéal de l'équilibre électrostatique.
 
 Schéma à ajouter : conducteur à l'équilibre, charges sur la surface et champ électrique nul à l'intérieur.
+
 ### 4.2 Un conducteur parcouru par un courant
 
 Lorsqu'un champ électrique est appliqué à un conducteur, les charges mobiles acquièrent une vitesse moyenne de dérive. Les collisions avec le réseau et les défauts du matériau limitent cette vitesse : le courant n'augmente donc pas indéfiniment.
@@ -192,7 +192,6 @@ $$
 
 Pour un conducteur ohmique, $p=\sigma E^2$ : c'est l'effet Joule.
 
-Schéma à ajouter : réseau métallique simplifié, électrons de conduction, dérive sous champ et collisions.
 ---
 
 ## 5. Les diélectriques
@@ -205,7 +204,6 @@ Cette polarisation peut provenir :
 - de l'orientation de dipôles moléculaires déjà présents ;
 - de déplacements de charges à l'échelle microscopique dans certains matériaux.
 
-Schéma à ajouter : dipôles microscopiques désordonnés sans champ puis partiellement alignés sous l'effet d'un champ électrique.
 ### 5.1 Polarisation électrique
 
 On décrit la polarisation macroscopique par le vecteur $\vec P$, défini comme le moment dipolaire électrique par unité de volume.
@@ -237,7 +235,6 @@ $$
 
 La permittivité décrit la réponse du matériau au champ électrique. Elle intervient notamment dans la capacité des condensateurs et dans la propagation des champs électromagnétiques dans les milieux matériels.
 
-Schéma à ajouter : condensateur avec et sans diélectrique, polarisation du matériau et modification du champ.
 ---
 
 ## 6. Magnétisation de la matière
@@ -246,7 +243,6 @@ La matière peut également répondre à un champ magnétique. À l'échelle mic
 
 Sous l'action d'un champ magnétique, ces moments peuvent s'organiser ou se modifier. On décrit cette réponse macroscopique par le vecteur aimantation $\vec M$, qui représente le moment magnétique par unité de volume.
 
-Schéma à ajouter : moments magnétiques microscopiques désordonnés puis partiellement orientés sous un champ.
 Dans un matériau magnétique simple et linéaire, on peut écrire :
 
 $$

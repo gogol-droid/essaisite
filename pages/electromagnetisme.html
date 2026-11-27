@@ -50,7 +50,7 @@
 <li>Di&#233;lectriques</li>
 <li>Polarisation et magn&#233;tisation de la mati&#232;re</li>
 </ul>
-<h2>1. Bref historique : comment Maxwell a-t-il eu cette id&#233;e ?</h2>
+<h3>1. Bref historique : comment Maxwell a-t-il eu cette id&#233;e ?</h3>
 <h3>1.1 Avant Maxwell : deux ph&#233;nom&#232;nes apparemment distincts</h3>
 <p>Pendant longtemps, l&#39;&#233;lectricit&#233; et le magn&#233;tisme furent &#233;tudi&#233;s comme deux domaines s&#233;par&#233;s.</p>
 <p>L&#39;&#233;lectricit&#233; &#233;tait associ&#233;e notamment :</p>
@@ -113,7 +113,7 @@
 <p>Il en tire une conclusion extraordinaire : <strong>la lumi&#232;re est une onde &#233;lectromagn&#233;tique.</strong></p>
 <p>Cette conclusion sera confirm&#233;e exp&#233;rimentalement par Heinrich Hertz dans les ann&#233;es 1880, lorsqu&#39;il produit et d&#233;tecte des ondes &#233;lectromagn&#233;tiques.</p>
 <p>La formulation moderne des &#233;quations de Maxwell est plus compacte que celle de Maxwell lui-m&#234;me, qui utilisait un formalisme math&#233;matique diff&#233;rent et davantage de composantes. La pr&#233;sentation en quatre &#233;quations vectorielles est celle que nous utilisons aujourd&#39;hui.</p>
-<h2>2. Les champs &#233;lectrique et magn&#233;tique</h2>
+<h3>2. Les champs &#233;lectrique et magn&#233;tique</h3>
 <p>Avant d&#39;&#233;crire les &#233;quations, il faut pr&#233;ciser les objets qu&#39;elles d&#233;crivent.</p>
 <h3>2.1 Le champ &#233;lectrique** $\vec E$</h3>
 <p>Le champ &#233;lectrique est un champ vectoriel.</p>
@@ -128,7 +128,7 @@
 <h3>2.3 Le champ &#233;lectromagn&#233;tique</h3>
 <p>Nous pouvons d&#233;sormais consid&#233;rer que l&#39;&#233;tat &#233;lectromagn&#233;tique de l&#39;espace est d&#233;crit par deux champs : $$\boxed{\vec E(\vec r,t)\quad\text{et}\quad \vec B(\vec r,t)}$$ Ils sont g&#233;n&#233;ralement d&#233;pendants de la position et du temps.</p>
 <p>La th&#233;orie de Maxwell d&#233;crit les relations entre ces deux champs, leurs sources et leur &#233;volution.</p>
-<h2>3. Les quatre &#233;quations de Maxwell</h2>
+<h3>3. Les quatre &#233;quations de Maxwell</h3>
 <p>Nous allons utiliser la formulation diff&#233;rentielle, particuli&#232;rement adapt&#233;e pour comprendre les propri&#233;t&#233;s locales des champs.</p>
 <p>Dans cette premi&#232;re pr&#233;sentation, les &#233;quations sont &#233;crites en unit&#233;s SI, pour des charges et des courants plac&#233;s dans le vide. Nous conservons les champs $\vec E$ et $\vec B$ : les effets de la mati&#232;re seront d&#233;crits directement dans la sous-page qui leur sera consacr&#233;e, sans introduire $\vec D$ ni $\vec H$.</p>
 <p>On utilise les constantes : $$\varepsilon_0 \qquad \mu_0$$ qui sont respectivement la permittivit&#233; &#233;lectrique et la perm&#233;abilit&#233; magn&#233;tique du vide.</p>
@@ -174,7 +174,7 @@
 <h3>3.5 R&#233;sum&#233; des quatre &#233;quations</h3>
 <h3>Les &#233;quations de Maxwell</h3>
 <p>$$\boxed{\vec\nabla\cdot\vec E=\frac{\rho}{\varepsilon_0}}$$ $$\boxed{\vec\nabla\cdot\vec B=0}$$ $$\boxed{\vec\nabla\times\vec E=-\frac{\partial\vec B}{\partial t}}$$ $$\boxed{\vec\nabla\times\vec B=\mu_0\vec j+\mu_0\varepsilon_0\frac{\partial\vec E}{\partial t}}$$ Ces quatre &#233;quations constituent le cœur de l&#39;&#233;lectromagn&#233;tisme classique. Avec la loi de force de Lorentz, elles permettent de d&#233;crire les champs et leur action sur les charges.</p>
-<h2>4. Les cons&#233;quences fondamentales des &#233;quations de Maxwell</h2>
+<h3>4. Les cons&#233;quences fondamentales des &#233;quations de Maxwell</h3>
 <p>Ces &#233;quations ne sont pas seulement des lois qui relient des champs. Elles imposent &#224; ces champs des propri&#233;t&#233;s g&#233;om&#233;triques et dynamiques tr&#232;s profondes.</p>
 <p>Nous allons en tirer trois cons&#233;quences essentielles.</p>
 <h3>4.1 Le champ magn&#233;tique poss&#232;de un potentiel vectoriel</h3>
@@ -195,9 +195,9 @@
 <p>Dans le cas &#233;lectrostatique, lorsque les champs ne d&#233;pendent pas du temps, nous retrouvons simplement : $$\boxed{\vec E=-\vec\nabla\varphi}$$ Mais dans le cas g&#233;n&#233;ral, le potentiel vectoriel intervient aussi dans le champ &#233;lectrique.</p>
 <p>C&#39;est une &#233;tape conceptuelle majeure : les deux champs E et B peuvent &#234;tre d&#233;crits &#224; partir de deux potentiels, un scalaire et un vectoriel.</p>
 <h3>4.3 La libert&#233; de jauge</h3>
-<p>Nous avons vu que : $$\vec B=\vec\nabla\times\vec A$$ et : $$\vec E=-\vec\nabla\varphi- \frac{\partial\vec A}{\partial t}$$ Consid&#233;rons la transformation : $$\boxed{\vec A'=\vec A+\vec\nabla\chi}$$ Pour que le champ &#233;lectrique reste &#233;galement inchang&#233;, il suffit de transformer le potentiel scalaire selon : $$\boxed{\varphi'=\varphi-\frac{\partial\chi}{\partial t}}$$ V&#233;rifions : $$\begin{aligned} \vec E' &=-\vec\nabla\varphi' -\frac{\partial\vec A'}{\partial t}\[4pt] &=-\vec\nabla \left(\varphi-\frac{\partial\chi}{\partial t}\right) -\frac{\partial}{\partial t} \left(\vec A+\vec\nabla\chi\right) \end{aligned}$$ Les termes en $\chi$ s&#39;annulent et nous retrouvons : $$\boxed{\vec E'=\vec E}$$ De m&#234;me : $$\boxed{\vec B'=\vec B}$$ Les potentiels peuvent donc &#234;tre modifi&#233;s sans modifier les champs &#233;lectromagn&#233;tiques.</p>
+<p>Nous avons vu que : $$\vec B=\vec\nabla\times\vec A$$ et : $$\vec E=-\vec\nabla\varphi- \frac{\partial\vec A}{\partial t}$$ Consid&#233;rons la transformation : $$\boxed{\vec A'=\vec A+\vec\nabla\chi}$$ Pour que le champ &#233;lectrique reste &#233;galement inchang&#233;, il suffit de transformer le potentiel scalaire selon : $$\boxed{\varphi'=\varphi-\frac{\partial\chi}{\partial t}}$$ V&#233;rifions : $$\begin{aligned} \vec E' &=-\vec\nabla\varphi' -\frac{\partial\vec A'}{\partial t}\ &=-\vec\nabla \left(\varphi-\frac{\partial\chi}{\partial t}\right) -\frac{\partial}{\partial t} \left(\vec A+\vec\nabla\chi\right) \end{aligned}$$ Les termes en $\chi$ s&#39;annulent et nous retrouvons : $$\boxed{\vec E'=\vec E}$$ De m&#234;me : $$\boxed{\vec B'=\vec B}$$ Les potentiels peuvent donc &#234;tre modifi&#233;s sans modifier les champs &#233;lectromagn&#233;tiques.</p>
 <p>Ce n&#39;est pas simplement une commodit&#233; math&#233;matique. La libert&#233; de jauge deviendra une notion centrale dans les formulations modernes de la physique, notamment dans la th&#233;orie quantique des champs.</p>
-<h2>5. Maxwell pr&#233;dit la propagation des champs &#233;lectromagn&#233;tiques</h2>
+<h3>5. Maxwell pr&#233;dit la propagation des champs &#233;lectromagn&#233;tiques</h3>
 <p>C&#39;est probablement la cons&#233;quence la plus spectaculaire de ses &#233;quations.</p>
 <p>Nous allons nous placer dans une r&#233;gion de l&#39;espace d&#233;pourvue de charges et de courants.</p>
 <p>Nous avons donc : $$\rho=0,\qquad \vec j=\vec 0$$ Les &#233;quations de Maxwell deviennent : $$\vec\nabla\cdot\vec E=0$$ $$\vec\nabla\cdot\vec B=0$$ $$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$ $$\vec\nabla\times\vec B =\mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$ Regardons ce que cela implique.</p>
@@ -222,7 +222,7 @@
 <p>Les trois directions sont perpendiculaires : $$\boxed{\vec E\perp\vec B\perp\vec k}$$ o&#249; $\vec k$ repr&#233;sente le vecteur d&#39;onde, donc la direction de propagation.</p>
 <p>Les amplitudes des deux champs sont li&#233;es par : $$\boxed{B_0=\frac{E_0}{c}}$$ Une onde &#233;lectromagn&#233;tique dans le vide est donc une perturbation transverse associant un champ &#233;lectrique et un champ magn&#233;tique oscillant, li&#233;s entre eux et se propageant &#224; la vitesse $c$.</p>
 <p>Cette description est celle d&#39;une onde &#233;lectromagn&#233;tique plane dans le vide. Dans les situations g&#233;n&#233;rales, les champs peuvent avoir des g&#233;om&#233;tries et des structures plus complexes.</p>
-<h2>6. Les champs &#233;lectromagn&#233;tiques transportent de l&#39;&#233;nergie</h2>
+<h3>6. Les champs &#233;lectromagn&#233;tiques transportent de l&#39;&#233;nergie</h3>
 <p>Les champs &#233;lectromagn&#233;tiques ne sont pas simplement un moyen de d&#233;crire les forces.</p>
 <p>Ils peuvent transporter de l&#39;&#233;nergie d&#39;une r&#233;gion de l&#39;espace vers une autre.</p>
 <p>Dans le vide, la densit&#233; d&#39;&#233;nergie &#233;lectromagn&#233;tique est : $$\boxed{ u=\frac{\varepsilon_0 E^2}{2} +\frac{B^2}{2\mu_0} }$$ Le premier terme correspond &#224; l&#39;&#233;nergie &#233;lectrique, le second &#224; l&#39;&#233;nergie magn&#233;tique.</p>
@@ -235,23 +235,23 @@
 <li>aux micro-ondes de transporter de l&#39;&#233;nergie ;</li>
 <li>aux lasers de concentrer l&#39;&#233;nergie lumineuse dans un faisceau.</li>
 </ul>
-<h2>7. Ce que nous avons r&#233;ellement d&#233;couvert</h2>
+<h3>7. Ce que nous avons r&#233;ellement d&#233;couvert</h3>
 <p>Reprenons le fil logique de cette premi&#232;re page.</p>
 <h3>La logique de Maxwell</h3>
-<p>1. Les champs poss&#232;dent une structure spatiale.</p>
+<p>1: Les champs poss&#232;dent une structure spatiale.</p>
 <p>Leurs divergences et leurs rotations sont li&#233;es aux sources et &#224; leur &#233;volution.</p>
-<p>2. Le champ &#233;lectrique et le champ magn&#233;tique sont coupl&#233;s.</p>
+<p>2: Le champ &#233;lectrique et le champ magn&#233;tique sont coupl&#233;s.</p>
 <p>Un champ magn&#233;tique variable produit un champ &#233;lectrique. Un champ &#233;lectrique variable contribue &#224; produire un champ magn&#233;tique.</p>
-<p>3. Les champs peuvent se propager.</p>
+<p>3: Les champs peuvent se propager.</p>
 <p>Ils satisfont des &#233;quations d&#39;onde et peuvent transmettre une perturbation dans l&#39;espace.</p>
-<p>4. La lumi&#232;re est une onde &#233;lectromagn&#233;tique.</p>
+<p>4: La lumi&#232;re est une onde &#233;lectromagn&#233;tique.</p>
 <p>Sa vitesse est directement d&#233;termin&#233;e par les constantes &#233;lectriques et magn&#233;tiques du vide.</p>
-<p>5. Les champs poss&#232;dent de l&#39;&#233;nergie et peuvent la transporter.</p>
+<p>5: Les champs poss&#232;dent de l&#39;&#233;nergie et peuvent la transporter.</p>
 <p>L&#39;&#233;nergie &#233;lectromagn&#233;tique n&#39;est pas n&#233;cessairement localis&#233;e dans la mati&#232;re qui a produit le champ.</p>
 <p>L&#39;id&#233;e la plus profonde, &#224; mon sens, est celle-ci :</p>
 <p><strong>Une charge ou un courant peut modifier l&#39;&#233;tat &#233;lectromagn&#233;tique de l&#39;espace. Cette modification n&#39;est pas n&#233;cessairement instantan&#233;ment ressentie partout. Le champ poss&#232;de une dynamique propre, et une perturbation peut se propager de proche en proche sous la forme d&#39;une onde &#233;lectromagn&#233;tique.</strong></p>
 <p>C&#39;est une rupture avec l&#39;id&#233;e na&#239;ve d&#39;une action &#224; distance instantan&#233;e.</p>
-<h2>8. Pour approfondir</h2>
+<h3>8. Pour approfondir</h3>
 <p>Les d&#233;tails des sources et des interactions avec la mati&#232;re sont d&#233;velopp&#233;s dans deux sous-pages :</p>
 <p><a href="electromagnetisme-sources.html">Sous-page 1 — Les sources des champs &#233;lectromagn&#233;tiques</a></p>
 <p>Comment les charges &#233;lectriques et leurs mouvements produisent-ils $\vec E$ et $\vec B$ ? Cette page pr&#233;sente les distributions de charges, les courants, les configurations classiques et la formule de Heaviside-Feynman.</p>

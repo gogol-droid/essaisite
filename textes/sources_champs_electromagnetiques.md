@@ -77,7 +77,7 @@ Lorsque $v=0$, on retrouve le champ de Coulomb.
 
 Lorsque $v$ approche $c$, le champ se concentre de plus en plus dans les directions perpendiculaires au mouvement. Il devient fortement comprimé dans un plan transverse.
 
-![Déformation transverse du champ d'une charge en mouvement uniforme.](../photos/ShemaSousPageElectro14.png) 
+![Déformation transverse du champ d'une charge en mouvement uniforme.](../photos/ShemaSousPageElectro14.png)
 
 Le champ magnétique associé à cette charge en mouvement uniforme est :
 
@@ -170,4 +170,3 @@ avec la convention de direction adoptée ici.
 - La formule de Heaviside-Feynman rassemble ces phénomènes dans une expression unique du champ électrique d'une charge en mouvement quelconque.
 
 La formule de Heaviside-Feynman constitue une remarquable synthèse : le champ électromagnétique d'une charge n'est pas seulement lié à sa position, mais à l'histoire de son mouvement, transmise à l'observateur avec un retard correspondant à la vitesse de la lumière.
-

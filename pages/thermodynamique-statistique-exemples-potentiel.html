@@ -294,10 +294,22 @@
 <h3>5.2 Osmose et &#233;quilibre du solvant</h3>
 <p>Consid&#233;rons deux solutions s&#233;par&#233;es par une membrane qui laisse passer le solvant, mais pas le solut&#233;. Le solvant diffuse vers la solution o&#249; son potentiel chimique est le plus faible, jusqu&#39;&#224; l&#39;&#233;galit&#233; de ses potentiels chimiques de part et d&#39;autre.</p>
 <figure class="topic-figure"><img class="topic-image" src="../photos/Schema2_ThStat_pot.png" alt="Osmose &#224; travers une membrane semi-perm&#233;able" loading="lazy"><figcaption>Osmose &#224; travers une membrane semi-perm&#233;able</figcaption></figure>
-<p>La pression hydrostatique dans la solution concentr&#233;e augmente au fur et &#224; mesure que le solvant y entre. &#192; l&#39;&#233;quilibre, cette diff&#233;rence de pression compense la diff&#233;rence de potentiel chimique due &#224; la concentration : aucun transfert net de solvant ne subsiste. Pour une solution dilu&#233;e id&#233;ale, la pression osmotique v&#233;rifie approximativement la loi de van &#39;t Hoff :</p>
-<p>$$ \Pi \simeq cRT $$</p>
-<p>o&#249; $c$ est la concentration molaire en solut&#233;, si on a plusieurs solut&#233;s, il faudra faire la somme des ci.RT, par exemple le sel NaCl se dissocie en Na+ et Cl- de m&#234;me concentration c et la pression osmotique resultante sera 2.c.R.T. Cette relation montre que l&#39;osmose est une cons&#233;quence directe de l&#39;&#233;galit&#233; des potentiels chimiques, et non une force distincte.</p>
-<p><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong>*</p>
+<p>La pression hydrostatique dans la solution concentr&#233;e augmente au fur et &#224; mesure que le solvant y entre. &#192; l&#39;&#233;quilibre, cette diff&#233;rence de pression compense la diff&#233;rence de potentiel chimique due &#224; la concentration.</p>
+<p>Prenons de l&#39;eau pure dans le compartiment A et une solution aqueuse de chlorure de sodium dans le compartiment B. &#192; temp&#233;rature fix&#233;e, l&#39;&#233;quilibre des potentiels chimiques de l&#39;eau s&#39;&#233;crit :</p>
+<p>$$ \mu_{\mathrm{eau}}(T,P) = \mu_{\mathrm{eau}}(T,P+\Delta P)+RT\ln x_{\mathrm{eau}} $$</p>
+<p>o&#249; $P$ est la pression dans le compartiment A et $P+\Delta P$ celle dans le compartiment B. La fraction molaire de l&#39;eau dans la solution vaut</p>
+<p>$$ x_{\mathrm{eau}} =\frac{n_{\mathrm{eau}}}{n_{\mathrm{eau}}+n_{\mathrm{sel}}} =\frac{1}{1+n_{\mathrm{sel}}/n_{\mathrm{eau}}} $$</p>
+<p>Ici, $n_{\mathrm{sel}}=n_{\mathrm{Na^+}}+n_{\mathrm{Cl^-}}$ est la quantit&#233; de mati&#232;re totale d&#39;ions dissous. Dans la limite dilu&#233;e, $n_{\mathrm{sel}}/n_{\mathrm{eau}}\ll 1$, donc</p>
+<p>$$ \ln x_{\mathrm{eau}} =-\ln\left(1+\frac{n_{\mathrm{sel}}}{n_{\mathrm{eau}}}\right) \simeq -\frac{n_{\mathrm{sel}}}{n_{\mathrm{eau}}} $$</p>
+<p>Pour une faible diff&#233;rence de pression, le potentiel chimique de l&#39;eau varie selon</p>
+<p>$$ \mu_{\mathrm{eau}}(T,P+\Delta P) \simeq \mu_{\mathrm{eau}}(T,P)+\bar V_{\mathrm{eau}}\,\Delta P $$</p>
+<p>o&#249; $\bar V_{\mathrm{eau}}\simeq V/n_{\mathrm{eau}}$ est le volume molaire de l&#39;eau, et $V$ le volume de la solution. En reportant ces approximations dans la condition d&#39;&#233;quilibre, on obtient</p>
+<p>$$ \Delta P \simeq RT\,\frac{n_{\mathrm{sel}}}{n_{\mathrm{eau}}}\, \frac{n_{\mathrm{eau}}}{V} =RT\,\frac{n_{\mathrm{sel}}}{V} =2cRT $$</p>
+<p>o&#249; $c=n_{\mathrm{Na^+}}/V=n_{\mathrm{Cl^-}}/V$ est la concentration molaire de chaque ion. La diff&#233;rence de pression $\Delta P$ correspond &#224; la pression osmotique $\Pi$.</p>
+<p>Pour une solution dilu&#233;e id&#233;ale, la pression osmotique v&#233;rifie la loi de van &#39;t Hoff :</p>
+<p>$$ \Pi \simeq RT\sum_i c_i $$</p>
+<p>o&#249; $c_i$ est la concentration molaire de chaque esp&#232;ce dissoute. Pour une seule esp&#232;ce, on retrouve $\Pi\simeq cRT$. Si le chlorure de sodium est compl&#232;tement dissoci&#233;, les ions $\mathrm{Na^+}$ et $\mathrm{Cl^-}$ contribuent chacun &#224; la pression osmotique, d&#39;o&#249; $\Pi\simeq 2cRT$. Cette relation montre que l&#39;osmose est une cons&#233;quence directe de l&#39;&#233;galit&#233; des potentiels chimiques, et non une force distincte.</p>
+<hr>
 <p>En r&#233;sum&#233;, la formule g&#233;n&#233;rale est :</p>
 <p>$$ \mu_i=\mu_i^\circ+RT\ln a_i $$</p>
 <p>o&#249; $\mu_i^\circ$ est le potentiel chimique molaire standard et $a_i$ l&#39;activit&#233; thermodynamique, sans dimension, qui d&#233;pend du mod&#232;le utilis&#233;.</p>
@@ -333,7 +345,7 @@
 <p>Pour un m&#233;lange de gaz parfaits, la pression partielle v&#233;rifie $P_i=x_iP$. Donc :</p>
 <p>$$ \mu_i=\mu_i^\circ(T)+RT\ln x_i+RT\ln\left(\frac{P}{P^\circ}\right) $$</p>
 <p>&#192; temp&#233;rature et pression totales fix&#233;es, le dernier terme peut &#234;tre incorpor&#233; dans un potentiel chimique standard d&#233;fini &#224; cette pression.</p>
-<p><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong><strong>*</strong>*</p>
+<hr>
 <h3>5.3 Les changements de phase</h3>
 <p>Le potentiel chimique permet &#233;galement de comprendre pourquoi deux phases peuvent coexister.</p>
 <p>Prenons de l&#39;eau liquide en contact avec sa vapeur.</p>
