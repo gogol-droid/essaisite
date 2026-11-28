@@ -14,13 +14,14 @@ $$\vec E(\vec r)=\frac{1}{4\pi\varepsilon_0} \int \rho(\vec r\,') \frac{\vec r-\
 
 La densité de charge $\rho$ s'exprime en coulombs par mètre cube ($\mathrm{C\,m^{-3}}$).
 
-![Champ électrique créé par une charge ponctuelle et principe de superposition.](../photos/ShemaSousPageElectro11.png)
+![Les Champ électrostatiques et le principe de de superposition.](../photos/ShemaSousPageElectro11.png)
 
 ---
 
 ## 2. Charges en mouvement : le courant électrique
 
-Lorsqu'une charge se déplace, son mouvement constitue un courant électrique. À l'échelle macroscopique, on décrit ce mouvement par la densité de courant $\vec j$, exprimée en ampères par mètre carré $\mathrm{A\,m^{-2}}$.
+Lorsqu'une charge se déplace, son mouvement constitue un courant électrique.
+À l'échelle macroscopique, on décrit ce mouvement par la densité de courant $\vec j$, exprimée en ampères par mètre carré $\mathrm{A\,m^{-2}}$.
 
 Pour un courant stationnaire, la loi de Biot-Savart permet de calculer le champ magnétique :
 
