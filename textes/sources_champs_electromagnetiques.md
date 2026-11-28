@@ -14,7 +14,7 @@ $$\vec E(\vec r)=\frac{1}{4\pi\varepsilon_0} \int \rho(\vec r\,') \frac{\vec r-\
 
 La densité de charge $\rho$ s'exprime en coulombs par mètre cube ($\mathrm{C\,m^{-3}}$).
 
-![Les Champ électrostatiques et le principe de de superposition.](../photos/ShemaSousPageElectro11.png)
+![Les Champs électrostatiques et le principe de superposition.](../photos/ShemaSousPageElectro11.png)
 
 ---
 
@@ -96,7 +96,7 @@ Une charge accélérée peut ainsi émettre un rayonnement électromagnétique q
 
 À grande distance de la charge, le champ radiatif décroît en $1/r$, contrairement au champ électrostatique ou au champ associé au mouvement uniforme, qui décroissent en $1/r^2$.
 
-Pour une charge ponctuelle, le champ radiatif lointain peut s'écrire :
+Pour une charge ponctuelle, le champ radiatif lointain, non relativiste (v<<c) peut s'écrire :
 
 $$\boxed{ \vec E_{\mathrm{rad}}= \frac{q}{4\pi\varepsilon_0 c^2 r} \left[\vec e_r\times(\vec e_r\times\vec a)\right]_{\mathrm{ret}} }$$
 

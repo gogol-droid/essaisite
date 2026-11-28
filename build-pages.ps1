@@ -24,7 +24,7 @@ function Convert-Paragraph([string]$text) {
   $latexBlocks = [Collections.Generic.List[string]]::new()
   $protected = [Regex]::Replace($text, '(?s:\$\$.*?\$\$|\\\[.*?\\\]|\$.*?\$|\\\(.*?\\\))', {
     param($m)
-    $formula = [Regex]::Replace($m.Value, '\\\\', '\')
+    $formula = [Regex]::Replace($m.Value, '\\\\(?=[A-Za-z])', '\')
     $latexBlocks.Add($formula)
     return "___LATEX$($latexBlocks.Count-1)___"
   })

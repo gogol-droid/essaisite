@@ -68,7 +68,7 @@ Une particule positive accélère dans le sens de $\vec E$ ; une particule néga
 
 Le champ électrique peut ainsi accélérer des particules, comme dans les tubes électroniques, les accélérateurs ou certains dispositifs de spectrométrie.
 
-![action du champ éléctrique sur une charge.](../photos/ShemaSousPageElectro21.png)
+![Action du champ électrique sur une charge.](../photos/ShemaSousPageElectro21.png)
 
 ### 2.2 Une charge dans un champ magnétique uniforme
 

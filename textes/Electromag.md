@@ -116,7 +116,7 @@ C'est là qu'intervient Maxwell.
 
 ## 1.4 Maxwell : unifier les phénomènes électriques et magnétiques
 
-![Le condensateur en charge met en évidence la contribution d'un champ électrique variable au courant electrique.](../photos/ShemaElectro3.png)
+![Le condensateur en charge met en évidence la contribution d'un champ électrique variable au courant électrique.](../photos/ShemaElectro3.png)
 
 James Clerk Maxwell est profondément influencé par les travaux de Faraday.
 
@@ -367,7 +367,11 @@ $$\boxed{\vec A'=\vec A+\vec\nabla\chi}$$
 Pour que le champ électrique reste également inchangé, il suffit de transformer le potentiel scalaire selon :
 $$\boxed{\varphi'=\varphi-\frac{\partial\chi}{\partial t}}$$
 Vérifions :
-$$\begin{aligned} \vec E' &=-\vec\nabla\varphi' -\frac{\partial\vec A'}{\partial t} &=-\vec\nabla \left(\varphi-\frac{\partial\chi}{\partial t}\right) -\frac{\partial}{\partial t} \left(\vec A+\vec\nabla\chi\right) \end{aligned}$$
+$$\begin{aligned}
+\vec{E}' &= -\vec{\nabla}\varphi' - \frac{\partial \vec{A}'}{\partial t}\\
+&= -\vec{\nabla}\left(\varphi - \frac{\partial\chi}{\partial t}\right)
+   -\frac{\partial}{\partial t}\left(\vec{A} + \vec{\nabla}\chi\right)
+\end{aligned}$$
 Les termes en $\chi$ s'annulent et nous retrouvons :
 $$\boxed{\vec E'=\vec E}$$
 De même :
