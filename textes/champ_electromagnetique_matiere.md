@@ -44,7 +44,7 @@ $$
 
 Un champ magnétique seul peut modifier la direction du mouvement, mais pas la valeur de la vitesse ni l'énergie cinétique d'une particule.
 
-![action du champ magnéque sur une charge.](../photos/ShemaSousPageElectro22.png)
+![action du champ magnétique sur une charge.](../photos/ShemaSousPageElectro22.png)
 
 ---
 
@@ -68,7 +68,7 @@ Une particule positive accélère dans le sens de $\vec E$ ; une particule néga
 
 Le champ électrique peut ainsi accélérer des particules, comme dans les tubes électroniques, les accélérateurs ou certains dispositifs de spectrométrie.
 
-![action du champ electrique sur une charge.](../photos/ShemaSousPageElectro21.png)
+![action du champ éléctrique sur une charge.](../photos/ShemaSousPageElectro21.png)
 
 ### 2.2 Une charge dans un champ magnétique uniforme
 
@@ -123,8 +123,6 @@ $$
 Le signe moins est associé à la loi de Lenz : les effets du courant induit s'opposent à la variation du flux magnétique qui leur donne naissance.
 
 Une variation du flux peut être obtenue en modifiant le champ magnétique, la surface du circuit, ou l'orientation de cette surface par rapport au champ.
-
-Schéma à ajouter : aimant déplacé vers une bobine, variation du flux et courant induit dont le sens s'oppose à la variation.
 
 ### 3.1 La force électromotrice induite
 

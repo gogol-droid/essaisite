@@ -44,9 +44,9 @@ Sous-page 2 — Le champ électromagnétique et la matière
 
 - Polarisation et magnétisation de la matière
 
-## **1. Bref historique : comment Maxwell a-t-il eu cette idée ?**
+## 1. Bref historique : comment Maxwell a-t-il eu cette idée ?
 
-## **1.1 Avant Maxwell : deux phénomènes apparemment distincts**
+## 1.1 Avant Maxwell : deux phénomènes apparemment distincts
 
 Pendant longtemps, l'électricité et le magnétisme furent étudiés comme deux domaines séparés.
 
@@ -72,7 +72,7 @@ Le magnétisme, lui, était associé :
 
 À ce stade, rien ne semblait imposer que ces deux phénomènes soient profondément liés.
 
-## **1.2 Ørsted : le courant électrique crée un champ magnétique**
+## 1.2 Ørsted : le courant électrique crée un champ magnétique
 
 En 1820, Hans Christian Ørsted observe qu'un courant électrique circulant dans un fil peut dévier l'aiguille d'une boussole située à proximité.
 
@@ -86,7 +86,7 @@ L'électricité et le magnétisme ne sont donc pas totalement indépendants.
 
 Cette observation conduit notamment aux travaux d'André-Marie Ampère qui établit les relations entre courants électriques et champs magnétiques.
 
-## **1.3 Faraday : le champ devient un acteur physique**
+## 1.3 Faraday : le champ devient un acteur physique
 
 ![Une variation du flux magnétique à travers une bobine induit une tension électrique.](../photos/ShemaElectro2.png)
 
@@ -114,9 +114,9 @@ Faraday a une intuition physique remarquable, mais ne dispose pas de l'outil mat
 
 C'est là qu'intervient Maxwell.
 
-## **1.4 Maxwell : unifier les phénomènes électriques et magnétiques**
+## 1.4 Maxwell : unifier les phénomènes électriques et magnétiques
 
-![Le condensateur en charge met en évidence la contribution d'un champ électrique variable au champ magnétique.](../photos/ShemaElectro3.png)
+![Le condensateur en charge met en évidence la contribution d'un champ électrique variable au courant electrique.](../photos/ShemaElectro3.png)
 
 James Clerk Maxwell est profondément influencé par les travaux de Faraday.
 
@@ -130,7 +130,7 @@ Il est notamment inspiré par trois idées :
 
 - Les lois physiques doivent être cohérentes entre elles, même dans des situations où les formulations initiales semblent contradictoires.
 
-### **Le problème du condensateur**
+### Le problème du condensateur
 
 Une des intuitions déterminantes de Maxwell vient de l'étude d'un condensateur en cours de charge.
 
@@ -154,11 +154,11 @@ Cette conclusion sera confirmée expérimentalement par Heinrich Hertz dans les 
 
 La formulation moderne des équations de Maxwell est plus compacte que celle de Maxwell lui-même, qui utilisait un formalisme mathématique différent et davantage de composantes. La présentation en quatre équations vectorielles est celle que nous utilisons aujourd'hui.
 
-## **2. Les champs électrique et magnétique**
+## 2. Les champs électrique et magnétique
 
 Avant d'écrire les équations, il faut préciser les objets qu'elles décrivent.
 
-## **2.1 Le champ électrique** $\vec E$
+## 2.1 Le champ électrique $\vec E$
 
 Le champ électrique est un champ vectoriel.
 
@@ -172,7 +172,7 @@ ou, de manière équivalente :
 $$[\vec E]=\mathrm{N/C}$$
 Le champ électrique peut exister même en l'absence de charges mobiles. Une charge électrique peut produire un champ électrostatique, mais un champ électrique peut également être produit par un champ magnétique variable.
 
-## **2.2 Le champ magnétique** $\vec B$
+## 2.2 Le champ magnétique $\vec B$
 
 Le champ magnétique est lui aussi un champ vectoriel.
 $$[\vec B]=\mathrm{T}$$
@@ -184,7 +184,7 @@ Contrairement au champ électrique, le champ magnétique ne se manifeste pas de 
 
 Nous développerons cela dans la sous-page consacrée à l'action des champs sur la matière.
 
-## **2.3 Le champ électromagnétique**
+## 2.3 Le champ électromagnétique
 
 Nous pouvons désormais considérer que l'état électromagnétique de l'espace est décrit par deux champs :
 $$\boxed{\vec E(\vec r,t)\quad\text{et}\quad \vec B(\vec r,t)}$$
@@ -192,7 +192,7 @@ Ils sont généralement dépendants de la position et du temps.
 
 La théorie de Maxwell décrit les relations entre ces deux champs, leurs sources et leur évolution.
 
-## **3. Les quatre équations de Maxwell**
+## 3. Les quatre équations de Maxwell
 
 Nous allons utiliser la formulation différentielle, particulièrement adaptée pour comprendre les propriétés locales des champs.
 
@@ -202,7 +202,7 @@ On utilise les constantes :
 $$\varepsilon_0 \qquad \mu_0$$
 qui sont respectivement la permittivité électrique et la perméabilité magnétique du vide.
 
-## **Première équation — Loi de Gauss électrique**
+## Première équation — Loi de Gauss électrique
 
 $$\boxed{\vec\nabla\cdot\vec E=\frac{\rho}{\varepsilon_0}}$$
 ![Les lignes du champ électrique divergent d'une charge positive et convergent vers une charge négative.](../photos/ShemaElectro4.png)
@@ -221,7 +221,7 @@ Cela ne signifie pas que le champ électrique y est nul ! Il signifie que le cha
 
 Par exemple, un champ électrique uniforme peut parfaitement exister dans une région vide.
 
-## **Deuxième équation — Loi de Gauss pour le magnétisme**
+## Deuxième équation — Loi de Gauss pour le magnétisme
 
 $$\boxed{\vec\nabla\cdot\vec B=0}$$
 ![Les lignes de champ magnétique forment des boucles sans source ni puits isolé.](../photos/ShemaElectro5.png)
@@ -238,7 +238,7 @@ Cette équation est donc très différente de la première.
 
 Le champ électrique peut avoir une divergence non nulle, liée aux charges électriques, tandis que le champ magnétique est toujours de divergence nulle dans la théorie classique.
 
-## **Troisième équation — Loi de Faraday**
+## Troisième équation — Loi de Faraday
 
 $$\boxed{\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t} }$$
 ![Un champ magnétique variable produit un champ électrique rotationnel : c'est l'induction de Faraday.](../photos/ShemaElectro6.png)
@@ -259,19 +259,19 @@ Mais si le champ magnétique varie dans le temps, le champ électrique peut poss
 
 C'est le principe fondamental de l'induction électromagnétique.
 
-## **Quatrième équation — Ampère-Maxwell**
+## Quatrième équation — Ampère-Maxwell
 
 $$\boxed{ \vec\nabla\times\vec B =\mu_0\vec j+ \mu_0\varepsilon_0\frac{\partial\vec E}{\partial t} }$$
 ![La loi d'Ampère-Maxwell relie le champ magnétique aux courants et aux variations du champ électrique.](../photos/ShemaElectro7.png)
 
 Cette équation contient deux contributions à la circulation du champ magnétique.
 
-### **Première contribution : les courants électriques**
+### Première contribution : les courants électriques
 
 $$\mu_0\vec j$$
 Les charges en mouvement constituent un courant électrique et produisent un champ magnétique.
 
-### **Deuxième contribution : les champs électriques variables**
+### Deuxième contribution : les champs électriques variables
 
 $$\mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$
 Même en l'absence de courant électrique, un champ électrique variable peut produire un champ magnétique.
@@ -280,9 +280,9 @@ C'est la modification essentielle apportée par Maxwell à la loi d'Ampère.
 
 Elle permet notamment de comprendre pourquoi un champ électrique variable entre les armatures d'un condensateur contribue au champ magnétique, alors qu'aucune charge ne traverse directement le diélectrique.
 
-## **3.5 Résumé des quatre équations**
+## 3.5 Résumé des quatre équations
 
-## **Les équations de Maxwell**
+## Les équations de Maxwell
 
 $$\boxed{\vec\nabla\cdot\vec E=\frac{\rho}{\varepsilon_0}}$$
 $$\boxed{\vec\nabla\cdot\vec B=0}$$
@@ -290,13 +290,13 @@ $$\boxed{\vec\nabla\times\vec E=-\frac{\partial\vec B}{\partial t}}$$
 $$\boxed{\vec\nabla\times\vec B=\mu_0\vec j+\mu_0\varepsilon_0\frac{\partial\vec E}{\partial t}}$$
 Ces quatre équations constituent le cœur de l'électromagnétisme classique. Avec la loi de force de Lorentz, elles permettent de décrire les champs et leur action sur les charges.
 
-## **4. Les conséquences fondamentales des équations de Maxwell**
+## 4. Les conséquences fondamentales des équations de Maxwell
 
 Ces équations ne sont pas seulement des lois qui relient des champs. Elles imposent à ces champs des propriétés géométriques et dynamiques très profondes.
 
 Nous allons en tirer trois conséquences essentielles.
 
-## **4.1 Le champ magnétique possède un potentiel vectoriel**
+## 4.1 Le champ magnétique possède un potentiel vectoriel
 
 Nous avons :
 $$\vec\nabla\cdot\vec B=0$$
@@ -320,7 +320,7 @@ Cette liberté sera appelée **invariance de jauge**.
 
 Nous retrouverons cette notion plus tard, notamment en mécanique quantique, où le potentiel vectoriel possède une importance particulièrement fascinante.
 
-## **4.2 Le potentiel électrique**
+## 4.2 Le potentiel électrique
 
 Considérons maintenant la loi de Faraday :
 $$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$
@@ -340,7 +340,7 @@ Finalement :
 $$\boxed{ \vec E=-\vec\nabla\varphi-\frac{\partial\vec A}{\partial t} }$$
 Nous pouvons donc décrire les champs électromagnétiques à partir de deux potentiels :
 
-## **Les potentiels électromagnétiques**
+## Les potentiels électromagnétiques
 
 $$\boxed{\vec B=\vec\nabla\times\vec A}$$
 $$\boxed{\vec E=-\vec\nabla\varphi-\frac{\partial\vec A}{\partial t}}$$
@@ -356,7 +356,7 @@ Mais dans le cas général, le potentiel vectoriel intervient aussi dans le cham
 
 C'est une étape conceptuelle majeure : les deux champs E et B peuvent être décrits à partir de deux potentiels, un scalaire et un vectoriel.
 
-## **4.3 La liberté de jauge**
+## 4.3 La liberté de jauge
 
 Nous avons vu que :
 $$\vec B=\vec\nabla\times\vec A$$
@@ -367,7 +367,7 @@ $$\boxed{\vec A'=\vec A+\vec\nabla\chi}$$
 Pour que le champ électrique reste également inchangé, il suffit de transformer le potentiel scalaire selon :
 $$\boxed{\varphi'=\varphi-\frac{\partial\chi}{\partial t}}$$
 Vérifions :
-$$\begin{aligned} \vec E' &=-\vec\nabla\varphi' -\frac{\partial\vec A'}{\partial t}\\ &=-\vec\nabla \left(\varphi-\frac{\partial\chi}{\partial t}\right) -\frac{\partial}{\partial t} \left(\vec A+\vec\nabla\chi\right) \end{aligned}$$
+$$\begin{aligned} \vec E' &=-\vec\nabla\varphi' -\frac{\partial\vec A'}{\partial t} &=-\vec\nabla \left(\varphi-\frac{\partial\chi}{\partial t}\right) -\frac{\partial}{\partial t} \left(\vec A+\vec\nabla\chi\right) \end{aligned}$$
 Les termes en $\chi$ s'annulent et nous retrouvons :
 $$\boxed{\vec E'=\vec E}$$
 De même :
@@ -376,7 +376,7 @@ Les potentiels peuvent donc être modifiés sans modifier les champs électromag
 
 Ce n'est pas simplement une commodité mathématique. La liberté de jauge deviendra une notion centrale dans les formulations modernes de la physique, notamment dans la théorie quantique des champs.
 
-## **5. Maxwell prédit la propagation des champs électromagnétiques**
+## 5. Maxwell prédit la propagation des champs électromagnétiques
 
 C'est probablement la conséquence la plus spectaculaire de ses équations.
 
@@ -391,7 +391,7 @@ $$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$
 $$\vec\nabla\times\vec B =\mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$
 Regardons ce que cela implique.
 
-## **5.1 Une variation de B produit une variation de E**
+## 5.1 Une variation de B produit une variation de E
 
 La loi de Faraday nous dit :
 $$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$
@@ -409,7 +409,7 @@ Attention : cette écriture représente un couplage entre les variations des cha
 
 Cette structure permet à une perturbation électromagnétique de se propager dans l'espace sans avoir besoin de charges ou de courants présents localement tout au long de sa trajectoire.
 
-## **5.2 Démonstration de l'équation de propagation**
+## 5.2 Démonstration de l'équation de propagation
 
 Partons de la loi de Faraday :
 $$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$
@@ -432,7 +432,7 @@ C'est l'équation d'onde.
 De la même manière, nous obtenons pour le champ magnétique :
 $$\boxed{ \vec\nabla^2\vec B -\mu_0\varepsilon_0 \frac{\partial^2\vec B}{\partial t^2} =0 }$$
 
-## **5.3 La vitesse de propagation**
+## 5.3 La vitesse de propagation
 
 L'équation générale d'une onde se propageant à la vitesse $v$ s'écrit :
 $$\vec\nabla^2\vec F -\frac{1}{v^2} \frac{\partial^2\vec F}{\partial t^2} =0$$
@@ -450,7 +450,7 @@ Il en déduit que la lumière est un phénomène électromagnétique.
 
 Cette conclusion est l'un des grands moments de l'histoire de la physique : les équations, établies à partir de phénomènes électriques et magnétiques, font apparaître naturellement un phénomène optique.
 
-## **5.4 Structure d'une onde électromagnétique**
+## 5.4 Structure d'une onde électromagnétique
 
 Prenons une onde plane se propageant suivant l'axe $x$.
 
@@ -472,7 +472,7 @@ Une onde électromagnétique dans le vide est donc une perturbation transverse a
 
 Cette description est celle d'une onde électromagnétique plane dans le vide. Dans les situations générales, les champs peuvent avoir des géométries et des structures plus complexes.
 
-## **6. Les champs électromagnétiques transportent de l'énergie**
+## 6. Les champs électromagnétiques transportent de l'énergie
 
 Les champs électromagnétiques ne sont pas simplement un moyen de décrire les forces.
 
@@ -500,11 +500,11 @@ C'est ce qui permet notamment :
 
 - aux lasers de concentrer l'énergie lumineuse dans un faisceau.
 
-## **7. Ce que nous avons réellement découvert**
+## 7. Ce que nous avons réellement découvert
 
 Reprenons le fil logique de cette première page.
 
-## **La logique de Maxwell**
+## La logique de Maxwell
 
 1: Les champs possèdent une structure spatiale.
 
@@ -532,7 +532,7 @@ L'idée la plus profonde, à mon sens, est celle-ci :
 
 C'est une rupture avec l'idée naïve d'une action à distance instantanée.
 
-## **8. Pour approfondir**
+## 8. Pour approfondir
 
 Les détails des sources et des interactions avec la matière sont développés dans deux sous-pages :
 
