@@ -211,7 +211,7 @@ Elle signifie que la température est définie par la manière dont l'entropie v
 
 Cette définition conduit naturellement à l'échelle Kelvin et à la notion de zéro absolu.
 
-## Chapitre 5 — Pourquoi la thermodynamique est-elle si puissante pour étudier les équilibres ?
+## Ch5 — Pourquoi la thermodynamique est-elle si puissante pour étudier les équilibres ?
 
 Imaginons deux corps initialement à des températures différentes, placés dans un récipient isolé.
 
@@ -247,7 +247,7 @@ Pour d'autres conditions expérimentales, on utilisera d'autres potentiels therm
 
 Nous pourrons ainsi traiter :
 
-- La température d'équilibre entre deux corps.
+- [La température d'équilibre entre deux corps](thermodynamique-classique-exemples-equilibre.html).
 
 - La pression d'équilibre entre deux compartiments.
 

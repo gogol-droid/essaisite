@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' https://cdn.jsdelivr.net; connect-src 'self'; base-uri 'none'">
+    <meta name="site-index" content="false">
+    <title>Temp&#233;rature d&#39;&#233;quilibre entre deux corps — Toute la Physique</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] },
+        svg: { fontCache: 'global' }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel topic-page">
+        <p class="eyebrow">Exemple de calcul</p>
+        <h1>Temp&#233;rature d&#39;&#233;quilibre entre deux corps</h1>
+        
+        <div class="topic-content"><h2>&#201;quilibre thermique entre deux corps</h2>
+<p>Nous avons deux corps en contact thermique, constituant ensemble un syst&#232;me isol&#233;.</p>
+<p>On note :</p>
+<ul>
+<li>$m_1,m_2$ leurs masses ;</li>
+<li>$c_1,c_2$ leurs capacit&#233;s calorifiques massiques (en J&#183;kg⁻&#185;&#183;K⁻&#185;) ;</li>
+<li>$T_1(t),T_2(t)$ leurs temp&#233;ratures ;</li>
+<li>$T_1(0)=T_{10}$ et $T_2(0)=T_{20}$, avec $T_{10}&gt;T_{20}$.</li>
+</ul>
+<p>On suppose que les capacit&#233;s calorifiques massiques sont constantes.</p>
+<p>On n&#233;glige les pertes thermiques vers l&#39;ext&#233;rieur et les &#233;ventuels effets de changement de phase.</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/souspage1Thermo_dessin1.png" alt="Deux corps &#233;changeant de la chaleur jusqu&#39;&#224; atteindre l&#39;&#233;quilibre thermique" loading="lazy"><figcaption>Deux corps &#233;changeant de la chaleur jusqu&#39;&#224; atteindre l&#39;&#233;quilibre thermique</figcaption></figure>
+<p>L&#39;objectif est de d&#233;terminer les fonctions $T_1(t)$ et $T_2(t)$.</p>
+<h3>La loi du transfert thermique</h3>
+<p>Hypoth&#232;se :</p>
+<p>\[ \Phi=\frac{\delta Q}{dt} =k(T_1-T_2) \]</p>
+<p>Il faut une justification :</p>
+<p>Cette relation est une forme de la loi de Newton du refroidissement, ou loi ph&#233;nom&#233;nologique de transfert thermique.</p>
+<p>Elle exprime que, dans certaines conditions, le flux thermique est proportionnel &#224; la diff&#233;rence de temp&#233;rature entre deux corps.</p>
+<p>On peut la justifier &#224; partir de la conduction thermique.</p>
+<p>La loi de Fourier s&#39;&#233;crit :</p>
+<p>\[ \vec j_Q=-\lambda\nabla T \]</p>
+<p>o&#249; $\lambda$ est la conductivit&#233; thermique et $\vec j_Q$ la densit&#233; de flux thermique.</p>
+<p>Imaginons deux corps s&#233;par&#233;s par une interface conductrice d&#39;&#233;paisseur $e$, de surface $A$, avec un gradient thermique approximativement lin&#233;aire.</p>
+<p>On obtient :</p>
+<p>\[ \Phi=\frac{\lambda A}{e}(T_1-T_2) \]</p>
+<p>En posant :</p>
+<p>\[ k=\frac{\lambda A}{e} \]</p>
+<p>on retrouve :</p>
+<p>\[ \boxed{\Phi=k(T_1-T_2)} \]</p>
+<p>Ici, $k$ est une conductance thermique exprim&#233;e en W/K.</p>
+<p>Attention : cette justification suppose notamment une g&#233;om&#233;trie simple et un r&#233;gime de conduction quasi stationnaire. Dans un syst&#232;me r&#233;el, la conductance thermique peut d&#233;pendre de la g&#233;om&#233;trie, des interfaces et de la temp&#233;rature.</p>
+<p>Pour notre exercice, nous allons conserver cette loi lin&#233;aire.</p>
+<h3>Application du premier principe</h3>
+<p>D&#233;finissons les capacit&#233;s calorifiques totales des deux corps :</p>
+<p>\[ \mathcal C_1=m_1c_1,\qquad \mathcal C_2=m_2c_2 \]</p>
+<p>Je distingue volontairement $c_i$, capacit&#233; massique, et $\mathcal C_i$, capacit&#233; totale, pour all&#233;ger les &#233;quations.</p>
+<p>Le corps 1 c&#232;de de la chaleur au corps 2.</p>
+<p>Pendant un intervalle \(dt\), le transfert &#233;l&#233;mentaire vaut :</p>
+<p>\[ \delta Q=k(T_1-T_2)dt \]</p>
+<p>Pour le corps 1, le premier principe donne :</p>
+<p>\[ dU_1=-\delta Q \]</p>
+<p>Or, avec une capacit&#233; calorifique constante :</p>
+<p>\[ dU_1=\mathcal C_1dT_1 \]</p>
+<p>D&#39;o&#249; :</p>
+<p>\[ \boxed{\mathcal C_1\frac{dT_1}{dt} =-k(T_1-T_2)} \]</p>
+<p>De m&#234;me, pour le corps 2 :</p>
+<p>\[ dU_2=+\delta Q \]</p>
+<p>et donc :</p>
+<p>\[ \boxed{\mathcal C_2\frac{dT_2}{dt} =+k(T_1-T_2)} \]</p>
+<p>Nous obtenons ainsi un syst&#232;me de deux &#233;quations diff&#233;rentielles coupl&#233;es :</p>
+<p>\[ \begin{cases} \displaystyle\frac{dT_1}{dt} =-\frac{k}{\mathcal C_1}(T_1-T_2) \\[6pt] \displaystyle\frac{dT_2}{dt} =+\frac{k}{\mathcal C_2}(T_1-T_2) \end{cases} \]</p>
+<h3>Conservation de l&#39;&#233;nergie</h3>
+<p>Additionnons les deux &#233;quations du premier principe :</p>
+<p>\[ \mathcal C_1dT_1+\mathcal C_2dT_2=0 \]</p>
+<p>En int&#233;grant :</p>
+<p>\[ \boxed{\mathcal C_1T_1+\mathcal C_2T_2=U_0} \]</p>
+<p>o&#249; \(U_0\) est une constante.</p>
+<p>En rempla&#231;ant les capacit&#233;s calorifiques :</p>
+<p>\[ \boxed{m_1c_1T_1+m_2c_2T_2=U_0} \]</p>
+<p>Une petite pr&#233;cision : l&#39;&#233;nergie interne absolue d&#233;pend du choix de la r&#233;f&#233;rence &#233;nerg&#233;tique. Ici, nous utilisons une expression de l&#39;&#233;nergie &#224; une constante additive pr&#232;s. Cela ne change &#233;videmment pas la conservation de l&#39;&#233;nergie.</p>
+<h3>R&#233;solution du syst&#232;me diff&#233;rentiel</h3>
+<p>C&#39;est le passage int&#233;ressant : plut&#244;t que de r&#233;soudre directement les deux &#233;quations coupl&#233;es, introduisons une nouvelle variable :</p>
+<p>\[ \boxed{\theta=T_1-T_2} \]</p>
+<p>Elle repr&#233;sente l&#39;&#233;cart de temp&#233;rature entre les deux corps.</p>
+<p>En d&#233;rivant :</p>
+<p>\[ \frac{d\theta}{dt} =\frac{dT_1}{dt}-\frac{dT_2}{dt} \]</p>
+<p>En utilisant nos deux &#233;quations :</p>
+<p>\[ \frac{d\theta}{dt} =-\frac{k}{\mathcal C_1}(T_1-T_2) -\frac{k}{\mathcal C_2}(T_1-T_2) \]</p>
+<p>On factorise :</p>
+<p>\[ \frac{d\theta}{dt} =-k\left(\frac{1}{\mathcal C_1} +\frac{1}{\mathcal C_2}\right)\theta \]</p>
+<p>Posons :</p>
+<p>\[ \boxed{\alpha=k\left( \frac{1}{\mathcal C_1}+ \frac{1}{\mathcal C_2}\right)} \]</p>
+<p>Nous avons alors une &#233;quation diff&#233;rentielle extr&#234;mement simple :</p>
+<p>\[ \boxed{\frac{d\theta}{dt}=-\alpha\theta} \]</p>
+<p>Sa solution est :</p>
+<p>\[ \theta(t)=\theta(0)e^{-\alpha t} \]</p>
+<p>En revenant aux temp&#233;ratures :</p>
+<p>\[ \boxed{T_1(t)-T_2(t) =(T_{10}-T_{20})e^{-\alpha t}} \]</p>
+<p>C&#39;est d&#233;j&#224; un r&#233;sultat physique tr&#232;s int&#233;ressant : <strong>l&#39;&#233;cart de temp&#233;rature d&#233;cro&#238;t exponentiellement avec le temps.</strong></p>
+<p>Et puisque \(k\), \(\mathcal C_1\) et \(\mathcal C_2\) sont positifs, \(\alpha\) est n&#233;cessairement positif.</p>
+<h3>D&#233;termination des temp&#233;ratures individuelles</h3>
+<p>Il nous reste &#224; d&#233;terminer \(T_1(t)\) et \(T_2(t)\).</p>
+<p>Nous disposons de deux relations :</p>
+<p>\[ \begin{cases} \mathcal C_1T_1+\mathcal C_2T_2=U_0\\ T_1-T_2=(T_{10}-T_{20})e^{-\alpha t} \end{cases} \]</p>
+<p>La premi&#232;re donne :</p>
+<p>\[ T_2=\frac{U_0-\mathcal C_1T_1}{\mathcal C_2} \]</p>
+<p>En substituant dans la deuxi&#232;me &#233;quation, on obtient :</p>
+<p>\[ T_1(t)= \frac{U_0}{\mathcal C_1+\mathcal C_2} + \frac{\mathcal C_2}{\mathcal C_1+\mathcal C_2} (T_{10}-T_{20})e^{-\alpha t} \]</p>
+<p>Introduisons la temp&#233;rature d&#39;&#233;quilibre :</p>
+<p>\[ \boxed{T_{\mathrm{eq}}= \frac{\mathcal C_1T_{10}+\mathcal C_2T_{20}} {\mathcal C_1+\mathcal C_2}} \]</p>
+<p>Nous pouvons finalement &#233;crire :</p>
+<p><strong>Solution compl&#232;te</strong></p>
+<p>\[ \boxed{ T_1(t)=T_{\mathrm{eq}}+ (T_{10}-T_{\mathrm{eq}})e^{-\alpha t} } \]</p>
+<p>\[ \boxed{ T_2(t)=T_{\mathrm{eq}}+ (T_{20}-T_{\mathrm{eq}})e^{-\alpha t} } \]</p>
+<p>Avec :</p>
+<p>\[ \boxed{ \alpha=k\frac{\mathcal C_1+\mathcal C_2} {\mathcal C_1\mathcal C_2} } \]</p>
+<p>Ou, en reprenant tes notations :</p>
+<p>\[ \boxed{ \alpha=k\frac{m_1c_1+m_2c_2} {m_1m_2c_1c_2} } \]</p>
+<h3>Interpr&#233;tation physique</h3>
+<p>Il y a trois v&#233;rifications int&#233;ressantes.</p>
+<p><strong>&#192; l&#39;instant initial :</strong></p>
+<p>\[ T_1(0)=T_{10},\qquad T_2(0)=T_{20} \]</p>
+<p>Les conditions initiales sont bien respect&#233;es.</p>
+<p><strong>&#192; l&#39;&#233;quilibre :</strong></p>
+<p>\[ \lim_{t\to\infty}T_1(t) =\lim_{t\to\infty}T_2(t)=T_{\mathrm{eq}} \]</p>
+<p>La temp&#233;rature finale est donc une moyenne pond&#233;r&#233;e des temp&#233;ratures initiales, les pond&#233;rations &#233;tant les capacit&#233;s calorifiques.</p>
+<p>Un corps ayant une grande capacit&#233; calorifique influence davantage la temp&#233;rature finale.</p>
+<p><strong>La constante de temps :</strong></p>
+<p>On peut d&#233;finir :</p>
+<p>\[ \boxed{\tau=\frac{1}{\alpha} =\frac{\mathcal C_1\mathcal C_2} {k(\mathcal C_1+\mathcal C_2)}} \]</p>
+<p>Au bout d&#39;un temps \(\tau\), l&#39;&#233;cart de temp&#233;rature initial a &#233;t&#233; divis&#233; par \(e\), soit environ 2,718.</p>
+<p>C&#39;est la constante de temps caract&#233;ristique du syst&#232;me.</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/souspage2Thermo_dessin2.png" alt="&#201;volution des temp&#233;ratures des deux corps vers leur temp&#233;rature d&#39;&#233;quilibre" loading="lazy"><figcaption>&#201;volution des temp&#233;ratures des deux corps vers leur temp&#233;rature d&#39;&#233;quilibre</figcaption></figure>
+<h3>Et maintenant, une v&#233;rification particuli&#232;rement int&#233;ressante : le deuxi&#232;me principe</h3>
+<p>Nous avons utilis&#233; jusqu&#39;ici uniquement le premier principe.</p>
+<p>Mais notre mod&#232;le permet d&#233;j&#224; de v&#233;rifier le deuxi&#232;me principe !</p>
+<p>L&#39;entropie d&#39;un corps dont la capacit&#233; calorifique est constante v&#233;rifie :</p>
+<p>\[ dS_i=\frac{\delta Q_{\mathrm{rev}}}{T_i} =\mathcal C_i\frac{dT_i}{T_i} \]</p>
+<p>Pour nos deux corps :</p>
+<p>\[ dS_{\mathrm{tot}}= \mathcal C_1\frac{dT_1}{T_1} +\mathcal C_2\frac{dT_2}{T_2} \]</p>
+<p>Or :</p>
+<p>\[ \mathcal C_1dT_1=-\delta Q \]</p>
+<p>\[ \mathcal C_2dT_2=+\delta Q \]</p>
+<p>D&#39;o&#249; :</p>
+<p>\[ dS_{\mathrm{tot}} =\delta Q\left(\frac{1}{T_2}-\frac{1}{T_1}\right) \]</p>
+<p>En utilisant notre loi de transfert :</p>
+<p>\[ \boxed{ \frac{dS_{\mathrm{tot}}}{dt} =k(T_1-T_2) \left(\frac{1}{T_2}-\frac{1}{T_1}\right) } \]</p>
+<p>Soit encore :</p>
+<p>\[ \boxed{ \frac{dS_{\mathrm{tot}}}{dt} =k\frac{(T_1-T_2)^2}{T_1T_2} \geq 0 } \]</p>
+<p>Deuxi&#232;me principe v&#233;rifi&#233;</p>
+<p>Voil&#224; quelque chose de remarquable : notre mod&#232;le conduit spontan&#233;ment &#224; une augmentation de l&#39;entropie totale.</p>
+<p>L&#39;entropie augmente tant que les temp&#233;ratures sont diff&#233;rentes. Elle cesse d&#39;augmenter lorsque l&#39;&#233;quilibre thermique est atteint.</p>
+<p>C&#39;est une premi&#232;re illustration concr&#232;te de la thermodynamique comme science des &#233;tats d&#39;&#233;quilibre.</p>
+<h3>Une question pour prolonger la r&#233;flexion</h3>
+<p>Supposons maintenant que les deux corps aient exactement la m&#234;me capacit&#233; calorifique totale :</p>
+<p>\[ \mathcal C_1=\mathcal C_2=\mathcal C \]</p>
+<p>La temp&#233;rature d&#39;&#233;quilibre devient :</p>
+<p>\[ T_{\mathrm{eq}}=\frac{T_{10}+T_{20}}{2} \]</p>
+<p>Mais surtout, nous avons :</p>
+<p>\[ \alpha=\frac{2k}{\mathcal C} \]</p>
+<p>Si nous doublons la conductance thermique \(k\), la temp&#233;rature finale d&#39;&#233;quilibre reste la m&#234;me, seule la vitesse &#224; laquelle le syst&#232;me l&#39;atteint est modifi&#233;e.</p>
+<p>Cette distinction entre les param&#232;tres qui d&#233;terminent l&#39;&#233;quilibre et ceux qui d&#233;terminent la dynamique d&#39;approche de l&#39;&#233;quilibre est fondamentale. Nous la retrouverons dans pratiquement tous les probl&#232;mes de thermodynamique.</p></div>
+        <p><a href="thermodynamique-classique.html">← Retour à Thermodynamique classique</a></p>
+      </section>
+    </main>
+  </body>
+</html>
