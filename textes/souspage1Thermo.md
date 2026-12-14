@@ -261,7 +261,7 @@ Introduisons la température d'équilibre :
 
 Nous pouvons finalement écrire :
 
-**Solution complète**
+## Solution complète
 
 \[
 \boxed{
@@ -286,7 +286,7 @@ Avec :
 }
 \]
 
-Ou, en reprenant tes notations :
+Ou, en reprenant les notations initiales :
 
 \[
 \boxed{

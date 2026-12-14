@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' https://cdn.jsdelivr.net; connect-src 'self'; base-uri 'none'">
+    <meta name="site-index" content="false">
+    <title>La pression d&#39;&#233;quilibre entre deux compartiments — Toute la Physique</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] },
+        svg: { fontCache: 'global' }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel topic-page">
+        <p class="eyebrow">Exemple de calcul</p>
+        <h1>La pression d&#39;&#233;quilibre entre deux compartiments</h1>
+        
+        <div class="topic-content"><h2>&#201;quilibre m&#233;canique (en pression)</h2>
+<p>Consid&#233;rons deux gaz parfaits contenant respectivement $n_1$ et $n_2$ moles. Leurs capacit&#233;s calorifiques molaires &#224; volume constant, suppos&#233;es constantes, sont $C_1$ et $C_2$. Ils sont initialement aux temp&#233;ratures $T_{1,0}$ et $T_{2,0}$ et aux pressions $P_{1,0}$ et $P_{2,0}$. Ils occupent deux compartiments adiabatiques de volumes $V_{1,0}$ et $V_{2,0}$, s&#233;par&#233;s par un piston lui aussi suppos&#233; adiabatique.</p>
+<p>Le cas d&#39;un piston mobile parfaitement adiabatique met en &#233;vidence une ind&#233;termination du mod&#232;le, qui peut sembler paradoxale.</p>
+<h3>Ce que l&#39;on sait vraiment</h3>
+<p>Pour un gaz parfait dont la capacit&#233; calorifique molaire &#224; volume constant est constante : $$U_1 = n_1 C_1 T_1, \qquad U_2 = n_2 C_2 T_2$$</p>
+<p>L&#39;ensemble est adiabatique et son volume total est constant. Il n&#39;&#233;change donc ni chaleur ni travail avec l&#39;ext&#233;rieur : $$U_1 + U_2 = U_{1,0} + U_{2,0} = U = \text{constante}$$</p>
+<p>La conservation de l&#39;&#233;nergie s&#39;&#233;crit alors : $$n_1 C_1 T_{1,\mathrm{eq}} + n_2 C_2 T_{2,\mathrm{eq}} = n_1 C_1 T_{1,0} + n_2 C_2 T_{2,0} \tag{1}$$ &#192; l&#39;&#233;quilibre m&#233;canique, la pression est commune, notons-la $P$ : $$P V_{1,\mathrm{eq}} = n_1 R T_{1,\mathrm{eq}}, \qquad P V_{2,\mathrm{eq}} = n_2 R T_{2,\mathrm{eq}} \tag{2}$$ et $$V_{1,\mathrm{eq}} + V_{2,\mathrm{eq}} = V_{1,0} + V_{2,0} = V_{\mathrm{tot}} \tag{3}$$ Les volumes initiaux sont donn&#233;s par : $$V_{1,0} = \frac{n_1 R T_{1,0}}{P_{1,0}}, \qquad V_{2,0} = \frac{n_2 R T_{2,0}}{P_{2,0}}$$</p>
+<p>Nous avons cinq inconnues, $P$, $T_{1,\mathrm{eq}}$, $T_{2,\mathrm{eq}}$, $V_{1,\mathrm{eq}}$ et $V_{2,\mathrm{eq}}$, pour quatre &#233;quations : (1), les deux relations (2) et (3). Il reste donc un degr&#233; de libert&#233;.</p>
+<p><strong>Dans ce mod&#232;le, l&#39;&#233;quilibre m&#233;canique ne suffit pas &#224; imposer l&#39;&#233;quilibre thermique entre les deux compartiments.</strong></p>
+<p>On peut le voir explicitement. Prenons $T_{1,\mathrm{eq}}$ comme param&#232;tre libre. L&#39;&#233;quation (1) donne : $$T_{2,\mathrm{eq}} = \frac{U - n_1 C_1 T_{1,\mathrm{eq}}}{n_2 C_2}$$</p>
+<p>Les &#233;quations (2) et (3) donnent : $$V_{\mathrm{tot}} = \frac{R}{P}\left(n_1 T_{1,\mathrm{eq}} + n_2 T_{2,\mathrm{eq}}\right)$$</p>
+<p>soit : $$P = \frac{R}{V_{\mathrm{tot}}}\left[n_1 T_{1,\mathrm{eq}} + \frac{U - n_1 C_1 T_{1,\mathrm{eq}}}{C_2}\right]$$</p>
+<p>L&#39;expression de la pression est affine en $T_{1,\mathrm{eq}}$. Sans hypoth&#232;se suppl&#233;mentaire sur l&#39;&#233;volution du piston, ces seules conditions ne d&#233;terminent pas $T_{1,\mathrm{eq}}$.</p>
+<p>Le travail transmis du compartiment 1 au compartiment 2 v&#233;rifie : $$W_{1\to 2} = -\Delta U_1 = \Delta U_2$$</p>
+<p>Le piston parfaitement adiabatique est une id&#233;alisation qui permet d&#39;&#233;tudier les &#233;changes m&#233;caniques sans &#233;change thermique direct. Elle admet une famille d&#39;&#233;tats d&#39;&#233;quilibre m&#233;canique, caract&#233;ris&#233;s par une pression commune mais des temp&#233;ratures &#233;ventuellement diff&#233;rentes.</p>
+<p>Un piston r&#233;el poss&#232;de une masse finie et subit des fluctuations microscopiques. Son mouvement peut transmettre de l&#39;&#233;nergie entre les deux compartiments. &#192; tr&#232;s long terme, ce couplage peut conduire &#224; l&#39;&#233;quilibre thermique complet, o&#249; les temp&#233;ratures deviennent communes. L&#39;ind&#233;termination n&#39;est donc pas une contradiction de la thermodynamique, mais une cons&#233;quence des hypoth&#232;ses restrictives du mod&#232;le.</p>
+<h4>Trajectoires adiabatiques r&#233;versibles : mod&#232;le de r&#233;f&#233;rence</h4>
+<p>On peut construire un &#233;tat de r&#233;f&#233;rence en supposant que chaque gaz suit s&#233;par&#233;ment une transformation adiabatique r&#233;versible jusqu&#39;&#224; une pression finale commune. Cette construction n&#39;est pas le mouvement spontan&#233; d&#39;un piston isol&#233; : si les pressions initiales diff&#232;rent, le piston acc&#233;l&#232;re et l&#39;&#233;volution r&#233;elle n&#39;est pas quasi statique. Les relations qui suivent ne garantissent donc pas, &#224; elles seules, la conservation de l&#39;&#233;nergie totale des deux gaz.</p>
+<p>Pour un gaz parfait dont la capacit&#233; calorifique molaire $C_V$ est constante : $$dS=nC_V\frac{dT}{T}+nR\frac{dV}{V}$$</p>
+<p>Donc, pour une transformation isentropique : $$C_V\,d\ln T+R\,d\ln V=0$$</p>
+<p>En int&#233;grant : $$\ln T+\frac{R}{C_V}\ln V=\text{constante}$$</p>
+<p>Avec $\gamma=1+\frac{R}{C_V}$, on obtient : $$TV^{\gamma-1}=\text{constante}$$</p>
+<p>Puis, en utilisant \(PV=nRT\) : $$PV^\gamma=\text{constante}$$</p>
+<p>Pour les deux compartiments : $$P V_1^{\gamma_1} = P_{1,0} V_{1,0}^{\gamma_1}, \qquad P V_2^{\gamma_2} = P_{2,0} V_{2,0}^{\gamma_2}$$</p>
+<p>avec $\gamma_i = 1 + R/C_i$. On a alors : $$V_{1,\mathrm{eq}} = V_{1,0}\left(\frac{P_{1,0}}{P}\right)^{1/\gamma_1}, \qquad V_{2,\mathrm{eq}} = V_{2,0}\left(\frac{P_{2,0}}{P}\right)^{1/\gamma_2}$$</p>
+<p>L&#39;&#233;quation (3) donne l&#39;&#233;quation implicite suivante pour $P$, &#224; r&#233;soudre num&#233;riquement en g&#233;n&#233;ral : $$V_{1,0}\left(\frac{P_{1,0}}{P}\right)^{1/\gamma_1} + V_{2,0}\left(\frac{P_{2,0}}{P}\right)^{1/\gamma_2} = V_{1,0} + V_{2,0}$$</p>
+<p>Cette construction isentropique fournit un &#233;tat de r&#233;f&#233;rence, mais ne d&#233;termine pas l&#39;&#233;tat final r&#233;el du syst&#232;me isol&#233;.</p>
+<h4>Cas particulier agr&#233;able : m&#234;me $\gamma$</h4>
+<p>Si les deux gaz ont le m&#234;me $\gamma$, il y a une forme explicite. Posons : $$\alpha = \frac{V_{2,0}}{V_{1,0}}\left(\frac{P_{2,0}}{P_{1,0}}\right)^{1/\gamma}$$ Alors : $$V_{1,\mathrm{eq}} = \frac{V_{\mathrm{tot}}}{1+\alpha}, \qquad V_{2,\mathrm{eq}} = \frac{\alpha V_{\mathrm{tot}}}{1+\alpha}$$ et $$P = P_{1,0}\left(\frac{V_{1,0}}{V_{1,\mathrm{eq}}}\right)^{\gamma} = P_{2,0}\left(\frac{V_{2,0}}{V_{2,\mathrm{eq}}}\right)^{\gamma}$$ Les temp&#233;ratures finales s&#39;en d&#233;duisent par (2) : $$T_{1,\mathrm{eq}} = \frac{P V_{1,\mathrm{eq}}}{n_1 R}, \qquad T_{2,\mathrm{eq}} = \frac{P V_{2,\mathrm{eq}}}{n_2 R}$$</p>
+<p>Elles sont en g&#233;n&#233;ral diff&#233;rentes. Cette construction ne doit pas &#234;tre confondue avec l&#39;&#233;quilibre complet du syst&#232;me isol&#233;, qui doit aussi respecter la conservation de l&#39;&#233;nergie totale.</p>
+<p>Un piston r&#233;el, m&#234;me tr&#232;s isolant, n&#39;est pas parfaitement immobile &#224; l&#39;&#233;quilibre m&#233;canique. Les mol&#233;cules le heurtent des deux c&#244;t&#233;s et ses fluctuations peuvent transmettre de l&#39;&#233;nergie d&#39;un compartiment &#224; l&#39;autre, m&#234;me si la conduction thermique dans le mat&#233;riau est n&#233;gligeable. Autrement dit :</p>
+<ul>
+<li>&#224; court terme : &#233;quilibre m&#233;canique, $P_1 = P_2$, mais $T_1 \neq T_2$ ;</li>
+<li>&#224; long terme : les fluctuations du piston peuvent thermaliser les deux gaz.</li>
+</ul>
+<p>C&#39;est le <strong>paradoxe du piston adiabatique</strong> : l&#39;&#233;tat &#171; pressions &#233;gales, temp&#233;ratures diff&#233;rentes &#187; est un &#233;quilibre m&#233;canique, mais pas l&#39;&#233;quilibre thermodynamique complet. L&#39;&#233;quilibre complet, qui maximise l&#39;entropie totale sous les contraintes impos&#233;es, exige aussi $T_1 = T_2$.</p>
+<h4>Temp&#233;rature finale commune</h4>
+<p>Si l&#39;on admet $T_{1,\mathrm{eq}} = T_{2,\mathrm{eq}} = T_{\mathrm{eq}}$, la conservation de l&#39;&#233;nergie totale suffit &#224; d&#233;terminer $T_{\mathrm{eq}}$. Au d&#233;part : $$U = U_{1,0} + U_{2,0} = n_1 C_1 T_{1,0} + n_2 C_2 T_{2,0}$$</p>
+<p>&#192; l&#39;arriv&#233;e, avec $C_1, C_2$ suppos&#233;s constants : $$U = n_1 C_1 T_{\mathrm{eq}} + n_2 C_2 T_{\mathrm{eq}} = (n_1 C_1 + n_2 C_2) T_{\mathrm{eq}}$$</p>
+<p>Donc : $$T_{\mathrm{eq}} = \frac{n_1 C_1 T_{1,0} + n_2 C_2 T_{2,0}}{n_1 C_1 + n_2 C_2}$$</p>
+<p>C&#39;est une moyenne pond&#233;r&#233;e par les capacit&#233;s calorifiques totales $n_i C_i$, pas par les nombres de moles. Si $C_1 \neq C_2$, le gaz qui a la plus grande capacit&#233; thermique &#171; tire &#187; davantage $T_{\mathrm{eq}}$ vers sa temp&#233;rature initiale.</p>
+<h4>Pression finale</h4>
+<p>Le volume total est constant : $$V_{\mathrm{tot}} = V_{1,0} + V_{2,0} = R\left(\frac{n_1 T_{1,0}}{P_{1,0}} + \frac{n_2 T_{2,0}}{P_{2,0}}\right)$$</p>
+<p>&#192; l&#39;&#233;quilibre final, les deux gaz sont &#224; $P$ et $T_{\mathrm{eq}}$ : $$P V_{\mathrm{tot}} = (n_1 + n_2) R T_{\mathrm{eq}}$$</p>
+<p>soit : $$P = \frac{(n_1+n_2) R}{V_{\mathrm{tot}}} T_{\mathrm{eq}}$$</p>
+<p>En rempla&#231;ant $T_{\mathrm{eq}}$ et $V_{\mathrm{tot}}$ : $$P = \frac{(n_1+n_2)\dfrac{n_1 C_1 T_{1,0} + n_2 C_2 T_{2,0}}{n_1 C_1 + n_2 C_2}}{\dfrac{n_1 T_{1,0}}{P_{1,0}} + \dfrac{n_2 T_{2,0}}{P_{2,0}}}$$</p>
+<p>C&#39;est maintenant compl&#232;tement d&#233;termin&#233; par les donn&#233;es initiales, sans hypoth&#232;se sur $\gamma$ ni sur la fa&#231;on dont le piston a boug&#233;.</p>
+<p>On peut aussi &#233;crire les volumes finaux : $$V_{1,\mathrm{eq}} = \frac{n_1}{n_1+n_2} V_{\mathrm{tot}}, \qquad V_{2,\mathrm{eq}} = \frac{n_2}{n_1+n_2} V_{\mathrm{tot}}$$</p>
+<p>&#192; $P$ et $T$ communes, les volumes se partagent proportionnellement aux nombres de moles.</p>
+<p>Le piston ne conduit pas de chaleur, mais ses fluctuations peuvent transmettre de l&#39;&#233;nergie entre les gaz sous forme de travail m&#233;canique. Le syst&#232;me global reste adiabatique, tandis que l&#39;&#233;nergie de chaque compartiment varie. Ce couplage dynamique permet d&#39;atteindre un &#233;tat final unique parmi la famille d&#39;&#233;tats m&#233;caniquement &#233;quilibr&#233;s.</p>
+<p>En pratique :</p>
+<ul>
+<li><strong>&#201;quilibrage m&#233;canique</strong> : rapide, le piston se d&#233;place jusqu&#39;&#224; $P_1 = P_2$.</li>
+<li><strong>&#201;quilibrage thermique</strong> : plus lent, les fluctuations du piston transf&#232;rent de l&#39;&#233;nergie jusqu&#39;&#224; ce que $T_1 = T_2$.</li>
+</ul></div>
+        <p><a href="thermodynamique-classique.html">← Retour à Thermodynamique classique</a></p>
+      </section>
+    </main>
+  </body>
+</html>

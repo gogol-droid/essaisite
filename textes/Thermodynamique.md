@@ -249,7 +249,7 @@ Nous pourrons ainsi traiter :
 
 - [La température d'équilibre entre deux corps](thermodynamique-classique-exemples-equilibre.html).
 
-- La pression d'équilibre entre deux compartiments.
+- [La pression d'équilibre entre deux compartiments](thermodynamique-classique-exemples-pression.html).
 
 - La répartition des constituants dans un mélange.
 
