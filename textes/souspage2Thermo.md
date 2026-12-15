@@ -135,3 +135,5 @@ En pratique :
 
 - **Équilibrage mécanique** : rapide, le piston se déplace jusqu'à $P_1 = P_2$.
 - **Équilibrage thermique** : plus lent, les fluctuations du piston transfèrent de l'énergie jusqu'à ce que $T_1 = T_2$.
+
+pour une simulation d'équilibre entre deux gaz séparés par un piston, voir: progjava/gazpiston.html
