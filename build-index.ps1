@@ -146,6 +146,7 @@ $links
             <li><a href="progjava/resonance.html">Simulation locale : phénomène de résonance</a></li>
             <li><a href="progjava/tableau_periodique.html">Simulation locale : tableau périodique</a></li>
             <li><a href="progjava/Equilibre_reaction.html">Simulation locale : équilibre chimique</a></li>
+            <li><a href="progjava/gazpiston.html">Simulation locale : équilibre thermodynamique entre deux gaz</a></li>
             <li><a href="https://www.scilab.org/" target="_blank" rel="noopener noreferrer">Scilab</a></li>
           </ul>
         </article>

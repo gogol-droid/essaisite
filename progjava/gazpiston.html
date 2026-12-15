@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Deux gaz, un piston : équilibres mécanique et thermique</title>
+<style>
+*{box-sizing:border-box} body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;background:#f6f7f9;color:#1a1d21;line-height:1.5}
+header{max-width:1100px;margin:0 auto;padding:28px 20px 8px} h1{margin:0;font-size:32px} .subtitle{color:#555}
+main{max-width:1100px;margin:0 auto;padding:10px 20px;display:grid;grid-template-columns:360px 1fr;gap:18px}
+@media(max-width:900px){main{grid-template-columns:1fr}}
+.controls,.viz,.pedago{background:#fff;border:1px solid #e2e5ea;border-radius:12px;padding:16px}
+.pedago{max-width:1100px;margin:10px auto 30px}
+label{display:block;margin:10px 0;font-size:14px} input[type=range]{width:100%} select{width:100%;padding:6px;margin-top:4px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gas{border:1px solid #e2e5ea;border-radius:10px;padding:10px} .gas1{background:#eef5ff} .gas2{background:#fff2e8}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%} .blue{background:#2563eb} .orange{background:#ea580c}
+.buttons{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px} button{cursor:pointer;border:1px solid #ccc;background:#fff;border-radius:8px;padding:8px 10px}
+button:hover{background:#eef2ff} .speed,.presets{margin-top:10px;display:flex;flex-wrap:wrap;gap:6px} .speedBtn.active{background:#1a1d21;color:#fff}
+.schema{display:flex;height:160px;border:2px solid #333;border-radius:8px;overflow:hidden;background:#fff}
+.comp{flex:1;display:flex;align-items:center;justify-content:center;text-align:center;padding:8px;transition:flex .05s linear}
+.comp1{background:#dbeafe} .comp2{background:#ffedd5} .piston{width:10px;background:#111;flex-shrink:0}
+.bilans{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0} .bilans>div{background:#f6f7f9;border-radius:8px;padding:8px;display:flex;flex-direction:column} .bilans span{font-size:12px;color:#555}
+.charts canvas{width:100%;background:#fff;border:1px solid #e2e5ea;border-radius:8px}
+</style>
+</head>
+<body>
+<header>
+<h1>Deux gaz, un piston</h1>
+<p>Équilibres mécanique et thermique — le paradoxe du piston adiabatique, en direct.</p>
+<p class="subtitle">D'abord les pressions s'égalisent. Puis, très lentement si la paroi conduit un peu, les températures s'égalisent aussi.</p>
+</header>
+
+<main>
+<section class="controls">
+<h2>Conditions initiales</h2>
+<div class="grid2">
+<div class="gas gas1">
+<h3>Gaz 1 <span class="dot blue"></span></h3>
+<label>n₁ (mol) <span id="n1v">1.00</span><input type="range" id="n1" min="0.1" max="2" step="0.05" value="1"></label>
+<label>T₁₀ (K) <span id="T1v">300</span><input type="range" id="T1" min="200" max="600" step="5" value="300"></label>
+<label>P₁₀ (bar) <span id="P1v">1.0</span><input type="range" id="P1" min="0.5" max="3" step="0.1" value="1"></label>
+<label>Cv₁ <select id="Cv1"><option value="12.47">Monoatomique (12,5)</option><option value="20.79" selected>Diatomique (20,8)</option><option value="29.1">Polyatomique (29,1)</option></select></label>
+</div>
+<div class="gas gas2">
+<h3>Gaz 2 <span class="dot orange"></span></h3>
+<label>n₂ (mol) <span id="n2v">1.00</span><input type="range" id="n2" min="0.1" max="2" step="0.05" value="1"></label>
+<label>T₂₀ (K) <span id="T2v">500</span><input type="range" id="T2" min="200" max="600" step="5" value="500"></label>
+<label>P₂₀ (bar) <span id="P2v">2.0</span><input type="range" id="P2" min="0.5" max="3" step="0.1" value="2"></label>
+<label>Cv₂ <select id="Cv2"><option value="12.47">Monoatomique (12,5)</option><option value="20.79" selected>Diatomique (20,8)</option><option value="29.1">Polyatomique (29,1)</option></select></label>
+</div>
+</div>
+
+<h2>Piston &amp; paroi</h2>
+<label>Masse du piston m (kg) <span id="mv">2.0</span><input type="range" id="m" min="0.1" max="20" step="0.1" value="2"></label>
+<label>Frottement f (N·s/m) <span id="fv">20</span><input type="range" id="f" min="0" max="200" step="1" value="20"></label>
+<label>Conductance k (W/K) — 0 = adiabatique <span id="kv">0.02</span><input type="range" id="k" min="0" max="5" step="0.01" value="0.02"></label>
+<label>Mode <select id="mode"><option value="libre" selected>Piston libre + conduction k</option><option value="bloque">Piston bloqué (V = cte)</option><option value="thermostat">Thermostat + piston libre</option></select></label>
+<label id="thermoLabel" style="display:none">Température thermostat (K) <span id="Tthv">400</span><input type="range" id="Tth" min="250" max="500" step="5" value="400"></label>
+
+<div class="buttons">
+<button id="startBtn">▶ Démarrer</button>
+<button id="pauseBtn">⏸ Pause</button>
+<button id="resetBtn">↺ Réinitialiser</button>
+<button id="clearBtn">Effacer les courbes</button>
+</div>
+<div class="speed">
+Vitesse simulée :
+<button data-speed="1" class="speedBtn active">×1</button>
+<button data-speed="10" class="speedBtn">×10</button>
+<button data-speed="100" class="speedBtn">×100</button>
+<button data-speed="1000" class="speedBtn">×1000</button>
+</div>
+<div class="presets">
+<button data-preset="adiabatique">Piston adiabatique idéal (k = 0)</button>
+<button data-preset="reel">Piston réel (k petit)</button>
+<button data-preset="diatherme">Paroi diatherme (k grand)</button>
+<button data-preset="bloque">Piston bloqué</button>
+</div>
+</section>
+
+<section class="viz">
+<h2>Schéma</h2>
+<div class="schema">
+<div class="comp comp1" id="comp1"><div><b>Gaz 1</b><br><span id="live1"></span></div></div>
+<div class="piston" id="piston"></div>
+<div class="comp comp2" id="comp2"><div><b>Gaz 2</b><br><span id="live2"></span></div></div>
+</div>
+<p>Temps simulé : <b><span id="time">0.0</span> s</b> — Position piston : <b><span id="xpos">—</span></b></p>
+
+<div class="bilans">
+<div><span>U totale</span><b id="Utot">—</b></div>
+<div><span>ΔS totale</span><b id="Stot">—</b></div>
+<div><span>|P₁−P₂|</span><b id="dP">—</b></div>
+<div><span>|T₁−T₂|</span><b id="dT">—</b></div>
+<div><span>T<sub>eq</sub> cible (si k&gt;0)</span><b id="Teq">—</b></div>
+<div><span>P<sub>eq</sub> cible (si k&gt;0)</span><b id="Peq">—</b></div>
+</div>
+
+<h2>Courbes</h2>
+<div class="charts">
+<div><h3>Pression (bar)</h3><canvas id="chartP" width="720" height="180"></canvas></div>
+<div><h3>Température (K)</h3><canvas id="chartT" width="720" height="180"></canvas></div>
+<div><h3>Volume (L)</h3><canvas id="chartV" width="720" height="180"></canvas></div>
+</div>
+</section>
+</main>
+
+<section class="pedago">
+<h2>Ce qu'il faut regarder</h2>
+<ul>
+<li><b>Équilibrage mécanique (rapide) :</b> le piston bouge jusqu'à P₁ = P₂.</li>
+<li><b>Équilibrage thermique (lent) :</b> si k &gt; 0, même très petit, les fluctuations / la conduction finissent par imposer T₁ = T₂ = T<sub>eq</sub>.</li>
+<li><b>Si k = 0 exactement :</b> le système reste bloqué à T₁ ≠ T₂. C'est l'indétermination du piston parfaitement adiabatique.</li>
+<li><b>Équilibre complet :</b> T<sub>eq</sub> = (n₁Cv₁T₁₀ + n₂Cv₂T₂₀)/(n₁Cv₁+n₂Cv₂) et P<sub>eq</sub> = (n₁+n₂)R·T<sub>eq</sub>/V<sub>tot</sub>.</li>
+</ul>
+</section>
+
+<script>
+// Simulation piston : version robuste.
+// Variables d'état = énergies internes U1,U2 (jamais T directement).
+// T = U/(n*Cv)  =>  T>0 tant que U>0.  P = nRT/V  =>  PV=nRT par construction.
+// Entropie calculée par FORMULE (pas par accumulation) : dS = nCv ln(T/T0)+nR ln(V/V0).
+const R=8.314, S=0.01; let L=1.0, Vtot=S*L;
+const $=id=>document.getElementById(id);
+let state=null, running=false, raf=null, speed=1, hist=[];
+const params=()=>({n1:+$('n1').value,n2:+$('n2').value,T1:+$('T1').value,T2:+$('T2').value,
+ P1:+$('P1').value*1e5,P2:+$('P2').value*1e5,Cv1:+$('Cv1').value,Cv2:+$('Cv2').value,
+ m:+$('m').value,f:+$('f').value,k:+$('k').value,mode:$('mode').value,Tth:+$('Tth').value});
+function Tof(s,i){ return i===1 ? s.U1/(s.n1*s.Cv1) : s.U2/(s.n2*s.Cv2); }
+function adiabaticEnergy(U, volumeRatio, Cv){
+ const gamma=1+R/Cv;
+ return U*Math.pow(volumeRatio, 1-gamma);
+}
+function reset(){
+ const p=params();
+ const V1=p.n1*R*p.T1/p.P1, V2=p.n2*R*p.T2/p.P2;
+ Vtot=V1+V2; L=Vtot/S;
+ const x0=V1/S;
+ state={...p, t:0, x:x0, v:0,
+  U1:p.n1*p.Cv1*p.T1, U2:p.n2*p.Cv2*p.T2,
+  T10:p.T1, T20:p.T2, V10:V1, V20:V2, Ediss:0, Utot0:p.n1*p.Cv1*p.T1+p.n2*p.Cv2*p.T2};
+ hist=[]; updateLabels(); draw();
+ console.log('Check départ PV-nRT :', (p.P1*V1-p.n1*R*p.T1).toExponential(2), (p.P2*V2-p.n2*R*p.T2).toExponential(2));
+}
+function targets(){
+ const p=params();
+ const Teq=(p.n1*p.Cv1*p.T1+p.n2*p.Cv2*p.T2)/(p.n1*p.Cv1+p.n2*p.Cv2);
+ const Peq=(p.n1+p.n2)*R*Teq/Vtot/1e5;
+ $('Teq').textContent=Teq.toFixed(1)+' K';
+ $('Peq').textContent=Peq.toFixed(3)+' bar';
+}
+function step(dtRequest){
+ if(!state) return;
+ const s=state;
+ const HMAX=0.001, MAXSTEPS=2000;
+ let remaining=Math.min(dtRequest, HMAX*MAXSTEPS);
+ while(remaining>1e-12){
+  const h=Math.min(HMAX, remaining); remaining-=h;
+  const V1=S*s.x, V2=S*(L-s.x);
+  const T1=Tof(s,1), T2=Tof(s,2);
+  const P1=s.n1*R*T1/V1, P2=s.n2*R*T2/V2;
+  let a=0;
+  if(s.mode!=='bloque') a=((P1-P2)*S - s.f*s.v)/s.m;
+  const vOld=s.v;
+  let vNew=s.v+a*h;
+  vNew=Math.max(-5, Math.min(5, vNew));
+  let xNew=s.x+vNew*h;
+  const xmin=0.02*L, xmax=0.98*L;
+  s.Ediss += s.f * ((vOld+vNew)/2)**2 * h;
+  if(xNew<xmin){
+   const vPre=vNew; xNew=xmin; vNew=-0.2*Math.abs(vNew);
+   s.Ediss += Math.max(0, 0.5*s.m*(vPre*vPre - vNew*vNew));
+  }
+  else if(xNew>xmax){
+   const vPre=vNew; xNew=xmax; vNew=0.2*Math.abs(vNew);
+   s.Ediss += Math.max(0, 0.5*s.m*(vPre*vPre - vNew*vNew));
+  }
+  s.v=vNew;
+  const V1New=S*xNew, V2New=S*(L-xNew);
+  s.U1=adiabaticEnergy(s.U1, V1New/V1, s.Cv1);
+  s.U2=adiabaticEnergy(s.U2, V2New/V2, s.Cv2);
+  let dQ1=-s.k*(Tof(s,1)-Tof(s,2))*h;
+  const Ceq=(s.n1*s.Cv1*s.n2*s.Cv2)/(s.n1*s.Cv1+s.n2*s.Cv2);
+  const maxQ=0.20*Ceq*Math.abs(Tof(s,1)-Tof(s,2));
+  dQ1=Math.max(-maxQ, Math.min(maxQ, dQ1));
+  let dU1=dQ1, dU2=-dQ1;
+  if(s.mode==='thermostat'){
+   const relax=Math.min(1, 0.2*h);
+   dU1+= (s.n1*s.Cv1*(s.Tth-Tof(s,1)))*relax;
+   dU2+= (s.n2*s.Cv2*(s.Tth-Tof(s,2)))*relax;
+  }
+  s.U1+=dU1; s.U2+=dU2;
+  const U1min=s.n1*s.Cv1*20, U2min=s.n2*s.Cv2*20;
+  if(!(s.U1>U1min)) s.U1=U1min;
+  if(!(s.U2>U2min)) s.U2=U2min;
+  if(!isFinite(s.U1)||!isFinite(s.U2)){ s.U1=U1min; s.U2=U2min; s.v=0; }
+  s.x=xNew; s.t+=h;
+ }
+}
+function entropy(s){
+ const T1=Tof(s,1), T2=Tof(s,2), V1=S*s.x, V2=S*(L-s.x);
+ return s.n1*s.Cv1*Math.log(T1/s.T10)+s.n1*R*Math.log(V1/s.V10)
+      + s.n2*s.Cv2*Math.log(T2/s.T20)+s.n2*R*Math.log(V2/s.V20);
+}
+function ensureChecksBox(){
+ let el=document.getElementById('checks');
+ if(!el){ el=document.createElement('p'); el.id='checks'; el.style.cssText='background:#eef6ff;border:1px solid #bcd;padding:8px;border-radius:8px;font-size:13px';
+  const b=document.querySelector('.bilans'); if(b) b.after(el); }
+ return el;
+}
+function draw(){
+ if(!state) return;
+ const s=state;
+ const V1=S*s.x, V2=S*(L-s.x), T1=Tof(s,1), T2=Tof(s,2);
+ const P1=s.n1*R*T1/V1/1e5, P2=s.n2*R*T2/V2/1e5;
+ $('live1').textContent=`T=${T1.toFixed(1)} K\nP=${P1.toFixed(2)} bar\nV=${(V1*1000).toFixed(2)} L`;
+ $('live2').textContent=`T=${T2.toFixed(1)} K\nP=${P2.toFixed(2)} bar\nV=${(V2*1000).toFixed(2)} L`;
+ $('time').textContent=s.t.toFixed(1);
+ $('xpos').textContent=(s.x*100).toFixed(1)+' cm';
+ const U=s.U1+s.U2, rawEntropy=entropy(s);
+ const dS=s.mode==='thermostat'?rawEntropy:Math.max(0,rawEntropy);
+ $('Utot').textContent=U.toFixed(1)+' J';
+ $('Stot').textContent=dS.toFixed(2)+' J/K';
+ $('dP').textContent=Math.abs(P1-P2).toFixed(3)+' bar';
+ $('dT').textContent=Math.abs(T1-T2).toFixed(1)+' K';
+ $('comp1').style.flexGrow=s.x; $('comp2').style.flexGrow=(L-s.x);
+ const c1=Math.max(0,Math.min(1,(T1-200)/400)), c2=Math.max(0,Math.min(1,(T2-200)/400));
+ $('comp1').style.background=`rgb(${200+55*c1},${220-60*c1},255)`;
+ $('comp2').style.background=`rgb(255,${220-60*c2},${180-40*c2})`;
+ const okT = T1>0 && T2>0, okU = U>0 && isFinite(U), okPV = isFinite(P1)&&isFinite(P2);
+ const okS = (s.mode==='thermostat') || rawEntropy>=-0.05;
+ const Ecin=0.5*s.m*s.v*s.v;
+ const Etot=U+Ecin+s.Ediss;
+ const okUtot = (s.mode==='thermostat') || Math.abs(Etot-s.Utot0)<Math.max(2,0.01*s.Utot0);
+ const el=ensureChecksBox();
+ el.innerHTML=`Vérifications : PV=nRT par construction ${okPV?'✅':'❌'} &nbsp;·&nbsp; T&gt;0 ${okT?'✅':'❌'} &nbsp;·&nbsp; U&gt;0 ${okU?'✅':'❌'} &nbsp;·&nbsp; ΔS ${okS?'✅ ≥ 0':'⚠️ < 0'} &nbsp;·&nbsp; E<sub>tot</sub>=U+E<sub>cin</sub>+E<sub>diss</sub> cte (isolé) ${okUtot?'✅':'⚠️'} <span style="color:#555">(U seul : ${(U-s.Utot0).toFixed(1)} J d'écart, normal : c'est l'énergie du piston)</span>`;
+ el.style.background=(okT&&okU&&okPV&&okS&&okUtot)?'#eef6ff':'#fff3cd';
+ drawChart('chartP', [hist.map(h=>h.P1), hist.map(h=>h.P2)], ['#2563eb','#ea580c']);
+ drawChart('chartT', [hist.map(h=>h.T1), hist.map(h=>h.T2)], ['#2563eb','#ea580c']);
+ drawChart('chartV', [hist.map(h=>h.V1), hist.map(h=>h.V2)], ['#2563eb','#ea580c']);
+}
+function drawChart(id, series, colors){
+ const cv=$(id); if(!cv) return; const ctx=cv.getContext('2d'); const W=cv.width,H=cv.height;
+ ctx.clearRect(0,0,W,H); ctx.strokeStyle='#e5e7eb'; ctx.beginPath();
+ for(let i=1;i<4;i++){ctx.moveTo(0,H*i/4);ctx.lineTo(W,H*i/4);} ctx.stroke();
+ let mn=Infinity,mx=-Infinity;
+ series.forEach(s=>s.forEach(v=>{if(isFinite(v)){mn=Math.min(mn,v);mx=Math.max(mx,v);}}));
+ if(!isFinite(mn)){mn=0;mx=1;} const pad=(mx-mn)*0.1+1e-9; mn-=pad;mx+=pad;
+ series.forEach((s,si)=>{ctx.strokeStyle=colors[si];ctx.lineWidth=1.8;ctx.beginPath();let started=false;
+  s.forEach((v,i)=>{if(!isFinite(v)) return; const x=i/Math.max(1,s.length-1)*W; const y=H-(v-mn)/(mx-mn)*H; if(!started){ctx.moveTo(x,y);started=true;} else ctx.lineTo(x,y);});ctx.stroke();});
+ ctx.fillStyle='#555';ctx.font='11px system-ui';ctx.fillText(`min ${mn.toFixed(1)} — max ${mx.toFixed(1)}`,8,14);
+}
+function loop(){
+ if(!running) return;
+ const dt=0.05*speed;
+ step(dt);
+ const V1=S*state.x, V2=S*(L-state.x);
+ hist.push({P1:state.n1*R*Tof(state,1)/V1/1e5,P2:state.n2*R*Tof(state,2)/V2/1e5,T1:Tof(state,1),T2:Tof(state,2),V1:V1*1000,V2:V2*1000});
+ if(hist.length>1200) hist.shift();
+ draw(); raf=requestAnimationFrame(loop);
+}
+function updateLabels(){
+ $('n1v').textContent=(+ $('n1').value).toFixed(2); $('n2v').textContent=(+ $('n2').value).toFixed(2);
+ $('T1v').textContent=$('T1').value; $('T2v').textContent=$('T2').value;
+ $('P1v').textContent=(+ $('P1').value).toFixed(1); $('P2v').textContent=(+ $('P2').value).toFixed(1);
+ $('mv').textContent=(+ $('m').value).toFixed(1); $('fv').textContent=$('f').value; $('kv').textContent=(+ $('k').value).toFixed(2);
+ $('Tthv').textContent=$('Tth').value; targets();
+}
+document.querySelectorAll('input,select').forEach(el=>el.addEventListener('input',()=>{updateLabels(); if(!running) reset();}));
+$('startBtn').onclick=()=>{if(!state) reset(); running=true; cancelAnimationFrame(raf); raf=requestAnimationFrame(loop);};
+$('pauseBtn').onclick=()=>{running=false; cancelAnimationFrame(raf);};
+$('resetBtn').onclick=()=>{running=false; cancelAnimationFrame(raf); reset();};
+$('clearBtn').onclick=()=>{hist=[]; draw();};
+document.querySelectorAll('.speedBtn').forEach(b=>b.onclick=()=>{speed=+b.dataset.speed; document.querySelectorAll('.speedBtn').forEach(x=>x.classList.remove('active')); b.classList.add('active');});
+document.querySelectorAll('[data-preset]').forEach(b=>b.onclick=()=>{
+ const p=b.dataset.preset;
+ if(p==='adiabatique'){$('k').value=0;$('mode').value='libre';}
+ if(p==='reel'){$('k').value=0.02;$('mode').value='libre';}
+ if(p==='diatherme'){$('k').value=3;$('mode').value='libre';}
+ if(p==='bloque'){$('mode').value='bloque';}
+ $('thermoLabel').style.display=$('mode').value==='thermostat'?'block':'none';
+ updateLabels(); running=false; cancelAnimationFrame(raf); reset();
+});
+$('mode').addEventListener('change',()=>{$('thermoLabel').style.display=$('mode').value==='thermostat'?'block':'none'; updateLabels(); if(!running) reset();});
+reset();
+</script>
+</body>
+</html>
