@@ -24,17 +24,142 @@
           <figcaption>Illustration de M&#233;canique des fluides.</figcaption>
         </figure>
         <div class="topic-content"><h2>M&#233;canique des fluides</h2>
-<p>La m&#233;canique des fluides d&#233;crit les liquides et les gaz lorsqu&#39;ils s&#39;&#233;coulent ou exercent des forces. Un fluide se d&#233;forme continuellement sous une contrainte tangentielle : on le suit donc par ses champs de vitesse, de pression et de densit&#233; plut&#244;t que comme un solide unique.</p>
-<h3>D&#233;crire un &#233;coulement</h3>
-<p>La vitesse $\vec{v}$ indique la direction et la rapidit&#233; du mouvement en chaque point. La masse se conserve : pour un fluide incompressible, un r&#233;tr&#233;cissement d&#39;un conduit acc&#233;l&#232;re l&#39;&#233;coulement. Cette id&#233;e explique d&#233;j&#224; le fonctionnement d&#39;une buse ou d&#39;un d&#233;bitm&#232;tre.</p>
-<p>La pression est une force r&#233;partie sur une surface. Dans un fluide au repos, elle augmente avec la profondeur : c&#39;est l&#39;&#233;quilibre hydrostatique. La pouss&#233;e d&#39;Archim&#232;de est la r&#233;sultante des pressions exerc&#233;es par le fluide sur un objet immerg&#233;.</p>
-<h3>&#201;nergie et viscosit&#233;</h3>
-<p>Le long d&#39;une ligne de courant, l&#39;&#233;quation de Bernoulli relie pression, vitesse et altitude dans le cas id&#233;al. Quand la vitesse augmente, la pression statique peut diminuer ; cette relation doit toutefois &#234;tre utilis&#233;e avec prudence, car les pertes par frottement et la turbulence ne sont pas toujours n&#233;gligeables.</p>
-<p>La viscosit&#233; mesure la r&#233;sistance interne du fluide au glissement. Elle transforme une partie de l&#39;&#233;nergie m&#233;canique en chaleur et explique pourquoi l&#39;eau, l&#39;huile et l&#39;air ne s&#39;&#233;coulent pas de la m&#234;me mani&#232;re.</p>
-<h3>&#201;coulement laminaire ou turbulent</h3>
-<p>Un &#233;coulement laminaire est organis&#233; en couches r&#233;guli&#232;res ; un &#233;coulement turbulent pr&#233;sente des tourbillons et des fluctuations. Le nombre de Reynolds compare les effets d&#39;inertie aux effets visqueux : il aide &#224; anticiper le changement de r&#233;gime, sans remplacer l&#39;observation ni les conditions r&#233;elles du probl&#232;me.</p>
-<p>Les &#233;quations de Navier-Stokes expriment l&#39;&#233;quilibre entre inertie, pression, viscosit&#233; et forces ext&#233;rieures. Elles constituent le mod&#232;le de r&#233;f&#233;rence de nombreux &#233;coulements.</p>
-<p>Pour explorer une repr&#233;sentation de ces &#233;quations, voir : <a href="../progjava/schema-mecanique-fluides.html">schema-mecanique-fluides.html</a></p></div>
+<h3>De l&#39;hydrostatique &#224; l&#39;&#233;quation de Bernoulli</h3>
+<p>Un fluide n&#39;est pas d&#39;abord un ensemble de mol&#233;cules que l&#39;on suivrait une &#224; une. &#192; l&#39;&#233;chelle qui nous int&#233;resse ici, c&#39;est un <strong>milieu continu</strong> : en chaque point de l&#39;espace et &#224; chaque instant, on peut d&#233;finir une masse volumique, une vitesse et une pression,</p>
+<p>$$\rho(\mathbf r,t), \qquad \mathbf v(\mathbf r,t), \qquad p(\mathbf r,t).$$</p>
+<p>Toute la m&#233;canique des fluides consiste alors &#224; &#233;crire des bilans : bilan de masse, bilan de quantit&#233; de mouvement, bilan d&#39;&#233;nergie. Les diff&#233;rentes &#233;quations que nous rencontrerons (hydrostatique, Bernoulli, Navier-Stokes) ne sont pas des lois ind&#233;pendantes, ce sont ces m&#234;mes bilans, &#233;crits sous des hypoth&#232;ses de plus en plus r&#233;alistes sur les forces internes au fluide.</p>
+<p>Le fil conducteur de cette page sera donc le suivant : commencer par un fluide au repos, puis par un fluide en mouvement mais sans frottement interne, et comprendre pr&#233;cis&#233;ment ce que ce mod&#232;le id&#233;al explique, et ce qu&#39;il est incapable d&#39;expliquer.</p>
+<h3>1. Deux fa&#231;ons de regarder un &#233;coulement</h3>
+<p>En m&#233;canique du point mat&#233;riel, on suit une trajectoire $\mathbf r(t)$. Pour un fluide, deux descriptions sont possibles.</p>
+<p>Dans la <strong>description lagrangienne</strong>, on suit une petite parcelle de fluide dans son mouvement, comme on suivrait un point mat&#233;riel. Sa vitesse est la d&#233;riv&#233;e de sa position par rapport au temps.</p>
+<p>Dans la <strong>description eul&#233;rienne</strong>, on se place en un point fixe de l&#39;espace et l&#39;on observe le fluide qui y passe. La vitesse est alors un champ $\mathbf v(\mathbf r,t)$ : elle d&#233;pend du point d&#39;observation et de l&#39;instant.</p>
+<p>La description eul&#233;rienne est presque toujours la plus commode pour un fluide. Mais elle a une cons&#233;quence qu&#39;il faut bien comprendre : une parcelle de fluide peut acc&#233;l&#233;rer m&#234;me si le champ de vitesse ne change pas au cours du temps. Il suffit qu&#39;elle arrive dans une r&#233;gion o&#249; la vitesse est diff&#233;rente.</p>
+<p>Si $\mathbf v(\mathbf r(t),t)$ est la vitesse de la parcelle qui se trouve en $\mathbf r(t)$ &#224; l&#39;instant $t$, son acc&#233;l&#233;ration s&#39;&#233;crit</p>
+<p>$$\frac{D\mathbf v}{Dt} = \frac{\partial \mathbf v}{\partial t} + (\mathbf v \cdot \nabla)\mathbf v.$$</p>
+<p>Le premier terme d&#233;crit la variation du champ de vitesse en un point fixe. Le second d&#233;crit la variation rencontr&#233;e par la parcelle parce qu&#39;elle se d&#233;place. On appelle $D/Dt$ la <strong>d&#233;riv&#233;e particulaire</strong>, ou d&#233;riv&#233;e lagrangienne.</p>
+<p>&gt; <strong>&#192; retenir</strong> &gt; &gt; En r&#233;gime stationnaire, $\partial \mathbf v/\partial t = 0$, mais l&#39;acc&#233;l&#233;ration d&#39;une parcelle n&#39;est en g&#233;n&#233;ral pas nulle : il reste le terme $(\mathbf v \cdot \nabla)\mathbf v$. C&#39;est lui qui rend la m&#233;canique des fluides non lin&#233;aire, et donc riche.</p>
+<p>On appelle <strong>ligne de courant</strong> une courbe tangente en chaque point au vecteur vitesse &#224; un instant donn&#233;. En r&#233;gime stationnaire, les lignes de courant co&#239;ncident avec les trajectoires des parcelles de fluide. Ce n&#39;est plus vrai en r&#233;gime instationnaire.</p>
+<p>*[Simulation &#224; pr&#233;voir : des particules traversant un champ de vitesse, avec bascule entre trajectoires des particules et lignes de courant instantan&#233;es.]*</p>
+<h3>2. Hydrostatique : ce qu&#39;est la pression</h3>
+<p>Commen&#231;ons par le cas le plus simple : un fluide au repos.</p>
+<p>Consid&#233;rons une petite surface plane immerg&#233;e dans le fluide. Le fluide situ&#233; d&#39;un c&#244;t&#233; exerce une force sur le fluide situ&#233; de l&#39;autre c&#244;t&#233;. Pour un fluide au repos, cette force est perpendiculaire &#224; la surface : s&#39;il existait une composante tangentielle, les couches de fluide glisseraient les unes sur les autres, et le fluide ne serait pas au repos.</p>
+<p>On d&#233;finit alors la <strong>pression</strong> $p$ par</p>
+<p>$$d\mathbf F = -p \, dS \, \mathbf n,$$</p>
+<p>o&#249; $\mathbf n$ est le vecteur normal &#224; la surface. Le signe moins indique que la force est dirig&#233;e vers l&#39;int&#233;rieur du volume consid&#233;r&#233; : un fluide pousse, il ne tire pas — du moins dans les situations ordinaires. Nous verrons plus loin, avec la capillarit&#233; et la mont&#233;e de la s&#232;ve dans les arbres, que cette affirmation m&#233;rite d&#39;&#234;tre nuanc&#233;e.</p>
+<p>Le point essentiel est que $p$ est un scalaire : en un point donn&#233; d&#39;un fluide au repos, la pression est la m&#234;me quelle que soit l&#39;orientation de la surface. C&#39;est le <strong>principe de Pascal</strong>.</p>
+<h4>2.1 &#201;quilibre d&#39;un volume de fluide</h4>
+<p>Consid&#233;rons un petit volume de fluide au repos, soumis &#224; son poids et aux forces de pression exerc&#233;es sur sa surface. L&#39;&#233;quilibre s&#39;&#233;crit</p>
+<p>$$-\oint p \, \mathbf n \, dS + \int \rho \mathbf g \, dV = 0.$$</p>
+<p>En transformant l&#39;int&#233;grale de surface en int&#233;grale de volume, on obtient la relation locale</p>
+<p>$$\nabla p = \rho \mathbf g.$$</p>
+<p>Cette &#233;quation dit quelque chose de tr&#232;s simple : la pression augmente dans la direction du poids. Si $z$ est compt&#233; vers le haut et si $\mathbf g = -g\,\mathbf e_z$, alors</p>
+<p>$$\frac{dp}{dz} = -\rho g.$$</p>
+<p>Pour un liquide incompressible, $\rho$ est constant, et l&#39;int&#233;gration donne</p>
+<p>$$p(z) = p_0 + \rho g h,$$</p>
+<p>o&#249; $h$ est la profondeur sous la surface libre et $p_0$ la pression &#224; la surface, en g&#233;n&#233;ral la pression atmosph&#233;rique.</p>
+<p>Quelques ordres de grandeur : pour l&#39;eau, $\rho \approx 1000\ \mathrm{kg\,m^{-3}}$, donc dix m&#232;tres d&#39;eau correspondent &#224; environ $10^5\ \mathrm{Pa}$, c&#39;est-&#224;-dire une atmosph&#232;re. Retenons ce nombre : il r&#233;appara&#238;tra lorsque nous nous demanderons jusqu&#39;&#224; quelle hauteur on peut aspirer de l&#39;eau, et comment les arbres font monter la s&#232;ve bien au-del&#224;.</p>
+<p>Pour l&#39;air, au contraire, la masse volumique d&#233;pend de la pression. En supposant la temp&#233;rature constante et l&#39;air assimil&#233; &#224; un gaz parfait, on obtient une d&#233;croissance exponentielle de la pression avec l&#39;altitude, avec une hauteur caract&#233;ristique d&#39;environ $8\ \mathrm{km}$. C&#39;est la raison pour laquelle la pression atmosph&#233;rique diminue sensiblement en montagne, alors qu&#39;elle est pratiquement constante sur la hauteur d&#39;un immeuble.</p>
+<h4>2.2 Le paradoxe hydrostatique</h4>
+<p>La formule $p = p_0 + \rho g h$ ne contient que la profondeur. Elle ne d&#233;pend ni de la forme du r&#233;cipient, ni de la quantit&#233; totale de liquide.</p>
+<p>La force exerc&#233;e sur le fond d&#39;un r&#233;cipient ne d&#233;pend donc que de la hauteur de liquide et de la surface du fond. Un r&#233;cipient &#233;vas&#233; et un r&#233;cipient resserr&#233;, remplis &#224; la m&#234;me hauteur et ayant le m&#234;me fond, subissent la m&#234;me force sur ce fond, alors que les poids de liquide sont diff&#233;rents. La diff&#233;rence est reprise par les forces de pression sur les parois lat&#233;rales, qui ont une composante verticale.</p>
+<p>Ce n&#39;est pas un paradoxe de la nature, mais un paradoxe pour notre intuition qui voudrait que &#171; plus de liquide &#187; signifie &#171; plus de force partout &#187;.</p>
+<h4>2.3 La presse hydraulique</h4>
+<p>Si l&#39;on applique une pression suppl&#233;mentaire en un point d&#39;un liquide incompressible enferm&#233;, cette augmentation se transmet dans tout le liquide. Une petite force appliqu&#233;e sur un petit piston peut donc &#233;quilibrer une grande force sur un grand piston :</p>
+<p>$$\frac{F_1}{S_1} = \frac{F_2}{S_2}.$$</p>
+<p>Il n&#39;y a l&#224; aucune cr&#233;ation d&#39;&#233;nergie : le grand piston se d&#233;place d&#39;autant moins que sa surface est grande. Le travail est conserv&#233;, comme avec un levier. La presse hydraulique est un levier dont le bras serait le liquide lui-m&#234;me.</p>
+<h4>2.4 La pouss&#233;e d&#39;Archim&#232;de</h4>
+<p>La pouss&#233;e d&#39;Archim&#232;de n&#39;est pas une force suppl&#233;mentaire qu&#39;il faudrait ajouter aux forces de pression. Elle <strong>est</strong> la r&#233;sultante des forces de pression.</p>
+<p>Consid&#233;rons un corps immerg&#233;, de volume $V$. La r&#233;sultante des forces de pression sur sa surface vaut</p>
+<p>$$\mathbf F = -\oint p \, \mathbf n \, dS = -\int_V \nabla p \, dV.$$</p>
+<p>Or, dans le fluide au repos, $\nabla p = \rho_f \mathbf g$, o&#249; $\rho_f$ est la masse volumique du fluide. Donc</p>
+<p>$$\mathbf F = -\rho_f V \mathbf g.$$</p>
+<p>C&#39;est l&#39;oppos&#233; du poids du fluide d&#233;plac&#233; : la pouss&#233;e est verticale, dirig&#233;e vers le haut, et &#233;gale au poids du volume de fluide remplac&#233; par le corps.</p>
+<p>Cette d&#233;monstration montre aussi les limites du r&#233;sultat : si le fluide n&#39;est pas au repos, ou si le corps touche le fond de fa&#231;on &#233;tanche, de sorte que le fluide ne peut pas exercer sa pression sous le corps, la pouss&#233;e d&#39;Archim&#232;de sous sa forme habituelle ne s&#39;applique plus.</p>
+<p>&gt; <strong>&#192; retenir</strong> &gt; &gt; L&#39;hydrostatique tient en une &#233;quation, $\nabla p = \rho \mathbf g$. Pascal, le paradoxe hydrostatique, la presse hydraulique et Archim&#232;de en sont des cons&#233;quences, pas des lois s&#233;par&#233;es.</p>
+<h3>3. Conservation de la masse</h3>
+<p>Passons maintenant &#224; un fluide en mouvement. La premi&#232;re loi &#224; &#233;crire n&#39;est pas une loi de force, mais un bilan : la masse ne dispara&#238;t pas.</p>
+<p>Consid&#233;rons un volume fixe. La variation de la masse qu&#39;il contient est &#233;gale &#224; la masse qui entre moins la masse qui sort &#224; travers sa surface. Localement, cela s&#39;&#233;crit</p>
+<p>$$\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho \mathbf v) = 0.$$</p>
+<p>C&#39;est l&#39;<strong>&#233;quation de continuit&#233;</strong>. Elle ne contient aucune hypoth&#232;se sur les forces : elle exprime seulement la conservation de la masse.</p>
+<p>Pour un liquide, la masse volumique est pratiquement constante : l&#39;eau est tr&#232;s peu compressible. L&#39;&#233;quation devient alors</p>
+<p>$$\nabla \cdot \mathbf v = 0.$$</p>
+<p>On dit que l&#39;&#233;coulement est <strong>incompressible</strong>. Cela ne signifie pas que le fluide est rigide, ni que sa vitesse est constante : cela signifie que le volume d&#39;une parcelle de fluide ne change pas au cours de son mouvement.</p>
+<h4>3.1 &#201;coulement dans un tube</h4>
+<p>Dans un tube de section variable, en r&#233;gime stationnaire, le d&#233;bit volumique</p>
+<p>$$Q = S v$$</p>
+<p>est le m&#234;me dans toutes les sections, si $v$ d&#233;signe la vitesse moyenne dans la section. Donc</p>
+<p>$$S_1 v_1 = S_2 v_2.$$</p>
+<p>L&#224; o&#249; le tube se r&#233;tr&#233;cit, le fluide acc&#233;l&#232;re. C&#39;est la premi&#232;re moiti&#233; de l&#39;effet Venturi. La seconde moiti&#233; — ce qui arrive &#224; la pression — demande un bilan de quantit&#233; de mouvement ou d&#39;&#233;nergie.</p>
+<h3>4. L&#39;eau &#171; s&#232;che &#187; : le fluide parfait</h3>
+<p>Nous allons maintenant faire une hypoth&#232;se forte, analogue &#224; celle du point mat&#233;riel sans frottement en m&#233;canique classique : supposer que le fluide n&#39;a <strong>aucun frottement interne</strong>. Les couches de fluide glissent les unes sur les autres sans se freiner. On parle de <strong>fluide parfait</strong>, ou de fluide non visqueux.</p>
+<p>C&#39;est une id&#233;alisation. L&#39;eau r&#233;elle a une viscosit&#233;, faible mais non nulle. Nous verrons que cette petite viscosit&#233; finit par changer qualitativement certains r&#233;sultats. Mais commen&#231;ons par le mod&#232;le simple, en gardant en t&#234;te qu&#39;il faudra ensuite le corriger.</p>
+<p>Dans un fluide parfait, la seule force interne est la force de pression, perpendiculaire aux surfaces, comme en hydrostatique. Appliquons la deuxi&#232;me loi de Newton &#224; une parcelle de fluide de volume $dV$ et de masse $\rho \, dV$ :</p>
+<p>$$\rho \frac{D\mathbf v}{Dt} = -\nabla p + \rho \mathbf g.$$</p>
+<p>En d&#233;veloppant la d&#233;riv&#233;e particulaire, on obtient l&#39;<strong>&#233;quation d&#39;Euler</strong> :</p>
+<p>$$\rho \left( \frac{\partial \mathbf v}{\partial t} + (\mathbf v \cdot \nabla)\mathbf v \right) = -\nabla p + \rho \mathbf g.$$</p>
+<p>Chaque terme a un sens physique direct :</p>
+<ul>
+<li>le membre de gauche est l&#39;inertie d&#39;une parcelle de fluide, par unit&#233; de volume ;</li>
+<li>$-\nabla p$ est la force de pression par unit&#233; de volume : le fluide est pouss&#233; des r&#233;gions de haute pression vers les r&#233;gions de basse pression ;</li>
+<li>$\rho \mathbf g$ est le poids par unit&#233; de volume.</li>
+</ul>
+<p>Remarquons que l&#39;hydrostatique est contenue dans cette &#233;quation : si $\mathbf v = 0$, il reste $0 = -\nabla p + \rho \mathbf g$, c&#39;est-&#224;-dire $\nabla p = \rho \mathbf g$.</p>
+<p>&gt; <strong>Hypoth&#232;ses du mod&#232;le</strong> &gt; &gt; Fluide parfait : pas de viscosit&#233;, donc pas de frottement interne, et pas de force tangentielle sur les parois. Le fluide peut glisser le long d&#39;une paroi solide. Nous verrons que le fluide r&#233;el, lui, adh&#232;re &#224; la paroi.</p>
+<h3>5. L&#39;&#233;quation de Bernoulli</h3>
+<p>L&#39;&#233;quation d&#39;Euler est une &#233;quation vectorielle, souvent difficile &#224; r&#233;soudre. Mais dans un cas particulier tr&#232;s utile, elle se ram&#232;ne &#224; une relation scalaire simple.</p>
+<p>Supposons l&#39;&#233;coulement <strong>stationnaire</strong>, le fluide <strong>incompressible</strong> et <strong>parfait</strong>. Projetons l&#39;&#233;quation d&#39;Euler le long d&#39;une ligne de courant et int&#233;grons. On obtient</p>
+<p>$$p + \frac{1}{2}\rho v^2 + \rho g z = \text{constante le long d'une ligne de courant}.$$</p>
+<p>C&#39;est l&#39;<strong>&#233;quation de Bernoulli</strong>.</p>
+<p>Chaque terme est une &#233;nergie par unit&#233; de volume :</p>
+<ul>
+<li>$p$ : le travail que peuvent fournir les forces de pression ;</li>
+<li>$\frac{1}{2}\rho v^2$ : l&#39;&#233;nergie cin&#233;tique par unit&#233; de volume ;</li>
+<li>$\rho g z$ : l&#39;&#233;nergie potentielle de pesanteur par unit&#233; de volume.</li>
+</ul>
+<p>Bernoulli exprime donc la conservation de l&#39;&#233;nergie m&#233;canique d&#39;une parcelle de fluide, ce qui est coh&#233;rent : dans un fluide parfait, il n&#39;y a pas de frottement pour dissiper cette &#233;nergie en chaleur.</p>
+<h4>5.1 Les conditions d&#39;utilisation</h4>
+<p>L&#39;&#233;quation de Bernoulli est probablement l&#39;&#233;quation la plus souvent utilis&#233;e hors de son domaine de validit&#233;. Rappelons ses conditions :</p>
+<ul>
+<li>&#233;coulement stationnaire ;</li>
+<li>fluide incompressible ;</li>
+<li>viscosit&#233; n&#233;gligeable ;</li>
+<li>la constante est la m&#234;me <strong>le long d&#39;une ligne de courant donn&#233;e</strong>, pas n&#233;cessairement d&#39;une ligne de courant &#224; l&#39;autre.</li>
+</ul>
+<p>Si l&#39;une de ces conditions tombe, il faut revenir &#224; un bilan plus complet. En particulier, d&#232;s que la viscosit&#233; compte — tuyaux longs, &#233;coulements lents, proximit&#233; des parois — Bernoulli surestime syst&#233;matiquement ce que l&#39;&#233;coulement peut faire, parce qu&#39;il ignore les pertes d&#39;&#233;nergie.</p>
+<h4>5.2 L&#39;effet Venturi</h4>
+<p>Consid&#233;rons un tube horizontal dont la section se r&#233;tr&#233;cit. Par conservation de la masse, la vitesse augmente dans le r&#233;tr&#233;cissement. Par Bernoulli, &#224; altitude constante,</p>
+<p>$$p + \frac{1}{2}\rho v^2 = \text{constante},$$</p>
+<p>donc la pression diminue l&#224; o&#249; la vitesse augmente.</p>
+<p>C&#39;est l&#39;<strong>effet Venturi</strong>. Il est utilis&#233; dans les vaporisateurs, les trompes &#224; eau de laboratoire, certains d&#233;bitm&#232;tres, et il explique pourquoi une douche peut aspirer le rideau vers l&#39;int&#233;rieur, ou pourquoi deux bateaux qui se croisent de pr&#232;s ont tendance &#224; se rapprocher.</p>
+<p>Il faut cependant &#233;viter une formulation trompeuse que l&#39;on rencontre souvent : &#171; l&#39;air rapide a une basse pression &#187;. La vitesse seule ne d&#233;termine pas la pression. Ce qui est vrai, c&#39;est que <strong>le long d&#39;une m&#234;me ligne de courant</strong>, dans les conditions de Bernoulli, une augmentation de vitesse s&#39;accompagne d&#39;une diminution de pression. Comparer deux &#233;coulements diff&#233;rents, ou deux lignes de courant sans rapport, n&#39;a pas de sens avec cette seule formule.</p>
+<p>*[Simulation &#224; pr&#233;voir : tube de Venturi avec curseurs pour le d&#233;bit et le rapport des sections ; affichage simultan&#233; de la vitesse et de la pression le long du tube.]*</p>
+<h4>5.3 La formule de Torricelli</h4>
+<p>Un r&#233;servoir rempli d&#39;eau jusqu&#39;&#224; une hauteur $h$ au-dessus d&#39;un petit orifice : &#224; quelle vitesse l&#39;eau sort-elle ?</p>
+<p>Appliquons Bernoulli entre un point de la surface libre, o&#249; la pression est la pression atmosph&#233;rique et la vitesse pratiquement nulle si le r&#233;servoir est large, et un point du jet &#224; la sortie, o&#249; la pression est aussi la pression atmosph&#233;rique. Il reste</p>
+<p>$$\frac{1}{2}\rho v^2 = \rho g h, \qquad \text{donc} \qquad v = \sqrt{2gh}.$$</p>
+<p>C&#39;est la <strong>formule de Torricelli</strong>. La vitesse de sortie est celle qu&#39;acquerrait un corps en chute libre sur la hauteur $h$ : l&#39;&#233;nergie potentielle de la colonne d&#39;eau s&#39;est convertie en &#233;nergie cin&#233;tique du jet.</p>
+<h4>5.4 Une mise en garde : la portance d&#39;une aile</h4>
+<p>On explique souvent la portance d&#39;une aile d&#39;avion ainsi : l&#39;air va plus vite au-dessus de l&#39;aile, donc, par Bernoulli, la pression y est plus faible, donc l&#39;aile est aspir&#233;e vers le haut.</p>
+<p>La seconde partie du raisonnement est correcte : si l&#39;air va effectivement plus vite au-dessus, la pression y est effectivement plus faible, dans les conditions o&#249; Bernoulli s&#39;applique. Mais Bernoulli n&#39;explique pas <strong>pourquoi</strong> l&#39;air va plus vite au-dessus. L&#39;argument parfois donn&#233; — les particules d&#39;air s&#233;par&#233;es au bord d&#39;attaque devraient se retrouver en m&#234;me temps au bord de fuite — est faux : rien ne les y oblige, et l&#39;exp&#233;rience montre qu&#39;elles ne le font pas.</p>
+<p>L&#39;explication compl&#232;te demande de comprendre comment l&#39;aile d&#233;vie l&#39;air vers le bas et comment la circulation autour du profil s&#39;&#233;tablit, ce qui fait intervenir, de fa&#231;on subtile, la viscosit&#233; au bord de fuite. Nous y reviendrons apr&#232;s avoir introduit la viscosit&#233;. Retenons pour l&#39;instant qu&#39;une &#233;quation de conservation ne remplace pas l&#39;explication du m&#233;canisme.</p>
+<h4>5.5 Le paradoxe de d&#39;Alembert : le mod&#232;le annonce ses limites</h4>
+<p>Appliquons maintenant le fluide parfait &#224; un obstacle plong&#233; dans un &#233;coulement stationnaire, par exemple une sph&#232;re ou un cylindre. Le calcul donne un r&#233;sultat surprenant : la r&#233;sultante des forces de pression sur l&#39;obstacle est nulle. Pas de tra&#238;n&#233;e.</p>
+<p>C&#39;est le <strong>paradoxe de d&#39;Alembert</strong>. L&#39;exp&#233;rience dit &#233;videmment le contraire : il faut fournir un effort pour d&#233;placer un objet dans l&#39;eau ou dans l&#39;air.</p>
+<p>Le paradoxe n&#39;est pas une erreur de calcul. Il signale que l&#39;hypoth&#232;se &#171; viscosit&#233; exactement nulle &#187; n&#39;est pas une petite correction &#224; la r&#233;alit&#233;, m&#234;me pour l&#39;eau ou l&#39;air dont la viscosit&#233; est faible. Pr&#232;s d&#39;une paroi, la viscosit&#233;, aussi petite soit-elle, impose au fluide r&#233;el d&#39;adh&#233;rer &#224; la paroi, cr&#233;e une mince <strong>couche limite</strong>, et permet le d&#233;collement de l&#39;&#233;coulement et la formation d&#39;un sillage. C&#39;est ce sillage qui porte la tra&#238;n&#233;e.</p>
+<p>Nous avons donc besoin de deux ingr&#233;dients suppl&#233;mentaires, que nous introduirons dans les sections suivantes :</p>
+<ul>
+<li>la <strong>tension superficielle</strong>, qui gouverne les interfaces entre fluides : gouttes, m&#233;nisques, capillarit&#233; ;</li>
+<li>la <strong>viscosit&#233;</strong>, qui gouverne le frottement interne et conduira &#224; l&#39;&#233;quation de Navier-Stokes.</li>
+</ul>
+<h3>&#192; suivre</h3>
+<ul>
+<li>Tension superficielle, loi de Laplace, angle de contact.</li>
+<li>Capillarit&#233; et loi de Jurin ; pourquoi on ne peut pas aspirer l&#39;eau &#224; plus d&#39;environ dix m&#232;tres, et comment les arbres d&#233;passent cette limite.</li>
+<li>Viscosit&#233;, &#233;coulement de Couette, nombre de Reynolds.</li>
+<li>&#201;quation de Navier-Stokes comme bilan de quantit&#233; de mouvement.</li>
+<li>Deux cas simples : &#233;coulement de Poiseuille dans un tube, tra&#238;n&#233;e de Stokes sur une sph&#232;re.</li>
+<li>Couche limite, d&#233;collement et ouverture vers la turbulence.</li>
+</ul></div>
         <p><a href="../index.html">← Retour à Toute la Physique</a></p>
       </section>
     </main>
