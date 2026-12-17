@@ -1,6 +1,6 @@
 # Les fondements
 
-## Ch1. Pourquoi la thermodynamique ?
+## Pourquoi la thermodynamique ?
 
 Imaginons un récipient contenant un gaz.
 
@@ -26,7 +26,7 @@ Ces grandeurs permettent de décrire l'état macroscopique du système.
 
 **La thermodynamique ne cherche pas nécessairement à décrire comment le système évolue dans le détail. Elle cherche d'abord à déterminer quels états sont possibles et quels états sont des états d'équilibre.**
 
-## 2. Le système thermodynamique
+## Le système thermodynamique
 
 On appelle système thermodynamique une portion de l'univers que l'on décide d'étudier.
 
@@ -68,7 +68,7 @@ Le deuxième principe introduit l'entropie. Dans un système isolé, l'entropie 
 
 La température mesure l'état thermique ; la chaleur est une énergie transférée à cause d'une différence de température. Ne pas les confondre évite de nombreuses erreurs. Moteurs, pompes à chaleur et changements d'état illustrent concrètement les principes thermodynamiques.
 
-## 3. Les variables d'état
+## Les variables d'état
 
 Pour décrire un système, nous utilisons des grandeurs macroscopiques.
 
@@ -100,7 +100,7 @@ Il faut distinguer deux catégories de grandeurs :
 
 Cette distinction sera particulièrement utile lorsque nous étudierons les mélanges et les changements de phase.
 
-## 4. L'équilibre thermodynamique
+## L'équilibre thermodynamique
 
 Un système est à l'équilibre thermodynamique lorsque ses grandeurs macroscopiques ne présentent plus d'évolution spontanée et qu'il satisfait simultanément plusieurs conditions.
 
@@ -124,11 +124,11 @@ Les différentes phases présentes (liquide, solide, gaz) sont en équilibre les
 
 Un système peut être à l'équilibre thermique sans être à l'équilibre chimique. Il faut donc bien distinguer ces notions.
 
-## Ch2 — L'énergie interne
+## L'énergie interne
 
 Nous arrivons à la première des grandes fonctions thermodynamiques.
 
-## 1. Définition physique
+### Définition physique
 
 L'énergie interne, notée $U$, représente l'énergie microscopique totale contenue dans le système.
 
@@ -152,7 +152,7 @@ Plus précisément, en mécanique statistique, on identifiera cette énergie int
 
 Il est important de comprendre que $U$ est une fonction d'état : sa variation ne dépend que de l'état initial et de l'état final.
 
-## 2. Le premier principe
+## Le premier principe
 
 Le premier principe est une expression du principe de conservation de l'énergie.
 
@@ -176,7 +176,7 @@ Une précision importante : la chaleur et le travail ne sont pas des propriété
 
 C'est une distinction conceptuelle fondamentale.
 
-## Ch 3 — L'entropie
+## L'entropie
 
 L'entropie $S$ est une fonction d'état extensive qui intervient dans le deuxième principe.
 
@@ -194,7 +194,7 @@ L'entropie permet notamment de quantifier la dispersion de l'énergie et de cara
 
 Nous reviendrons longuement sur son interprétation.
 
-## Ch 4 — La température absolue
+## La température absolue
 
 La température est une grandeur intensive qui caractérise l'état thermique d'un système.
 
@@ -211,7 +211,7 @@ Elle signifie que la température est définie par la manière dont l'entropie v
 
 Cette définition conduit naturellement à l'échelle Kelvin et à la notion de zéro absolu.
 
-## Ch5 — Pourquoi la thermodynamique est-elle si puissante pour étudier les équilibres ?
+## Pourquoi la thermodynamique est-elle si puissante pour étudier les équilibres ?
 
 Imaginons deux corps initialement à des températures différentes, placés dans un récipient isolé.
 

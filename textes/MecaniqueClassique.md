@@ -60,17 +60,17 @@ Programme de simulation d'un système simple: progjava/Pendule.html
 
 ## Une méthode pour résoudre un problème
 
-1. Isoler le système : quel objet, quel ensemble d'objets ? Qu'est-ce qui est extérieur ?
+**Isoler le système** : quel objet, quel ensemble d'objets ? Qu'est-ce qui est extérieur ?
 
-2. Dessiner les forces : toutes, et seulement celles qui agissent sur le système choisi.
+**Dessiner les forces** : toutes, et seulement celles qui agissent sur le système choisi.
 
-3. Choisir un référentiel et des axes : le plus simple possible, quitte à ce qu'il ne soit pas « le plus naturel » au premier regard.
+**Choisir un référentiel et des axes** : le plus simple possible, quitte à ce qu'il ne soit pas « le plus naturel » au premier regard.
 
-4. Écrire la deuxième loi dans ces axes.
+**Écrire la deuxième loi** selon ces axes.
 
-5. Utiliser les conditions initiales : position et vitesse à $t=0$ ne sont pas des détails, ce sont elles qui sélectionnent une trajectoire parmi toutes celles que l'équation autorise.
+**Utiliser les conditions initiales** : position et vitesse à $t=0$ ne sont pas des détails, ce sont elles qui sélectionnent une trajectoire parmi toutes celles que l'équation autorise.
 
-6. Vérifier : unités, cas limites, symétries, conservations.
+**Vérifier** : unités, cas limites, symétries, conservations.
 Deux vérifications valent mieux qu'un long calcul : si $m \to 0$ ou $m \to \infty$, le résultat reste-t-il raisonnable ? Si le frottement devient nul, retrouve-t-on le cas sans frottement ?
 
 ## Où la mécanique classique touche à ses limites
