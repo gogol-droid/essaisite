@@ -24,6 +24,7 @@
           <figcaption>Illustration de M&#233;canique classique.</figcaption>
         </figure>
         <div class="topic-content"><h2>M&#233;canique classique</h2>
+<h3>Le point de vue de Newton</h3>
 <p>La m&#233;canique classique d&#233;crit le mouvement des objets &#224; notre &#233;chelle. Son id&#233;e directrice est simple : conna&#238;tre l&#39;&#233;tat d&#39;un syst&#232;me et les forces qui agissent sur lui permet de pr&#233;voir son &#233;volution. Mais cette simplicit&#233; est trompeuse. Tout le travail est dans deux mots : syst&#232;me et forces. Mal choisir le syst&#232;me, oublier une force, n&#233;gliger un frottement, et la pr&#233;vision devient fausse — m&#234;me si le calcul est juste. Cette page est donc une carte, pas un formulaire. Elle dit : par o&#249; commencer, quelles questions se poser, et o&#249; trouver les calculs d&#233;taill&#233;s.</p>
 <p>Chaque sous-page suit la m&#234;me m&#233;thode :</p>
 <p>1) isoler le syst&#232;me ;</p>
@@ -31,39 +32,252 @@
 <p>3) faire le calcul jusqu&#39;au bout ;</p>
 <p>4) v&#233;rifier : unit&#233;s, cas limites, conservations ;</p>
 <p>5) discuter : que se passe-t-il si on change une hypoth&#232;se ? Si un r&#233;sultat vous surprend, regardez presque toujours l&#39;&#233;tape 2. C&#39;est l&#224; que se cache la physique.</p>
-<h3>Rep&#233;rer le mouvement</h3>
+<h4>Rep&#233;rer le mouvement</h4>
 <p>La cin&#233;matique d&#233;crit position, vitesse et acc&#233;l&#233;ration sans chercher encore la cause du mouvement. Le choix d&#39;un r&#233;f&#233;rentiel est essentiel : une trajectoire et une vitesse n&#39;ont de sens qu&#39;en pr&#233;cisant depuis quel observateur on les mesure.</p>
 <p>Deux pi&#232;ges classiques :</p>
 <p>confondre trajectoire et mouvement : une m&#234;me trajectoire peut &#234;tre parcourue vite, lentement, dans un sens ou dans l&#39;autre ; l&#39;acc&#233;l&#233;ration n&#39;est pas simplement &#171; la vitesse qui augmente &#187;, c&#39;est la vitesse qui change — en valeur ou en direction. Un mouvement circulaire uniforme a une vitesse constante en norme, mais une acc&#233;l&#233;ration non nulle.</p>
 <p>La dynamique relie ce mouvement aux interactions. La relation fondamentale est $\vec{F}=m\vec{a}$ : la r&#233;sultante des forces impose une acc&#233;l&#233;ration proportionnelle et de m&#234;me direction.</p>
 <p>Attention au sens de lecture : $\vec{F}=m\vec{a}$ ne dit pas &#171; la force cr&#233;e le mouvement &#187;, elle dit &#171; connaissant les forces, on peut calculer comment le mouvement change &#187;. C&#39;est une &#233;quation d&#39;&#233;volution, pas une d&#233;finition de la force.</p>
-<p>Simulation d&#39;un satellite sous gravitation: <a href="../progjava/Binet.html">Binet.html</a></p>
+<p>Simulation d&#39;un satellite sous gravitation : <a href="../progjava/Binet.html">Binet.html</a></p>
 <p>Calcul de la trajectoire de deux corps autour de leur centre d&#39;inertie et d&#233;finition de la masse r&#233;duite, voir <a href="mecanique-classique-exemples-calculs.html">l&#39;orbite gravitationnelle &#224; deux corps</a>.</p>
 <p>Calcul des oscillations forc&#233;es et r&#233;sonance d&#39;un oscillateur harmonique, voir <a href="mecanique-classique-exemples-oscillateur.html">l&#39;oscillateur harmonique</a>.</p>
-<h3>Les trois lois de Newton</h3>
-<p><strong>La premi&#232;re loi</strong> , le principe d&#39;inertie affirme qu&#39;un objet conserve son repos ou son mouvement rectiligne uniforme lorsque la somme des forces est nulle. Ce n&#39;est pas une &#233;vidence. Pendant des si&#232;cles, on a cru qu&#39;il fallait une force pour entretenir un mouvement. Newton dit l&#39;inverse : il faut une force pour changer un mouvement. Le frottement nous trompe, parce qu&#39;il est presque toujours l&#224;. <strong>La deuxi&#232;me loi</strong> qui ennonce la proportionalit&#233; entre le vecteur force et acceleration, quantifie la r&#233;ponse d&#39;un objet &#224; une force. Enfin, <strong>la troisi&#232;me loi</strong>, le principe d&#39;action-r&#233;action rappelle que toute interaction est r&#233;ciproque : Si un objet A exerce une force sur un objet B, alors B exerce sur A une force &#233;gale et oppos&#233;e. Les deux forces ont m&#234;me intensit&#233; et directions oppos&#233;es, mais elles s&#39;appliquent sur deux objets distincts — Cons&#233;quence pratique : sur un sch&#233;ma de forces, chaque fl&#232;che doit avoir un auteur. Si une fl&#232;che n&#39;a pas d&#39;auteur identifiable, elle n&#39;a pas sa place sur le sch&#233;ma. Attention, action et r&#233;action ont m&#234;me intensit&#233; et directions oppos&#233;es, mais s&#39;appliquent sur deux objets distincts.</p>
+<h4>Les trois lois de Newton</h4>
+<p><strong>La premi&#232;re loi</strong> , le principe d&#39;inertie affirme qu&#39;un objet conserve son repos ou son mouvement rectiligne uniforme lorsque la somme des forces est nulle. Ce n&#39;est pas une &#233;vidence. Pendant des si&#232;cles, on a cru qu&#39;il fallait une force pour entretenir un mouvement. Newton dit l&#39;inverse : il faut une force pour changer un mouvement. Le frottement nous trompe, parce qu&#39;il est presque toujours l&#224;. <strong>La deuxi&#232;me loi</strong> qui &#233;nonce la proportionnalit&#233; entre le vecteur force et acc&#233;l&#233;ration, quantifie la r&#233;ponse d&#39;un objet &#224; une force. Enfin, <strong>la troisi&#232;me loi</strong>, le principe d&#39;action-r&#233;action rappelle que toute interaction est r&#233;ciproque. En m&#233;canique classique, toute force a une origine mat&#233;rielle : elle traduit l&#39;interaction du syst&#232;me &#233;tudi&#233; avec un autre objet mat&#233;riel. Si un objet A exerce une force sur un objet B, alors B exerce sur A une force &#233;gale et oppos&#233;e. Les deux forces ont m&#234;me intensit&#233; et directions oppos&#233;es, mais elles s&#39;appliquent sur deux objets distincts — Cons&#233;quence pratique : sur un sch&#233;ma de forces, chaque fl&#232;che doit avoir un auteur. Si une fl&#232;che n&#39;a pas d&#39;auteur identifiable, elle n&#39;a pas sa place sur le sch&#233;ma.</p>
 <p>&#224; retenir: Choisir le syst&#232;me, c&#39;est choisir sur quel objet on &#233;crit $\vec{F}=m\vec{a}$. Tout le reste en d&#233;coule.</p>
-<h3>Les grandeurs conserv&#233;es</h3>
+<h4>Les grandeurs conserv&#233;es</h4>
 <p>L&#39;&#233;nergie m&#233;canique associe l&#39;&#233;nergie cin&#233;tique au mouvement et l&#39;&#233;nergie potentielle &#224; la position. En l&#39;absence de frottements, elle se conserve : un pendule &#233;change ainsi continuellement &#233;nergie potentielle et &#233;nergie cin&#233;tique.</p>
 <p>Mais &#171; en l&#39;absence de frottements &#187; est une hypoth&#232;se forte. Avec frottement, l&#39;&#233;nergie m&#233;canique ne dispara&#238;t pas : elle se transforme, en g&#233;n&#233;ral en chaleur. C&#39;est pour cela qu&#39;un pendule r&#233;el finit par s&#39;arr&#234;ter, et qu&#39;un piston r&#233;el finit par s&#39;immobiliser — m&#234;me si, &#224; court terme, il oscille.</p>
 <p>La quantit&#233; de mouvement $\vec{p}=m\vec{v}$ se conserve pour un syst&#232;me isol&#233;. Le moment cin&#233;tique joue un r&#244;le analogue pour les rotations : il explique notamment la stabilit&#233; d&#39;une toupie ou l&#39;acc&#233;l&#233;ration d&#39;un patineur qui rapproche ses bras.</p>
 <p>Pourquoi chercher d&#39;abord ce qui se conserve ? Parce qu&#39;une conservation, c&#39;est une &#233;quation qu&#39;on obtient sans r&#233;soudre le mouvement en d&#233;tail. Avant tout calcul, demandez-vous : qu&#39;est-ce qui ne change pas ici ? Souvent, la moiti&#233; du probl&#232;me est d&#233;j&#224; r&#233;solue.</p>
-<p>Programme de simulation d&#39;un syst&#232;me simple: <a href="../progjava/Pendule.html">Pendule.html</a></p>
-<h3>Une m&#233;thode pour r&#233;soudre un probl&#232;me</h3>
+<p>Programme de simulation d&#39;un syst&#232;me simple : <a href="../progjava/Pendule.html">Pendule.html</a></p>
+<h4>Une m&#233;thode pour r&#233;soudre un probl&#232;me</h4>
 <p><strong>Isoler le syst&#232;me</strong> : quel objet, quel ensemble d&#39;objets ? Qu&#39;est-ce qui est ext&#233;rieur ?</p>
 <p><strong>Dessiner les forces</strong> : toutes, et seulement celles qui agissent sur le syst&#232;me choisi.</p>
 <p><strong>Choisir un r&#233;f&#233;rentiel et des axes</strong> : le plus simple possible, quitte &#224; ce qu&#39;il ne soit pas &#171; le plus naturel &#187; au premier regard.</p>
 <p><strong>&#201;crire la deuxi&#232;me loi</strong> selon ces axes.</p>
 <p><strong>Utiliser les conditions initiales</strong> : position et vitesse &#224; $t=0$ ne sont pas des d&#233;tails, ce sont elles qui s&#233;lectionnent une trajectoire parmi toutes celles que l&#39;&#233;quation autorise.</p>
 <p><strong>V&#233;rifier</strong> : unit&#233;s, cas limites, sym&#233;tries, conservations. Deux v&#233;rifications valent mieux qu&#39;un long calcul : si $m \to 0$ ou $m \to \infty$, le r&#233;sultat reste-t-il raisonnable ? Si le frottement devient nul, retrouve-t-on le cas sans frottement ?</p>
-<h3>O&#249; la m&#233;canique classique touche &#224; ses limites</h3>
+<h4>O&#249; la m&#233;canique classique touche &#224; ses limites</h4>
 <p>La m&#233;canique classique marche remarquablement bien — tant qu&#39;on reste dans son domaine : vitesses petites devant celle de la lumi&#232;re, objets grands devant l&#39;atome, frottements mod&#233;lisables simplement.</p>
 <p>Elle devient insuffisante quand :</p>
 <p>le frottement ne se laisse pas r&#233;sumer &#224; un seul coefficient ; le syst&#232;me est sensible aux conditions initiales — c&#39;est le chaos ; la chaleur entre en jeu : un piston qui bouge, ce n&#39;est plus seulement de la m&#233;canique, c&#39;est aussi de la thermodynamique ; les vitesses deviennent relativistes, ou les &#233;chelles quantiques. Savoir o&#249; un mod&#232;le s&#39;arr&#234;te, c&#39;est aussi de la physique. Un bon calcul classique n&#39;est pas celui qui pr&#233;tend tout expliquer, c&#39;est celui qui dit clairement ce qu&#39;il suppose.</p>
 <p>C&#39;est exactement ce qui se passe avec deux gaz s&#233;par&#233;s par un piston mobile : &#224; court terme, la m&#233;canique suffit &#224; d&#233;crire les oscillations du piston. &#192; long terme, il faut aussi la thermique pour comprendre pourquoi les temp&#233;ratures finissent par s&#39;&#233;galiser.</p>
-<p>→ programme de simulation de deux gaz s&#233;par&#233;s par un piston: <a href="../progjava/gazpiston.html">gazpiston.html</a></p>
-<h3>&#171; Par o&#249; commencer ? &#187;</h3>
-<p>Si vous d&#233;butez : cin&#233;matique → lois de Newton → pendule. Si vous voulez un calcul complet : orbite &#224; deux corps, puis oscillateur harmonique. Si vous voulez voir o&#249; le mod&#232;le se discute : le piston et la pression d&#39;&#233;quilibre. Et dans tous les cas : commencez par le syst&#232;me, pas par la formule.</p></div>
+<p>→ programme de simulation de deux gaz s&#233;par&#233;s par un piston : <a href="../progjava/gazpiston.html">gazpiston.html</a></p>
+<h4>&#171; Par o&#249; commencer ? &#187;</h4>
+<p>Si vous d&#233;butez : cin&#233;matique → lois de Newton → pendule. Si vous voulez un calcul complet : orbite &#224; deux corps, puis oscillateur harmonique. Si vous voulez voir o&#249; le mod&#232;le se discute : le piston et la pression d&#39;&#233;quilibre. Et dans tous les cas : commencez par le syst&#232;me, pas par la formule.</p>
+<h3>Un autre point de vue, le lagrangien</h3>
+<p><strong>Lagrange : quand Newton devient trop lourd</strong> Newton est parfait pour un point, une force, un mouvement. Mais d&#232;s qu&#39;on a des liaisons — tiges rigides, poulies, glissi&#232;res — il faut calculer des forces de contrainte qu&#39;on ne cherche m&#234;me pas &#224; conna&#238;tre.</p>
+<p>Lagrange propose un autre chemin : choisir des coordonn&#233;es qui respectent d&#233;j&#224; les contraintes, puis travailler avec l&#39;&#233;nergie.</p>
+<p>Pour le double pendule, on n&#39;a besoin que de deux nombres : les deux angles $\theta_1$ et $\theta_2$. On &#233;crit $L = T - V$, diff&#233;rence entre l&#39;&#233;nergie cin&#233;tique et l&#39;&#233;nergie potentielle et on applique une seule formule, et on obtient les deux &#233;quations du mouvement, sans jamais calculer les tensions.</p>
+<p><strong>l&#39;id&#233;e d&#39;action</strong> C&#39;est un concept profond, dont le champ d&#39;application s&#39;&#233;tend au-del&#224; de la m&#233;canique classique.</p>
+<p>On d&#233;finit l&#39;<strong>action</strong> entre deux instants $t_1$ et $t_2$ :</p>
+<p>$$ S=\int_{t_1}^{t_2} L\,dt=\int_{t_1}^{t_2}(T-V)\,dt $$</p>
+<p>Le principe de moindre action, plus exactement principe d&#39;action stationnaire, dit :</p>
+<p>&gt; Entre toutes les trajectoires imaginables qui relient la m&#234;me configuration de d&#233;part &#224; la m&#234;me configuration d&#39;arriv&#233;e, la trajectoire r&#233;ellement suivie est celle qui rend l&#39;action $S$ stationnaire.</p>
+<p>Les &#233;quations de Lagrange sont exactement la traduction math&#233;matique de ce principe.</p>
+<h4>Le cycliste, pour fixer les id&#233;es</h4>
+<p>Imaginez un cycliste qui part de chez lui &#224; midi et doit arriver chez sa tante &#224; 14 h pile, dans le m&#234;me village. Pendant ces deux heures, il gagne des points en s&#39;&#233;loignant de la mairie, mais il se fatigue comme le carr&#233; de sa vitesse. S&#39;il reste pr&#232;s de la mairie, il ne se fatigue pas mais ne gagne rien. S&#39;il part tr&#232;s loin, il gagne beaucoup de points, mais le retour en catastrophe lui co&#251;tera tr&#232;s cher, car rouler deux fois plus vite co&#251;te quatre fois plus cher. Le bon trajet est un compromis sur tout le parcours. Le lagrangien $L=T-V$ est ce bilan instantan&#233;, co&#251;t moins gain, et l&#39;action $S=\int L\,dt$ est le bilan total. La particule, elle, ne planifie rien : l&#39;analogie sert seulement &#224; comprendre la structure math&#233;matique.</p>
+<h4>Le changement de point de vue</h4>
+<p>En optimisation ordinaire, on cherche un nombre $x$ qui minimise une fonction $f(x)$. La condition est :</p>
+<p>$$f'(x)=0$$</p>
+<p>En calcul des variations, on cherche une <strong>fonction</strong> $q(t)$ qui rend stationnaire une <strong>fonctionnelle</strong>, c&#39;est-&#224;-dire un nombre qui d&#233;pend de toute la fonction :</p>
+<p>$$S[q]=\int_{t_1}^{t_2} F(q,\dot q,t)\,dt$$</p>
+<p>Ici :</p>
+<ul>
+<li>$q(t)$ est la trajectoire, ou la courbe, inconnue ;</li>
+<li>$\dot q(t)$ est sa d&#233;riv&#233;e ;</li>
+<li>$F$ est le co&#251;t instantan&#233;, ou l&#39;int&#233;grande ;</li>
+<li>$S[q]$ est le co&#251;t total accumul&#233;.</li>
+</ul>
+<p>En m&#233;canique, $F=L=T-V$. Pour le cycliste, $F$ est fatigue moins gain. Pour la brachistochrone, $F$ sera li&#233; au temps de parcours.</p>
+<p>On impose en g&#233;n&#233;ral les extr&#233;mit&#233;s :</p>
+<p>$$q(t_1)=q_1, \qquad q(t_2)=q_2$$</p>
+<p>Question : quelle fonction $q(t)$ rend $S[q]$ stationnaire ?</p>
+<p>#### L&#39;id&#233;e : d&#233;former un peu la trajectoire</p>
+<p>Supposons qu&#39;on ait une trajectoire candidate $q(t)$. On la d&#233;forme l&#233;g&#232;rement :</p>
+<p>$$q(t) \longrightarrow q(t)+\varepsilon\eta(t)$$</p>
+<p>o&#249; :</p>
+<ul>
+<li>$\varepsilon$ est un petit nombre ;</li>
+<li>$\eta(t)$ est une d&#233;formation arbitraire, mais qui respecte les extr&#233;mit&#233;s fix&#233;es.</li>
+</ul>
+<p>Donc :</p>
+<p>$$\eta(t_1)=0, \qquad \eta(t_2)=0$$</p>
+<p>On ne d&#233;place ni le d&#233;part ni l&#39;arriv&#233;e. On d&#233;forme seulement l&#39;int&#233;rieur du trajet. Pour le cycliste : m&#234;me d&#233;part &#224; 12 h, m&#234;me arriv&#233;e &#224; 14 h, mais un itin&#233;raire l&#233;g&#232;rement diff&#233;rent entre les deux.</p>
+<p>On regarde alors comment $S$ change au premier ordre en $\varepsilon$. Si $q(t)$ est vraiment stationnaire, ce changement du premier ordre doit &#234;tre nul, quelle que soit la d&#233;formation $\eta(t)$.</p>
+<p>C&#39;est l&#39;analogue de $f'(x)=0$ : au minimum, une petite variation de $x$ ne change $f$ qu&#39;au second ordre.</p>
+<p>#### Le calcul, une fois pour toutes</p>
+<p>On &#233;crit :</p>
+<p>$$S(\varepsilon)=\int_{t_1}^{t_2} F(q+\varepsilon\eta,\dot q+\varepsilon\dot\eta,t)\,dt$$</p>
+<p>On d&#233;rive par rapport &#224; $\varepsilon$, puis on fait $\varepsilon=0$ :</p>
+<p>$$\left.\frac{dS}{d\varepsilon}\right|_{\varepsilon=0}=\int_{t_1}^{t_2}\left(\frac{\partial F}{\partial q}\eta+\frac{\partial F}{\partial\dot q}\dot\eta\right)dt$$</p>
+<p>On veut que ce soit nul pour toute d&#233;formation $\eta$ nulle aux extr&#233;mit&#233;s.</p>
+<p>Le terme g&#234;nant est celui en $\dot\eta$, car on voudrait factoriser $\eta$ partout. On int&#232;gre par parties :</p>
+<p>$$\int_{t_1}^{t_2}\frac{\partial F}{\partial\dot q}\dot\eta\,dt=\left[\frac{\partial F}{\partial\dot q}\eta\right]_{t_1}^{t_2}-\int_{t_1}^{t_2}\frac{d}{dt}\left(\frac{\partial F}{\partial\dot q}\right)\eta\,dt$$</p>
+<p>Le terme de bord est nul, parce que $\eta(t_1)=\eta(t_2)=0$. C&#39;est exactement l&#224; qu&#39;on utilise les extr&#233;mit&#233;s fix&#233;es.</p>
+<p>Il reste :</p>
+<p>$$\delta S=\int_{t_1}^{t_2}\left[\frac{\partial F}{\partial q}-\frac{d}{dt}\left(\frac{\partial F}{\partial\dot q}\right)\right]\eta(t)\,dt=0$$</p>
+<p>Et ceci doit &#234;tre vrai pour <strong>toute</strong> d&#233;formation $\eta(t)$.</p>
+<p>La seule fa&#231;on, c&#39;est que le crochet soit nul partout :</p>
+<p>$$\frac{d}{dt}\left(\frac{\partial F}{\partial\dot q}\right)-\frac{\partial F}{\partial q}=0$$</p>
+<p>Voil&#224; l&#39;&#233;quation d&#39;Euler-Lagrange. En m&#233;canique, $F=L$, et on retrouve l&#39;&#233;quation de Lagrange.</p>
+<p>Le raisonnement intuitif est le suivant : si le crochet &#233;tait positif quelque part, on pourrait choisir une d&#233;formation $\eta$ concentr&#233;e l&#224;, positive, et $\delta S$ ne serait pas nul. Donc le crochet doit s&#39;annuler en chaque instant.</p>
+<p>#### Le lagrangien</p>
+<p>Pour les syst&#232;mes m&#233;caniques usuels, on d&#233;finit :</p>
+<p>$$ L = T - V $$</p>
+<p>o&#249; :</p>
+<ul>
+<li>$T$ est l&#39;&#233;nergie cin&#233;tique totale ;</li>
+<li>$V$ est l&#39;&#233;nergie potentielle totale, quand les forces d&#233;rivent d&#39;un potentiel, par exemple la pesanteur ou un ressort.</li>
+</ul>
+<p>Attention au signe : c&#39;est bien $T-V$, pas $T+V$. L&#39;&#233;nergie m&#233;canique totale, elle, vaut $E=T+V$. Le lagrangien n&#39;est pas l&#39;&#233;nergie. C&#39;est un objet de calcul, mais un objet pratique et efficace.</p>
+<p>Toute la m&#233;canique du syst&#232;me est contenue dans une seule fonction :</p>
+<p>$$ L(q_1,\dots,q_n,\dot q_1,\dots,\dot q_n,t) $$</p>
+<p>#### Les &#233;quations de Lagrange</p>
+<p>Pour chaque coordonn&#233;e g&#233;n&#233;ralis&#233;e $q_i$, on &#233;crit :</p>
+<p>$$ \frac{d}{dt}\left(\frac{\partial L}{\partial \dot q_i}\right)-\frac{\partial L}{\partial q_i}=0 $$</p>
+<p>Il y a donc une &#233;quation par degr&#233; de libert&#233;.</p>
+<p>C&#39;est tout. Toute la m&#233;thode tient dans cette formule.</p>
+<p>La recette pratique devient :</p>
+<p>1. Choisir les coordonn&#233;es g&#233;n&#233;ralis&#233;es $q_i$. 2. &#201;crire les positions en fonction des $q_i$. 3. Calculer $T$. 4. Calculer $V$. 5. Former $L=T-V$. 6. Appliquer l&#39;&#233;quation de Lagrange pour chaque $q_i$. 7. On obtient les &#233;quations du mouvement.</p>
+<p>On ne dessine plus les forces de liaison. On ne projette plus de vecteurs. On d&#233;rive une fonction scalaire.</p>
+<p>C&#39;est une fa&#231;on tr&#232;s diff&#233;rente de penser la m&#233;canique : Newton dit &#171; &#224; chaque instant, la force produit l&#39;acc&#233;l&#233;ration &#187;, Lagrange dit &#171; sur tout le trajet, la nature choisit la trajectoire qui rend $\int (T-V)\,dt$ stationnaire &#187;.</p>
+<p>Historiquement, ce n&#39;est pas Lagrange qui a invent&#233; l&#39;id&#233;e d&#39;un coup. On peut raconter la filiation ainsi, sans trop la simplifier :</p>
+<p>1. <strong>Fermat</strong> : la lumi&#232;re suit le trajet de dur&#233;e stationnaire. D&#39;o&#249; la r&#233;fraction. 2. <strong>Le probl&#232;me de la brachistochrone</strong>, pos&#233; par Jean Bernoulli en 1696 : quelle courbe fait descendre une bille le plus vite possible entre deux points ? L&#224;, on ne cherche plus un nombre optimal, on cherche une <strong>courbe</strong> optimale. Le temps de parcours est une int&#233;grale qui d&#233;pend de la courbe et de sa pente, donc de $q$ et de $q'$. 3. <strong>Euler, puis Lagrange</strong> : ils cr&#233;ent le calcul des variations, l&#39;outil g&#233;n&#233;ral pour optimiser une int&#233;grale du type $\int\; F(q,q',t)\,dt$. L&#39;&#233;quation d&#39;Euler-Lagrange en sort. 4. <strong>Maupertuis, puis Hamilton</strong> : ils reconnaissent que la m&#233;canique elle-m&#234;me peut s&#39;&#233;crire sous cette forme, avec $F=L=T-V$.</p>
+<p>Le saut conceptuel, c&#39;est donc :</p>
+<p>&gt; Au lieu de demander &#171; quelle force agit maintenant ? &#187;, on demande &#171; quel trajet complet rend stationnaire un bilan accumul&#233; le long du trajet ? &#187; &gt; Imaginez un cycliste qui doit partir &#224; midi et arriver &#224; 14 h, mais qui gagne des points en s&#39;&#233;loignant de la mairie et se fatigue comme le carr&#233; de sa vitesse. Il ne choisira ni de rester sur place, ni de sprinter tr&#232;s loin et revenir en catastrophe : il cherchera le meilleur compromis sur tout le trajet. Le lagrangien $L=T-V$ est exactement ce bilan instantan&#233;, co&#251;t moins gain, et l&#39;action $S=\int\; L\,dt$ est le bilan total. La m&#233;canique de Lagrange dit que la trajectoire r&#233;elle est celle qui rend ce bilan stationnaire.</p>
+<p>Dans la vision newtonienne, on donne &#224; un instant :</p>
+<ul>
+<li>les positions ;</li>
+<li>les vitesses ;</li>
+<li>les lois des forces.</li>
+</ul>
+<p>Alors, &#171; en principe &#187;, tout le futur est d&#233;termin&#233;. C&#39;est le fameux d&#233;mon de Laplace : un esprit qui conna&#238;trait parfaitement l&#39;&#233;tat de l&#39;univers &#224; un instant et toutes les lois pourrait calculer tout le pass&#233; et tout l&#39;avenir.</p>
+<p>Mais &#171; en principe &#187; cache deux difficult&#233;s tr&#232;s r&#233;elles :</p>
+<ul>
+<li>on ne conna&#238;t jamais les conditions initiales avec une pr&#233;cision infinie ;</li>
+<li>m&#234;me si les lois sont d&#233;terministes, le calcul peut devenir pratiquement impossible, par exemple dans un syst&#232;me chaotique comme le double pendule, o&#249; une erreur minuscule grandit exponentiellement.</li>
+</ul>
+<p>&gt; <strong>Un peu de philosophie : le futur d&#233;coule-t-il du pr&#233;sent ?</strong> &gt; &gt; La formulation de Newton part des conditions initiales : position et vitesse maintenant, lois des forces, et le futur en d&#233;coule. Celle de Lagrange semble faire l&#39;inverse : on fixe le d&#233;part, l&#39;arriv&#233;e et la dur&#233;e, et la trajectoire en d&#233;coule. Faut-il y voir une finalit&#233; dans la nature, comme si la particule savait o&#249; elle doit aller ? &gt; &gt; En m&#233;canique classique, non. Les deux formulations d&#233;crivent la m&#234;me trajectoire, elles ne font que coder l&#39;information diff&#233;remment : par la vitesse de d&#233;part, ou par le point d&#39;arriv&#233;e. Le cycliste qui doit arriver chez sa tante &#224; 14 h planifie vraiment. La particule, elle, ne planifie rien. &gt; &gt; Reste une question plus profonde. M&#234;me si les lois classiques sont d&#233;terministes, nous ne connaissons jamais les conditions initiales parfaitement, et le chaos amplifie les plus petites erreurs. D&#233;terministe ne veut donc pas dire pr&#233;visible. Et la m&#233;canique quantique, o&#249; toutes les trajectoires contribuent avec un poids $e^{iS/\hbar}$, rouvre la question : l&#39;univers est-il, au fond, parfaitement d&#233;terministe, ou seulement en apparence &#224; notre &#233;chelle ? La m&#233;canique classique ne permet pas de trancher. Elle permet au moins de poser la question proprement.</p>
+<p>##### Le rapprochement avec la m&#233;canique quantique est r&#233;el, mais pas l&#224; o&#249; on l&#39;attend</p>
+<p>En m&#233;canique quantique, dans la formulation de Feynman, on calcule l&#39;amplitude de probabilit&#233; pour aller d&#39;un point de d&#233;part &#224; un point d&#39;arriv&#233;e en sommant sur <strong>toutes</strong> les trajectoires imaginables, chacune avec un poids :</p>
+<p>$$e^{iS/\hbar}$$</p>
+<p>o&#249; $S$ est pr&#233;cis&#233;ment l&#39;action classique $\int (T-V)\,dt$ de cette trajectoire.</p>
+<p>Toutes les trajectoires contribuent, mais elles interf&#232;rent. Quand $\hbar$ est tr&#232;s petit devant les actions en jeu, les contributions se d&#233;truisent presque toutes, sauf autour de la trajectoire o&#249; $S$ est stationnaire. On retrouve alors la trajectoire classique.</p>
+<p>Donc :</p>
+<ul>
+<li><strong>classique</strong> : une trajectoire, celle d&#39;action stationnaire ;</li>
+<li><strong>quantique, &#224; la Feynman</strong> : toutes les trajectoires, pond&#233;r&#233;es par $e^{iS/\hbar}$, et la trajectoire classique &#233;merge par interf&#233;rences.</li>
+</ul>
+<p>En revanche, la m&#233;canique quantique ne dit pas simplement &#171; on fixe l&#39;arriv&#233;e et la trajectoire en d&#233;coule &#187;. Elle dit : si on pr&#233;pare un &#233;tat initial et qu&#39;on mesure une position finale, on peut calculer une probabilit&#233; d&#39;obtenir tel r&#233;sultat. Le r&#233;sultat individuel n&#39;est pas d&#233;termin&#233; par la th&#233;orie standard. C&#39;est l&#224; qu&#39;entre l&#39;ind&#233;terminisme quantique, ou du moins le d&#233;bat sur son interpr&#233;tation.</p>
+<p>Il faut donc &#233;viter de confondre :</p>
+<ul>
+<li>formulation par conditions aux limites, qui existe d&#233;j&#224; en classique et reste d&#233;terministe ;</li>
+<li>ind&#233;terminisme quantique, qui concerne les r&#233;sultats de mesure.</li>
+</ul>
+<h3>Passons aux exemples</h3>
+<h4>Le pendule simple</h4>
+<p>Avec Lagrange, le pendule n&#39;a en r&#233;alit&#233; qu&#39;un seul degr&#233; de libert&#233;, son angle $\theta$. La longueur du fil est fixe, le calcul de la tension n&#39;est pas n&#233;cessaire pour d&#233;crire le mouvement.</p>
+<p>Masse $m$, longueur $\ell$, angle $\theta$ par rapport &#224; la verticale.</p>
+<p>La vitesse vaut $\ell\dot\theta$, donc :</p>
+<p>$$ T=\frac12 m\ell^2\dot\theta^2 $$</p>
+<p>Si on prend l&#39;origine des potentiels au point le plus bas :</p>
+<p>$$ V=mg\ell(1-\cos\theta) $$</p>
+<p>&#192; une constante pr&#232;s, on peut aussi &#233;crire $V=-mg\ell\cos\theta$. Une constante dans $V$ ne change pas les &#233;quations, car elle dispara&#238;t quand on d&#233;rive.</p>
+<p>Donc :</p>
+<p>$$ L=\frac12 m\ell^2\dot\theta^2+mg\ell\cos\theta $$</p>
+<p>Lagrange pour $q=\theta$ :</p>
+<p>$$ \frac{\partial L}{\partial \dot\theta}=m\ell^2\dot\theta, \qquad \frac{d}{dt}\left(\frac{\partial L}{\partial \dot\theta}\right)=m\ell^2\ddot\theta, \qquad \frac{\partial L}{\partial\theta}=-mg\ell\sin\theta $$</p>
+<p>Donc :</p>
+<p>$$ m\ell^2\ddot\theta+mg\ell\sin\theta=0 $$</p>
+<p>soit :</p>
+<p>$$ \ddot\theta+\frac{g}{\ell}\sin\theta=0 $$</p>
+<p>C&#39;est l&#39;&#233;quation exacte du pendule, sans approximation des petits angles, et sans jamais avoir calcul&#233; la tension du fil.</p>
+<p>Si $\theta$ est petit, $\sin\theta\simeq\theta$, et on retrouve l&#39;oscillateur harmonique :</p>
+<p>$$ \ddot\theta+\frac{g}{\ell}\theta\simeq 0 $$</p>
+<p>Remarquez le point essentiel : la non-lin&#233;arit&#233; du pendule tient dans ce $\sin\theta$. C&#39;est elle qui, dans le double pendule, finira par produire le chaos.</p>
+<h4>L&#39;oscillateur harmonique</h4>
+<p>Masse $m$, ressort de raideur $k$, position $x$ compt&#233;e depuis l&#39;&#233;quilibre.</p>
+<p>$$ T=\frac12 m\dot x^2, \qquad V=\frac12 kx^2 $$</p>
+<p>Donc :</p>
+<p>$$ L=\frac12 m\dot x^2-\frac12 kx^2 $$</p>
+<p>On applique Lagrange pour $q=x$ :</p>
+<p>$$ \frac{\partial L}{\partial \dot x}=m\dot x, \qquad \frac{d}{dt}\left(\frac{\partial L}{\partial \dot x}\right)=m\ddot x, \qquad \frac{\partial L}{\partial x}=-kx $$</p>
+<p>Donc :</p>
+<p>$$ m\ddot x+kx=0 $$</p>
+<p>On retrouve l&#39;&#233;quation connue. Rien de nouveau ici, sinon la m&#233;thode.</p>
+<h4>Le double pendule</h4>
+<p>Ici, la deuxi&#232;me masse est accroch&#233;e &#224; la premi&#232;re. Ce n&#39;est pas deux pendules coupl&#233;s par un ressort : le couplage viendra surtout de l&#39;&#233;nergie cin&#233;tique, via un terme crois&#233; en $\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$.</p>
+<p>#### 1. Le syst&#232;me et les coordonn&#233;es g&#233;n&#233;ralis&#233;es</p>
+<p>On prend :</p>
+<ul>
+<li>une premi&#232;re masse $m_1$, au bout d&#39;une tige rigide de longueur $\ell_1$ ;</li>
+<li>une deuxi&#232;me masse $m_2$, au bout d&#39;une tige rigide de longueur $\ell_2$, accroch&#233;e &#224; $m_1$ ;</li>
+<li>$\theta_1$ : angle de la premi&#232;re tige par rapport &#224; la verticale descendante ;</li>
+<li>$\theta_2$ : angle de la deuxi&#232;me tige par rapport &#224; la verticale descendante.</li>
+</ul>
+<p>Il y a 2 degr&#233;s de libert&#233; :</p>
+<p>$$q_1=\theta_1, \qquad q_2=\theta_2$$</p>
+<p>On place l&#39;origine au pivot fixe, $x$ horizontal, $y$ vertical vers le haut.</p>
+<p>Positions :</p>
+<p>$$x_1=\ell_1\sin\theta_1, \qquad y_1=-\ell_1\cos\theta_1$$</p>
+<p>$$x_2=\ell_1\sin\theta_1+\ell_2\sin\theta_2, \qquad y_2=-\ell_1\cos\theta_1-\ell_2\cos\theta_2$$</p>
+<p>#### 2. &#201;nergie cin&#233;tique T</p>
+<p>$$v_1^2=\ell_1^2\dot\theta_1^2$$</p>
+<p>$$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
+<p><strong>*explication</strong>*</p>
+<p>La vitesse de $m_2$ se d&#233;compose en :</p>
+<p>$$\vec v_2 = \vec v_1 + \vec v_{2/1}$$</p>
+<p>o&#249; $\vec v_{2/1}$ est la vitesse de $m_2$ par rapport &#224; $m_1$, c&#39;est-&#224;-dire la vitesse due &#224; la rotation de la deuxi&#232;me tige autour de $m_1$.</p>
+<p>Leurs normes sont imm&#233;diates :</p>
+<p>$$|\vec v_1|=\ell_1|\dot\theta_1|, \qquad |\vec v_{2/1}|=\ell_2|\dot\theta_2|$$</p>
+<p>Et surtout, leurs directions sont perpendiculaires respectivement &#224; la premi&#232;re et &#224; la deuxi&#232;me tige. L&#39;angle entre $\vec v_1$ et $\vec v_{2/1}$ est donc le m&#234;me que l&#39;angle entre les deux tiges, c&#39;est-&#224;-dire, au signe pr&#232;s :</p>
+<p>$$\theta_1-\theta_2$$</p>
+<p>Il ne reste plus qu&#39;&#224; appliquer Al-Kashi, c&#39;est-&#224;-dire la loi des cosinus, au triangle des vitesses :</p>
+<p>$$v_2^2=v_1^2+v_{2/1}^2+2\,v_1v_{2/1}\cos(\theta_1-\theta_2)$$</p>
+<p>En rempla&#231;ant par les expressions sign&#233;es $\ell_1\dot\theta_1$ et $\ell_2\dot\theta_2$, on obtient directement :</p>
+<p>$$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
+<p>Le terme crois&#233; en $\cos(\theta_1-\theta_2)$ est le cœur du couplage. Il dit que la vitesse de $m_2$ d&#233;pend de l&#39;angle relatif des deux tiges.</p>
+<p>Donc :</p>
+<p>$$T=\frac12(m_1+m_2)\ell_1^2\dot\theta_1^2+\frac12m_2\ell_2^2\dot\theta_2^2+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
+<p>#### 3. &#201;nergie potentielle V</p>
+<p>Avec $y$ vers le haut, $V=mgy$ :</p>
+<p>$$V=-(m_1+m_2)g\ell_1\cos\theta_1-m_2g\ell_2\cos\theta_2$$</p>
+<p>#### 4. Le lagrangien L=T-V</p>
+<p>$$L=\frac12(m_1+m_2)\ell_1^2\dot\theta_1^2+\frac12m_2\ell_2^2\dot\theta_2^2+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)+(m_1+m_2)g\ell_1\cos\theta_1+m_2g\ell_2\cos\theta_2$$</p>
+<p>L est consid&#233;r&#233;e ensuite comme une fonction de quatre variables ind&#233;pendantes : $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$.</p>
+<p>On va appliquer deux fois :</p>
+<p>$$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot q_i}\right)-\frac{\partial L}{\partial q_i}=0$$</p>
+<p>#### 5. &#201;quation pour $\theta_1$</p>
+<p>D&#39;abord la d&#233;riv&#233;e partielle par rapport &#224; $\dot\theta_1$, en gardant $\theta_1,\theta_2,\dot\theta_2$ constants :</p>
+<p>$$\frac{\partial L}{\partial\dot\theta_1}=(m_1+m_2)\ell_1^2\dot\theta_1+m_2\ell_1\ell_2\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
+<p>C&#39;est le moment conjugu&#233; $p_1$. Remarquez qu&#39;il ne d&#233;pend pas seulement de $\dot\theta_1$ : il contient aussi $\dot\theta_2$. Les deux pendules sont coupl&#233;s d&#232;s le niveau des moments.</p>
+<p>Ensuite, d&#233;riv&#233;e totale par rapport au temps, le long du mouvement r&#233;el :</p>
+<p>$$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot\theta_1}\right)=(m_1+m_2)\ell_1^2\ddot\theta_1+m_2\ell_1\ell_2\ddot\theta_2\cos(\theta_1-\theta_2)-m_2\ell_1\ell_2\dot\theta_2\sin(\theta_1-\theta_2)(\dot\theta_1-\dot\theta_2)$$</p>
+<p>Puis la d&#233;riv&#233;e partielle par rapport &#224; $\theta_1$, en gardant $\dot\theta_1,\dot\theta_2,\theta_2$ constants :</p>
+<p>$$\frac{\partial L}{\partial\theta_1}=-m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\sin(\theta_1-\theta_2)-(m_1+m_2)g\ell_1\sin\theta_1$$</p>
+<p>On soustrait, et apr&#232;s simplification des termes en $\dot\theta_1\dot\theta_2$, on obtient la premi&#232;re &#233;quation du mouvement :</p>
+<p>$$(m_1+m_2)\ell_1\ddot\theta_1+m_2\ell_2\ddot\theta_2\cos(\theta_1-\theta_2)+m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)+(m_1+m_2)g\sin\theta_1=0$$</p>
+<p>#### 6. &#201;quation pour $\theta_2$</p>
+<p>M&#234;me m&#233;thode.</p>
+<p>D&#233;riv&#233;e partielle par rapport &#224; $\dot\theta_2$, &#224; $\theta_1,\theta_2,\dot\theta_1$ constants :</p>
+<p>$$\frac{\partial L}{\partial\dot\theta_2}=m_2\ell_2^2\dot\theta_2+m_2\ell_1\ell_2\dot\theta_1\cos(\theta_1-\theta_2)$$</p>
+<p>D&#233;riv&#233;e totale en temps :</p>
+<p>$$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot\theta_2}\right)=m_2\ell_2^2\ddot\theta_2+m_2\ell_1\ell_2\ddot\theta_1\cos(\theta_1-\theta_2)-m_2\ell_1\ell_2\dot\theta_1\sin(\theta_1-\theta_2)(\dot\theta_1-\dot\theta_2)$$</p>
+<p>D&#233;riv&#233;e partielle par rapport &#224; $\theta_2$, &#224; $\dot\theta_1,\dot\theta_2,\theta_1$ constants. Attention au signe : d&#233;river $\cos(\theta_1-\theta_2)$ par rapport &#224; $\theta_2$ donne $+\sin(\theta_1-\theta_2)$.</p>
+<p>$$\frac{\partial L}{\partial\theta_2}=+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\sin(\theta_1-\theta_2)-m_2g\ell_2\sin\theta_2$$</p>
+<p>Apr&#232;s soustraction et simplification, deuxi&#232;me &#233;quation du mouvement :</p>
+<p>$$\ell_2\ddot\theta_2+\ell_1\ddot\theta_1\cos(\theta_1-\theta_2)-\ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)+g\sin\theta_2=0$$</p>
+<p>#### 7. R&#233;sultat</p>
+<p>Les deux &#233;quations sont <strong>coupl&#233;es</strong> : $\ddot\theta_1$ d&#233;pend de $\ddot\theta_2$, et r&#233;ciproquement. Elles sont aussi <strong>non lin&#233;aires</strong> : $\sin\theta_1$, $\sin\theta_2$, $\cos(\theta_1-\theta_2)$, $\dot\theta_1^2$, $\dot\theta_2^2$.</p>
+<p>C&#39;est cette non-lin&#233;arit&#233; qui rend le chaos possible &#224; grande amplitude.</p>
+<p>Pour une simulation, on les r&#233;&#233;crit sous forme matricielle, afin d&#39;isoler $\ddot\theta_1$ et $\ddot\theta_2$ &#224; chaque pas de temps :</p>
+<p>$$\begin{pmatrix} (m_1+m_2)\ell_1 & m_2\ell_2\cos(\theta_1-\theta_2) \\ \ell_1\cos(\theta_1-\theta_2) & \ell_2 \end{pmatrix} \begin{pmatrix} \ddot\theta_1 \\ \ddot\theta_2 \end{pmatrix} = \begin{pmatrix} -m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)-(m_1+m_2)g\sin\theta_1 \\ \ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)-g\sin\theta_2 \end{pmatrix}$$</p>
+<p>&#192; chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les acc&#233;l&#233;rations angulaires, et on avance d&#39;un petit pas de temps. C&#39;est exactement ce que ferait votre programme JavaScript.</p>
+<p>#### V&#233;rification rapide</p>
+<p>Si les angles sont petits, $\sin\theta\simeq\theta$, $\cos(\theta_1-\theta_2)\simeq1$, et les termes en $\dot\theta^2$ sont n&#233;gligeables au second ordre. Les &#233;quations deviennent lin&#233;aires : on retrouve deux oscillateurs coupl&#233;s, avec modes normaux et battements, sans chaos.</p>
+<p>Le chaos n&#39;appara&#238;t que lorsqu&#39;on sort de cette approximation.</p>
+<p>Pour voir une simulation du double pendule : <a href="../progjava/Double-Pendule.html">Double-Pendule.html</a></p></div>
         <p><a href="../index.html">← Retour à Toute la Physique</a></p>
       </section>
     </main>

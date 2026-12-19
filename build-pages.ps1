@@ -41,7 +41,7 @@ function Convert-Paragraph([string]$text) {
     $page = $pages | Where-Object { $_.Page.Replace("\", "/") -eq $route } | Select-Object -First 1
     if ($page) {
       $href = $route
-    } elseif ($route -match '^progjava[\\/](?<fileName>[a-z0-9._-]+\.html)$') {
+    } elseif ($route -match '(?i)^progjava[\\/](?<fileName>[a-z0-9._-]+\.html)$') {
       $fileName = $Matches.fileName
       $programPath = Join-Path $root "progjava\$fileName"
       if (-not (Test-Path -LiteralPath $programPath -PathType Leaf)) {
