@@ -240,11 +240,17 @@ C'est tout. Toute la méthode tient dans cette formule.
 La recette pratique devient :
 
 1. Choisir les coordonnées généralisées $q_i$.
+
 2. Écrire les positions en fonction des $q_i$.
+
 3. Calculer $T$.
+
 4. Calculer $V$.
+
 5. Former $L=T-V$.
+
 6. Appliquer l'équation de Lagrange pour chaque $q_i$.
+
 7. On obtient les équations du mouvement.
 
 On ne dessine plus les forces de liaison. On ne projette plus de vecteurs. On dérive une fonction scalaire.
