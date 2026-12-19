@@ -254,8 +254,11 @@ C'est une façon très différente de penser la mécanique : Newton dit « à ch
 Historiquement, ce n'est pas Lagrange qui a inventé l'idée d'un coup. On peut raconter la filiation ainsi, sans trop la simplifier :
 
 1. **Fermat** : la lumière suit le trajet de durée stationnaire. D'où la réfraction.
+
 2. **Le problème de la brachistochrone**, posé par Jean Bernoulli en 1696 : quelle courbe fait descendre une bille le plus vite possible entre deux points ? Là, on ne cherche plus un nombre optimal, on cherche une **courbe** optimale. Le temps de parcours est une intégrale qui dépend de la courbe et de sa pente, donc de $q$ et de $q'$.
+
 3. **Euler, puis Lagrange** : ils créent le calcul des variations, l'outil général pour optimiser une intégrale du type $\int\; F(q,q',t)\,dt$. L'équation d'Euler-Lagrange en sort.
+
 4. **Maupertuis, puis Hamilton** : ils reconnaissent que la mécanique elle-même peut s'écrire sous cette forme, avec $F=L=T-V$.
 
 Le saut conceptuel, c'est donc :
@@ -421,7 +424,7 @@ $$v_1^2=\ell_1^2\dot\theta_1^2$$
 
 $$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$
 
-***explication***
+***pourquoi ce terme croisé?***
 
 La vitesse de $m_2$ se décompose en :
 
@@ -517,7 +520,7 @@ Pour une simulation, on les réécrit sous forme matricielle, afin d'isoler $\dd
 
 $$\begin{pmatrix} (m_1+m_2)\ell_1 & m_2\ell_2\cos(\theta_1-\theta_2) \\ \ell_1\cos(\theta_1-\theta_2) & \ell_2 \end{pmatrix} \begin{pmatrix} \ddot\theta_1 \\ \ddot\theta_2 \end{pmatrix} = \begin{pmatrix} -m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)-(m_1+m_2)g\sin\theta_1 \\ \ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)-g\sin\theta_2 \end{pmatrix}$$
 
-À chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les accélérations angulaires, et on avance d'un petit pas de temps. C'est exactement ce que ferait votre programme JavaScript.
+À chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les accélérations angulaires, et on avance d'un petit pas de temps. C'est exactement ce que fait le programme de simulation ci dessous.
 
 #### Vérification rapide
 

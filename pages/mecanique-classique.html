@@ -143,7 +143,10 @@
 <p>On ne dessine plus les forces de liaison. On ne projette plus de vecteurs. On d&#233;rive une fonction scalaire.</p>
 <p>C&#39;est une fa&#231;on tr&#232;s diff&#233;rente de penser la m&#233;canique : Newton dit &#171; &#224; chaque instant, la force produit l&#39;acc&#233;l&#233;ration &#187;, Lagrange dit &#171; sur tout le trajet, la nature choisit la trajectoire qui rend $\int (T-V)\,dt$ stationnaire &#187;.</p>
 <p>Historiquement, ce n&#39;est pas Lagrange qui a invent&#233; l&#39;id&#233;e d&#39;un coup. On peut raconter la filiation ainsi, sans trop la simplifier :</p>
-<p>1. <strong>Fermat</strong> : la lumi&#232;re suit le trajet de dur&#233;e stationnaire. D&#39;o&#249; la r&#233;fraction. 2. <strong>Le probl&#232;me de la brachistochrone</strong>, pos&#233; par Jean Bernoulli en 1696 : quelle courbe fait descendre une bille le plus vite possible entre deux points ? L&#224;, on ne cherche plus un nombre optimal, on cherche une <strong>courbe</strong> optimale. Le temps de parcours est une int&#233;grale qui d&#233;pend de la courbe et de sa pente, donc de $q$ et de $q'$. 3. <strong>Euler, puis Lagrange</strong> : ils cr&#233;ent le calcul des variations, l&#39;outil g&#233;n&#233;ral pour optimiser une int&#233;grale du type $\int\; F(q,q',t)\,dt$. L&#39;&#233;quation d&#39;Euler-Lagrange en sort. 4. <strong>Maupertuis, puis Hamilton</strong> : ils reconnaissent que la m&#233;canique elle-m&#234;me peut s&#39;&#233;crire sous cette forme, avec $F=L=T-V$.</p>
+<p>1. <strong>Fermat</strong> : la lumi&#232;re suit le trajet de dur&#233;e stationnaire. D&#39;o&#249; la r&#233;fraction.</p>
+<p>2. <strong>Le probl&#232;me de la brachistochrone</strong>, pos&#233; par Jean Bernoulli en 1696 : quelle courbe fait descendre une bille le plus vite possible entre deux points ? L&#224;, on ne cherche plus un nombre optimal, on cherche une <strong>courbe</strong> optimale. Le temps de parcours est une int&#233;grale qui d&#233;pend de la courbe et de sa pente, donc de $q$ et de $q'$.</p>
+<p>3. <strong>Euler, puis Lagrange</strong> : ils cr&#233;ent le calcul des variations, l&#39;outil g&#233;n&#233;ral pour optimiser une int&#233;grale du type $\int\; F(q,q',t)\,dt$. L&#39;&#233;quation d&#39;Euler-Lagrange en sort.</p>
+<p>4. <strong>Maupertuis, puis Hamilton</strong> : ils reconnaissent que la m&#233;canique elle-m&#234;me peut s&#39;&#233;crire sous cette forme, avec $F=L=T-V$.</p>
 <p>Le saut conceptuel, c&#39;est donc :</p>
 <p>&gt; Au lieu de demander &#171; quelle force agit maintenant ? &#187;, on demande &#171; quel trajet complet rend stationnaire un bilan accumul&#233; le long du trajet ? &#187; &gt; Imaginez un cycliste qui doit partir &#224; midi et arriver &#224; 14 h, mais qui gagne des points en s&#39;&#233;loignant de la mairie et se fatigue comme le carr&#233; de sa vitesse. Il ne choisira ni de rester sur place, ni de sprinter tr&#232;s loin et revenir en catastrophe : il cherchera le meilleur compromis sur tout le trajet. Le lagrangien $L=T-V$ est exactement ce bilan instantan&#233;, co&#251;t moins gain, et l&#39;action $S=\int\; L\,dt$ est le bilan total. La m&#233;canique de Lagrange dit que la trajectoire r&#233;elle est celle qui rend ce bilan stationnaire.</p>
 <p>Dans la vision newtonienne, on donne &#224; un instant :</p>
@@ -225,7 +228,7 @@
 <p>#### 2. &#201;nergie cin&#233;tique T</p>
 <p>$$v_1^2=\ell_1^2\dot\theta_1^2$$</p>
 <p>$$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
-<p><strong>*explication</strong>*</p>
+<p><strong>*pourquoi ce terme crois&#233;?</strong>*</p>
 <p>La vitesse de $m_2$ se d&#233;compose en :</p>
 <p>$$\vec v_2 = \vec v_1 + \vec v_{2/1}$$</p>
 <p>o&#249; $\vec v_{2/1}$ est la vitesse de $m_2$ par rapport &#224; $m_1$, c&#39;est-&#224;-dire la vitesse due &#224; la rotation de la deuxi&#232;me tige autour de $m_1$.</p>
@@ -273,7 +276,7 @@
 <p>C&#39;est cette non-lin&#233;arit&#233; qui rend le chaos possible &#224; grande amplitude.</p>
 <p>Pour une simulation, on les r&#233;&#233;crit sous forme matricielle, afin d&#39;isoler $\ddot\theta_1$ et $\ddot\theta_2$ &#224; chaque pas de temps :</p>
 <p>$$\begin{pmatrix} (m_1+m_2)\ell_1 & m_2\ell_2\cos(\theta_1-\theta_2) \\ \ell_1\cos(\theta_1-\theta_2) & \ell_2 \end{pmatrix} \begin{pmatrix} \ddot\theta_1 \\ \ddot\theta_2 \end{pmatrix} = \begin{pmatrix} -m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)-(m_1+m_2)g\sin\theta_1 \\ \ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)-g\sin\theta_2 \end{pmatrix}$$</p>
-<p>&#192; chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les acc&#233;l&#233;rations angulaires, et on avance d&#39;un petit pas de temps. C&#39;est exactement ce que ferait votre programme JavaScript.</p>
+<p>&#192; chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les acc&#233;l&#233;rations angulaires, et on avance d&#39;un petit pas de temps. C&#39;est exactement ce que fait le programme de simulation ci dessous.</p>
 <p>#### V&#233;rification rapide</p>
 <p>Si les angles sont petits, $\sin\theta\simeq\theta$, $\cos(\theta_1-\theta_2)\simeq1$, et les termes en $\dot\theta^2$ sont n&#233;gligeables au second ordre. Les &#233;quations deviennent lin&#233;aires : on retrouve deux oscillateurs coupl&#233;s, avec modes normaux et battements, sans chaos.</p>
 <p>Le chaos n&#39;appara&#238;t que lorsqu&#39;on sort de cette approximation.</p>
