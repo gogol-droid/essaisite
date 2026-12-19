@@ -172,10 +172,10 @@ function Convert-Markdown([string]$content) {
     } elseif ($line -match "^\s*-\s+(.+?)\s*$") {
       Write-Paragraph
       $listItems.Add($Matches[1])
-    } elseif ($line -match "^\s*#{1,3}\s*$") {
+    } elseif ($line -match "^\s*#{1,5}\s*$") {
       Write-List
       Write-Paragraph
-    } elseif ($line -match "^\s*(#{1,3})\s+(.+?)\s*$") {
+    } elseif ($line -match "^\s*(#{1,5})\s+(.+?)\s*$") {
       Write-List
       Write-Paragraph
       $level = [Math]::Min($Matches[1].Length + 1, 6)

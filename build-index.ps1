@@ -32,9 +32,9 @@ function Convert-Markdown([string]$content) {
   }
 
   foreach ($line in ($content -split "`r?`n")) {
-    if ($line -match "^\s*#{1,3}\s*$") {
+    if ($line -match "^\s*#{1,5}\s*$") {
       Write-Paragraph
-    } elseif ($line -match "^\s*(#{1,3})\s+(.+?)\s*$") {
+    } elseif ($line -match "^\s*(#{1,5})\s+(.+?)\s*$") {
       Write-Paragraph
       $level = [Math]::Min($Matches[1].Length + 1, 6)
       $heading = [System.Net.WebUtility]::HtmlEncode($Matches[2].Trim("* ").Trim())

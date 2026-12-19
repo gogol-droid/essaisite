@@ -56,7 +56,7 @@ Les textes peuvent être écrits dans les fichiers Markdown du dossier `textes`.
 .\build-pages.ps1
 ```
 
-Ce script ne surveille pas les fichiers et ne lance aucune mise à jour automatique. Il transforme les titres Markdown (`#`, `##`, `###`), les paragraphes, le gras, les listes non ordonnées introduites par `-` et les tableaux Markdown en HTML.
+Ce script ne surveille pas les fichiers et ne lance aucune mise à jour automatique. Il transforme les titres Markdown (de `#` à `#####`), les paragraphes, le gras, les listes non ordonnées introduites par `-` et les tableaux Markdown en HTML. Les titres sont décalés d'un niveau dans les pages pour réserver le `<h1>` au titre de la page : `#` devient `<h2>` et `####` devient `<h5>`.
 
 ### Formules LaTeX
 

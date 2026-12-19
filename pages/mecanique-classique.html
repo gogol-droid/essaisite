@@ -43,7 +43,7 @@
 <p>Calcul des oscillations forc&#233;es et r&#233;sonance d&#39;un oscillateur harmonique, voir <a href="mecanique-classique-exemples-oscillateur.html">l&#39;oscillateur harmonique</a>.</p>
 <h4>Les trois lois de Newton</h4>
 <p><strong>La premi&#232;re loi</strong> , le principe d&#39;inertie affirme qu&#39;un objet conserve son repos ou son mouvement rectiligne uniforme lorsque la somme des forces est nulle. Ce n&#39;est pas une &#233;vidence. Pendant des si&#232;cles, on a cru qu&#39;il fallait une force pour entretenir un mouvement. Newton dit l&#39;inverse : il faut une force pour changer un mouvement. Le frottement nous trompe, parce qu&#39;il est presque toujours l&#224;. <strong>La deuxi&#232;me loi</strong> qui &#233;nonce la proportionnalit&#233; entre le vecteur force et acc&#233;l&#233;ration, quantifie la r&#233;ponse d&#39;un objet &#224; une force. Enfin, <strong>la troisi&#232;me loi</strong>, le principe d&#39;action-r&#233;action rappelle que toute interaction est r&#233;ciproque. En m&#233;canique classique, toute force a une origine mat&#233;rielle : elle traduit l&#39;interaction du syst&#232;me &#233;tudi&#233; avec un autre objet mat&#233;riel. Si un objet A exerce une force sur un objet B, alors B exerce sur A une force &#233;gale et oppos&#233;e. Les deux forces ont m&#234;me intensit&#233; et directions oppos&#233;es, mais elles s&#39;appliquent sur deux objets distincts — Cons&#233;quence pratique : sur un sch&#233;ma de forces, chaque fl&#232;che doit avoir un auteur. Si une fl&#232;che n&#39;a pas d&#39;auteur identifiable, elle n&#39;a pas sa place sur le sch&#233;ma.</p>
-<p>&#224; retenir: Choisir le syst&#232;me, c&#39;est choisir sur quel objet on &#233;crit $\vec{F}=m\vec{a}$. Tout le reste en d&#233;coule.</p>
+<p>&#192; retenir : choisir le syst&#232;me, c&#39;est choisir sur quel objet on &#233;crit $\vec{F}=m\vec{a}$. Tout le reste en d&#233;coule.</p>
 <h4>Les grandeurs conserv&#233;es</h4>
 <p>L&#39;&#233;nergie m&#233;canique associe l&#39;&#233;nergie cin&#233;tique au mouvement et l&#39;&#233;nergie potentielle &#224; la position. En l&#39;absence de frottements, elle se conserve : un pendule &#233;change ainsi continuellement &#233;nergie potentielle et &#233;nergie cin&#233;tique.</p>
 <p>Mais &#171; en l&#39;absence de frottements &#187; est une hypoth&#232;se forte. Avec frottement, l&#39;&#233;nergie m&#233;canique ne dispara&#238;t pas : elle se transforme, en g&#233;n&#233;ral en chaleur. C&#39;est pour cela qu&#39;un pendule r&#233;el finit par s&#39;arr&#234;ter, et qu&#39;un piston r&#233;el finit par s&#39;immobiliser — m&#234;me si, &#224; court terme, il oscille.</p>
@@ -68,8 +68,8 @@
 <h3>Un autre point de vue, le lagrangien</h3>
 <p><strong>Lagrange : quand Newton devient trop lourd</strong> Newton est parfait pour un point, une force, un mouvement. Mais d&#232;s qu&#39;on a des liaisons — tiges rigides, poulies, glissi&#232;res — il faut calculer des forces de contrainte qu&#39;on ne cherche m&#234;me pas &#224; conna&#238;tre.</p>
 <p>Lagrange propose un autre chemin : choisir des coordonn&#233;es qui respectent d&#233;j&#224; les contraintes, puis travailler avec l&#39;&#233;nergie.</p>
-<p>Pour le double pendule, on n&#39;a besoin que de deux nombres : les deux angles $\theta_1$ et $\theta_2$. On &#233;crit $L = T - V$, diff&#233;rence entre l&#39;&#233;nergie cin&#233;tique et l&#39;&#233;nergie potentielle et on applique une seule formule, et on obtient les deux &#233;quations du mouvement, sans jamais calculer les tensions.</p>
-<p><strong>l&#39;id&#233;e d&#39;action</strong> C&#39;est un concept profond, dont le champ d&#39;application s&#39;&#233;tend au-del&#224; de la m&#233;canique classique.</p>
+<p>Pour le double pendule, on n&#39;a besoin que de deux nombres : les deux angles $\theta_1$ et $\theta_2$. On &#233;crit $L = T - V$, diff&#233;rence entre l&#39;&#233;nergie cin&#233;tique et l&#39;&#233;nergie potentielle, puis on applique une seule formule pour obtenir les deux &#233;quations du mouvement, sans jamais calculer les tensions.</p>
+<p><strong>L&#39;id&#233;e de l&#39;action</strong> C&#39;est un concept profond, dont le champ d&#39;application s&#39;&#233;tend au-del&#224; de la m&#233;canique classique.</p>
 <p>On d&#233;finit l&#39;<strong>action</strong> entre deux instants $t_1$ et $t_2$ :</p>
 <p>$$ S=\int_{t_1}^{t_2} L\,dt=\int_{t_1}^{t_2}(T-V)\,dt $$</p>
 <p>Le principe de moindre action, plus exactement principe d&#39;action stationnaire, dit :</p>
@@ -167,7 +167,7 @@
 <li>on ne conna&#238;t jamais les conditions initiales avec une pr&#233;cision infinie ;</li>
 <li>m&#234;me si les lois sont d&#233;terministes, le calcul peut devenir pratiquement impossible, par exemple dans un syst&#232;me chaotique comme le double pendule, o&#249; une erreur minuscule grandit exponentiellement.</li>
 </ul>
-<p><strong>Un peu de philosophie : le futur est il entierement determin&#233; par le pr&#233;sent ?</strong> La formulation de Newton part des conditions initiales : position et vitesse maintenant, lois des forces, et le futur en d&#233;coule. Celle de Lagrange semble faire l&#39;inverse : on fixe le d&#233;part, l&#39;arriv&#233;e et la dur&#233;e, et la trajectoire en d&#233;coule. Faut-il y voir une finalit&#233; dans la nature, comme si la particule savait o&#249; elle doit aller ? En m&#233;canique classique, non. Les deux formulations d&#233;crivent la m&#234;me trajectoire, elles ne font que coder l&#39;information diff&#233;remment : par la vitesse de d&#233;part, ou par le point d&#39;arriv&#233;e. Le cycliste qui doit arriver chez sa tante &#224; 14 h planifie vraiment. La particule, elle, ne planifie rien.</p>
+<p><strong>Un peu de philosophie : le futur est-il enti&#232;rement d&#233;termin&#233; par le pr&#233;sent ?</strong> La formulation de Newton part des conditions initiales : position et vitesse maintenant, lois des forces, et le futur en d&#233;coule. Celle de Lagrange semble faire l&#39;inverse : on fixe le d&#233;part, l&#39;arriv&#233;e et la dur&#233;e, et la trajectoire en d&#233;coule. Faut-il y voir une finalit&#233; dans la nature, comme si la particule savait o&#249; elle doit aller ? En m&#233;canique classique, non. Les deux formulations d&#233;crivent la m&#234;me trajectoire, elles ne font que coder l&#39;information diff&#233;remment : par la vitesse de d&#233;part, ou par le point d&#39;arriv&#233;e. Le cycliste qui doit arriver chez sa tante &#224; 14 h planifie vraiment. La particule, elle, ne planifie rien.</p>
 <p>Reste une question plus profonde. M&#234;me si les lois classiques sont d&#233;terministes, nous ne connaissons jamais les conditions initiales parfaitement, et le chaos amplifie les plus petites erreurs. D&#233;terministe ne veut donc pas dire pr&#233;visible. Et la m&#233;canique quantique, o&#249; toutes les trajectoires contribuent avec un poids $e^{iS/\hbar}$, rouvre la question : l&#39;univers est-il, au fond, parfaitement d&#233;terministe, ou seulement en apparence &#224; notre &#233;chelle ? La m&#233;canique classique ne permet pas de trancher. Elle permet au moins de poser la question proprement.</p>
 <h4>Le rapprochement avec la m&#233;canique quantique est r&#233;el, mais pas l&#224; o&#249; on l&#39;attend</h4>
 <p>En m&#233;canique quantique, dans la formulation de Feynman, on calcule l&#39;amplitude de probabilit&#233; pour aller d&#39;un point de d&#233;part &#224; un point d&#39;arriv&#233;e en sommant sur <strong>toutes</strong> les trajectoires imaginables, chacune avec un poids :</p>
@@ -235,17 +235,17 @@
 <h4>2. &#201;nergie cin&#233;tique T</h4>
 <p>$$v_1^2=\ell_1^2\dot\theta_1^2$$</p>
 <p>$$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
-<p><strong>*pourquoi ce terme crois&#233;?</strong>*</p>
+<p><strong>Pourquoi ce terme crois&#233; ?</strong></p>
 <p>La vitesse de $m_2$ se d&#233;compose en :</p>
 <p>$$\vec v_2 = \vec v_1 + \vec v_{2/1}$$</p>
 <p>o&#249; $\vec v_{2/1}$ est la vitesse de $m_2$ par rapport &#224; $m_1$, c&#39;est-&#224;-dire la vitesse due &#224; la rotation de la deuxi&#232;me tige autour de $m_1$.</p>
-<p>Leurs normes sont imm&#233;diates :</p>
-<p>$$|\vec v_1|=\ell_1|\dot\theta_1|, \qquad |\vec v_{2/1}|=\ell_2|\dot\theta_2|$$</p>
-<p>Et surtout, leurs directions sont perpendiculaires respectivement &#224; la premi&#232;re et &#224; la deuxi&#232;me tige. L&#39;angle entre $\vec v_1$ et $\vec v_{2/1}$ est donc le m&#234;me que l&#39;angle entre les deux tiges, c&#39;est-&#224;-dire, au signe pr&#232;s :</p>
+<p>Les vecteurs sont tangents aux deux tiges. Leur produit scalaire vaut :</p>
+<p>$$\vec v_1\cdot\vec v_{2/1}=\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
+<p>En effet, l&#39;angle entre les directions tangentes est le m&#234;me que l&#39;angle entre les deux tiges, &#224; un signe pr&#232;s :</p>
 <p>$$\theta_1-\theta_2$$</p>
-<p>Il ne reste plus qu&#39;&#224; appliquer Al-Kashi, c&#39;est-&#224;-dire la loi des cosinus, au triangle des vitesses :</p>
-<p>$$v_2^2=v_1^2+v_{2/1}^2+2\,v_1v_{2/1}\cos(\theta_1-\theta_2)$$</p>
-<p>En rempla&#231;ant par les expressions sign&#233;es $\ell_1\dot\theta_1$ et $\ell_2\dot\theta_2$, on obtient directement :</p>
+<p>La relation $\vec v_2=\vec v_1+\vec v_{2/1}$ donne alors :</p>
+<p>$$v_2^2=v_1^2+v_{2/1}^2+2\vec v_1\cdot\vec v_{2/1}$$</p>
+<p>Avec $v_1^2=\ell_1^2\dot\theta_1^2$ et $v_{2/1}^2=\ell_2^2\dot\theta_2^2$, on obtient :</p>
 <p>$$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
 <p>Le terme crois&#233; en $\cos(\theta_1-\theta_2)$ est le cœur du couplage. Il dit que la vitesse de $m_2$ d&#233;pend de l&#39;angle relatif des deux tiges.</p>
 <p>Donc :</p>
@@ -283,7 +283,7 @@
 <p>C&#39;est cette non-lin&#233;arit&#233; qui rend le chaos possible &#224; grande amplitude.</p>
 <p>Pour une simulation, on les r&#233;&#233;crit sous forme matricielle, afin d&#39;isoler $\ddot\theta_1$ et $\ddot\theta_2$ &#224; chaque pas de temps :</p>
 <p>$$\begin{pmatrix} (m_1+m_2)\ell_1 & m_2\ell_2\cos(\theta_1-\theta_2) \\ \ell_1\cos(\theta_1-\theta_2) & \ell_2 \end{pmatrix} \begin{pmatrix} \ddot\theta_1 \\ \ddot\theta_2 \end{pmatrix} = \begin{pmatrix} -m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)-(m_1+m_2)g\sin\theta_1 \\ \ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)-g\sin\theta_2 \end{pmatrix}$$</p>
-<p>&#192; chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les acc&#233;l&#233;rations angulaires, et on avance d&#39;un petit pas de temps. C&#39;est exactement ce que fait le programme de simulation ci dessous.</p>
+<p>&#192; chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les acc&#233;l&#233;rations angulaires, et on avance d&#39;un petit pas de temps. C&#39;est exactement ce que fait le programme de simulation ci-dessous.</p>
 <h4>V&#233;rification rapide</h4>
 <p>Si les angles sont petits, $\sin\theta\simeq\theta$, $\cos(\theta_1-\theta_2)\simeq1$, et les termes en $\dot\theta^2$ sont n&#233;gligeables au second ordre. Les &#233;quations deviennent lin&#233;aires : on retrouve deux oscillateurs coupl&#233;s, avec modes normaux et battements, sans chaos.</p>
 <p>Le chaos n&#39;appara&#238;t que lorsqu&#39;on sort de cette approximation.</p>

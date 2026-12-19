@@ -45,7 +45,7 @@ Ce n'est pas une évidence. Pendant des siècles, on a cru qu'il fallait une for
 **La deuxième loi** qui énonce la proportionnalité entre le vecteur force et accélération, quantifie la réponse d'un objet à une force.
 Enfin, **la troisième loi**, le principe d'action-réaction rappelle que toute interaction est réciproque. En mécanique classique, toute force a une origine matérielle : elle traduit l'interaction du système étudié avec un autre objet matériel. Si un objet A exerce une force sur un objet B, alors B exerce sur A une force égale et opposée. Les deux forces ont même intensité et directions opposées, mais elles s'appliquent sur deux objets distincts — Conséquence pratique : sur un schéma de forces, chaque flèche doit avoir un auteur. Si une flèche n'a pas d'auteur identifiable, elle n'a pas sa place sur le schéma.
 
-à retenir: Choisir le système, c'est choisir sur quel objet on écrit $\vec{F}=m\vec{a}$. Tout le reste en découle.
+À retenir : choisir le système, c'est choisir sur quel objet on écrit $\vec{F}=m\vec{a}$. Tout le reste en découle.
 
 ### Les grandeurs conservées
 
@@ -105,9 +105,9 @@ Newton est parfait pour un point, une force, un mouvement. Mais dès qu'on a des
 
 Lagrange propose un autre chemin : choisir des coordonnées qui respectent déjà les contraintes, puis travailler avec l'énergie.
 
-Pour le double pendule, on n'a besoin que de deux nombres : les deux angles $\theta_1$ et $\theta_2$. On écrit $L = T - V$, différence entre l'énergie cinétique et l'énergie potentielle et on applique une seule formule, et on obtient les deux équations du mouvement, sans jamais calculer les tensions.
+Pour le double pendule, on n'a besoin que de deux nombres : les deux angles $\theta_1$ et $\theta_2$. On écrit $L = T - V$, différence entre l'énergie cinétique et l'énergie potentielle, puis on applique une seule formule pour obtenir les deux équations du mouvement, sans jamais calculer les tensions.
 
-**l'idée d'action**
+**L'idée de l'action**
 C'est un concept profond, dont le champ d'application s'étend au-delà de la mécanique classique.
 
 On définit l'**action** entre deux instants $t_1$ et $t_2$ :
@@ -286,7 +286,7 @@ Mais « en principe » cache deux difficultés très réelles :
 - on ne connaît jamais les conditions initiales avec une précision infinie ;
 - même si les lois sont déterministes, le calcul peut devenir pratiquement impossible, par exemple dans un système chaotique comme le double pendule, où une erreur minuscule grandit exponentiellement.
 
-**Un peu de philosophie : le futur est il entierement determiné par le présent ?**
+**Un peu de philosophie : le futur est-il entièrement déterminé par le présent ?**
 La formulation de Newton part des conditions initiales : position et vitesse maintenant, lois des forces, et le futur en découle. Celle de Lagrange semble faire l'inverse : on fixe le départ, l'arrivée et la durée, et la trajectoire en découle. Faut-il y voir une finalité dans la nature, comme si la particule savait où elle doit aller ?
 En mécanique classique, non. Les deux formulations décrivent la même trajectoire, elles ne font que coder l'information différemment : par la vitesse de départ, ou par le point d'arrivée. Le cycliste qui doit arriver chez sa tante à 14 h planifie vraiment. La particule, elle, ne planifie rien.
 
@@ -429,7 +429,7 @@ $$v_1^2=\ell_1^2\dot\theta_1^2$$
 
 $$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$
 
-***pourquoi ce terme croisé?***
+**Pourquoi ce terme croisé ?**
 
 La vitesse de $m_2$ se décompose en :
 
@@ -437,19 +437,19 @@ $$\vec v_2 = \vec v_1 + \vec v_{2/1}$$
 
 où $\vec v_{2/1}$ est la vitesse de $m_2$ par rapport à $m_1$, c'est-à-dire la vitesse due à la rotation de la deuxième tige autour de $m_1$.
 
-Leurs normes sont immédiates :
+Les vecteurs sont tangents aux deux tiges. Leur produit scalaire vaut :
 
-$$|\vec v_1|=\ell_1|\dot\theta_1|, \qquad |\vec v_{2/1}|=\ell_2|\dot\theta_2|$$
+$$\vec v_1\cdot\vec v_{2/1}=\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$
 
-Et surtout, leurs directions sont perpendiculaires respectivement à la première et à la deuxième tige. L'angle entre $\vec v_1$ et $\vec v_{2/1}$ est donc le même que l'angle entre les deux tiges, c'est-à-dire, au signe près :
+En effet, l'angle entre les directions tangentes est le même que l'angle entre les deux tiges, à un signe près :
 
 $$\theta_1-\theta_2$$
 
-Il ne reste plus qu'à appliquer Al-Kashi, c'est-à-dire la loi des cosinus, au triangle des vitesses :
+La relation $\vec v_2=\vec v_1+\vec v_{2/1}$ donne alors :
 
-$$v_2^2=v_1^2+v_{2/1}^2+2\,v_1v_{2/1}\cos(\theta_1-\theta_2)$$
+$$v_2^2=v_1^2+v_{2/1}^2+2\vec v_1\cdot\vec v_{2/1}$$
 
-En remplaçant par les expressions signées $\ell_1\dot\theta_1$ et $\ell_2\dot\theta_2$, on obtient directement :
+Avec $v_1^2=\ell_1^2\dot\theta_1^2$ et $v_{2/1}^2=\ell_2^2\dot\theta_2^2$, on obtient :
 
 $$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$
 
@@ -525,7 +525,7 @@ Pour une simulation, on les réécrit sous forme matricielle, afin d'isoler $\dd
 
 $$\begin{pmatrix} (m_1+m_2)\ell_1 & m_2\ell_2\cos(\theta_1-\theta_2) \\ \ell_1\cos(\theta_1-\theta_2) & \ell_2 \end{pmatrix} \begin{pmatrix} \ddot\theta_1 \\ \ddot\theta_2 \end{pmatrix} = \begin{pmatrix} -m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)-(m_1+m_2)g\sin\theta_1 \\ \ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)-g\sin\theta_2 \end{pmatrix}$$
 
-À chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les accélérations angulaires, et on avance d'un petit pas de temps. C'est exactement ce que fait le programme de simulation ci dessous.
+À chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les accélérations angulaires, et on avance d'un petit pas de temps. C'est exactement ce que fait le programme de simulation ci-dessous.
 
 ### Vérification rapide
 
