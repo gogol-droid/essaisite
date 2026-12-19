@@ -3,7 +3,7 @@ $root = $PSScriptRoot
 
 $pages = @(
   @{ Page = "mecanique-classique-exemples-calculs.html"; Title = "Exemple de mouvement à force centrale"; Text = "MecaniqueClassique_Gravitation.md"; Parent = "mecanique-classique.html"; ParentTitle = "Mécanique classique"; Index = $false },
-  @{ Page = "mecanique-classique-exemples-oscillateur.html"; Title = "Oscillateur harmonique : oscillations libres et forcées"; Text = "MecaniqueClassique_Oscillateur.md"; Parent = "mecanique-classique.html"; ParentTitle = "Mécanique classique"; Index = $false },
+  @{ Page = "mecanique-classique-exemples-oscillateur.html"; Title = "Oscillateur harmonique"; Text = "MecaniqueClassique_Oscillateur.md"; Parent = "mecanique-classique.html"; ParentTitle = "Mécanique classique"; Index = $false },
   @{ Page = "mecanique-classique.html"; Title = "Mécanique classique"; Text = "MecaniqueClassique.md"; Photo = "illustMecaClass.png"; Width = 437; Height = 497 },
   @{ Page = "thermodynamique-classique.html"; Title = "Thermo dynamique classique"; Text = "Thermodynamique.md"; Photo = "illustThermoClass.png"; Width = 446; Height = 431 },
   @{ Page = "thermodynamique-classique-exemples-equilibre.html"; Title = "Température d'équilibre entre deux corps"; Text = "souspage1Thermo.md"; Parent = "thermodynamique-classique.html"; ParentTitle = "Thermodynamique classique"; Index = $false; Eyebrow = "Exemple de calcul" },

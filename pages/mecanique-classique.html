@@ -93,7 +93,7 @@
 <p>On impose en g&#233;n&#233;ral les extr&#233;mit&#233;s :</p>
 <p>$$q(t_1)=q_1, \qquad q(t_2)=q_2$$</p>
 <p>Question : quelle fonction $q(t)$ rend $S[q]$ stationnaire ?</p>
-<p>#### L&#39;id&#233;e : d&#233;former un peu la trajectoire</p>
+<h4>L&#39;id&#233;e : d&#233;former un peu la trajectoire</h4>
 <p>Supposons qu&#39;on ait une trajectoire candidate $q(t)$. On la d&#233;forme l&#233;g&#232;rement :</p>
 <p>$$q(t) \longrightarrow q(t)+\varepsilon\eta(t)$$</p>
 <p>o&#249; :</p>
@@ -106,7 +106,7 @@
 <p>On ne d&#233;place ni le d&#233;part ni l&#39;arriv&#233;e. On d&#233;forme seulement l&#39;int&#233;rieur du trajet. Pour le cycliste : m&#234;me d&#233;part &#224; 12 h, m&#234;me arriv&#233;e &#224; 14 h, mais un itin&#233;raire l&#233;g&#232;rement diff&#233;rent entre les deux.</p>
 <p>On regarde alors comment $S$ change au premier ordre en $\varepsilon$. Si $q(t)$ est vraiment stationnaire, ce changement du premier ordre doit &#234;tre nul, quelle que soit la d&#233;formation $\eta(t)$.</p>
 <p>C&#39;est l&#39;analogue de $f'(x)=0$ : au minimum, une petite variation de $x$ ne change $f$ qu&#39;au second ordre.</p>
-<p>#### Le calcul, une fois pour toutes</p>
+<h4>Le calcul, une fois pour toutes</h4>
 <p>On &#233;crit :</p>
 <p>$$S(\varepsilon)=\int_{t_1}^{t_2} F(q+\varepsilon\eta,\dot q+\varepsilon\dot\eta,t)\,dt$$</p>
 <p>On d&#233;rive par rapport &#224; $\varepsilon$, puis on fait $\varepsilon=0$ :</p>
@@ -122,7 +122,7 @@
 <p>$$\frac{d}{dt}\left(\frac{\partial F}{\partial\dot q}\right)-\frac{\partial F}{\partial q}=0$$</p>
 <p>Voil&#224; l&#39;&#233;quation d&#39;Euler-Lagrange. En m&#233;canique, $F=L$, et on retrouve l&#39;&#233;quation de Lagrange.</p>
 <p>Le raisonnement intuitif est le suivant : si le crochet &#233;tait positif quelque part, on pourrait choisir une d&#233;formation $\eta$ concentr&#233;e l&#224;, positive, et $\delta S$ ne serait pas nul. Donc le crochet doit s&#39;annuler en chaque instant.</p>
-<p>#### Le lagrangien</p>
+<h4>Le lagrangien</h4>
 <p>Pour les syst&#232;mes m&#233;caniques usuels, on d&#233;finit :</p>
 <p>$$ L = T - V $$</p>
 <p>o&#249; :</p>
@@ -133,7 +133,7 @@
 <p>Attention au signe : c&#39;est bien $T-V$, pas $T+V$. L&#39;&#233;nergie m&#233;canique totale, elle, vaut $E=T+V$. Le lagrangien n&#39;est pas l&#39;&#233;nergie. C&#39;est un objet de calcul, mais un objet pratique et efficace.</p>
 <p>Toute la m&#233;canique du syst&#232;me est contenue dans une seule fonction :</p>
 <p>$$ L(q_1,\dots,q_n,\dot q_1,\dots,\dot q_n,t) $$</p>
-<p>#### Les &#233;quations de Lagrange</p>
+<h4>Les &#233;quations de Lagrange</h4>
 <p>Pour chaque coordonn&#233;e g&#233;n&#233;ralis&#233;e $q_i$, on &#233;crit :</p>
 <p>$$ \frac{d}{dt}\left(\frac{\partial L}{\partial \dot q_i}\right)-\frac{\partial L}{\partial q_i}=0 $$</p>
 <p>Il y a donc une &#233;quation par degr&#233; de libert&#233;.</p>
@@ -147,8 +147,8 @@
 <p>2. <strong>Le probl&#232;me de la brachistochrone</strong>, pos&#233; par Jean Bernoulli en 1696 : quelle courbe fait descendre une bille le plus vite possible entre deux points ? L&#224;, on ne cherche plus un nombre optimal, on cherche une <strong>courbe</strong> optimale. Le temps de parcours est une int&#233;grale qui d&#233;pend de la courbe et de sa pente, donc de $q$ et de $q'$.</p>
 <p>3. <strong>Euler, puis Lagrange</strong> : ils cr&#233;ent le calcul des variations, l&#39;outil g&#233;n&#233;ral pour optimiser une int&#233;grale du type $\int\; F(q,q',t)\,dt$. L&#39;&#233;quation d&#39;Euler-Lagrange en sort.</p>
 <p>4. <strong>Maupertuis, puis Hamilton</strong> : ils reconnaissent que la m&#233;canique elle-m&#234;me peut s&#39;&#233;crire sous cette forme, avec $F=L=T-V$.</p>
-<p>Le saut conceptuel, c&#39;est donc :</p>
-<p>&gt; Au lieu de demander &#171; quelle force agit maintenant ? &#187;, on demande &#171; quel trajet complet rend stationnaire un bilan accumul&#233; le long du trajet ? &#187; &gt; Imaginez un cycliste qui doit partir &#224; midi et arriver &#224; 14 h, mais qui gagne des points en s&#39;&#233;loignant de la mairie et se fatigue comme le carr&#233; de sa vitesse. Il ne choisira ni de rester sur place, ni de sprinter tr&#232;s loin et revenir en catastrophe : il cherchera le meilleur compromis sur tout le trajet. Le lagrangien $L=T-V$ est exactement ce bilan instantan&#233;, co&#251;t moins gain, et l&#39;action $S=\int\; L\,dt$ est le bilan total. La m&#233;canique de Lagrange dit que la trajectoire r&#233;elle est celle qui rend ce bilan stationnaire.</p>
+<p>Le saut conceptuel, c&#39;est donc: Au lieu de demander &#171; quelle force agit maintenant ? &#187;, on demande &#171; quel trajet complet rend stationnaire un bilan accumul&#233; le long du trajet ? &#187;</p>
+<p>Imaginez un cycliste qui doit partir &#224; midi et arriver &#224; 14 h, mais qui gagne des points en s&#39;&#233;loignant de la mairie et se fatigue comme le carr&#233; de sa vitesse. Il ne choisira ni de rester sur place, ni de sprinter tr&#232;s loin et revenir en catastrophe : il cherchera le meilleur compromis sur tout le trajet. Le lagrangien $L=T-V$ est exactement ce bilan instantan&#233;, co&#251;t moins gain, et l&#39;action $S=\int\; L\,dt$ est le bilan total. La m&#233;canique de Lagrange dit que la trajectoire r&#233;elle est celle qui rend ce bilan stationnaire.</p>
 <p>Dans la vision newtonienne, on donne &#224; un instant :</p>
 <ul>
 <li>les positions ;</li>
@@ -161,8 +161,9 @@
 <li>on ne conna&#238;t jamais les conditions initiales avec une pr&#233;cision infinie ;</li>
 <li>m&#234;me si les lois sont d&#233;terministes, le calcul peut devenir pratiquement impossible, par exemple dans un syst&#232;me chaotique comme le double pendule, o&#249; une erreur minuscule grandit exponentiellement.</li>
 </ul>
-<p>&gt; <strong>Un peu de philosophie : le futur d&#233;coule-t-il du pr&#233;sent ?</strong> &gt; &gt; La formulation de Newton part des conditions initiales : position et vitesse maintenant, lois des forces, et le futur en d&#233;coule. Celle de Lagrange semble faire l&#39;inverse : on fixe le d&#233;part, l&#39;arriv&#233;e et la dur&#233;e, et la trajectoire en d&#233;coule. Faut-il y voir une finalit&#233; dans la nature, comme si la particule savait o&#249; elle doit aller ? &gt; &gt; En m&#233;canique classique, non. Les deux formulations d&#233;crivent la m&#234;me trajectoire, elles ne font que coder l&#39;information diff&#233;remment : par la vitesse de d&#233;part, ou par le point d&#39;arriv&#233;e. Le cycliste qui doit arriver chez sa tante &#224; 14 h planifie vraiment. La particule, elle, ne planifie rien. &gt; &gt; Reste une question plus profonde. M&#234;me si les lois classiques sont d&#233;terministes, nous ne connaissons jamais les conditions initiales parfaitement, et le chaos amplifie les plus petites erreurs. D&#233;terministe ne veut donc pas dire pr&#233;visible. Et la m&#233;canique quantique, o&#249; toutes les trajectoires contribuent avec un poids $e^{iS/\hbar}$, rouvre la question : l&#39;univers est-il, au fond, parfaitement d&#233;terministe, ou seulement en apparence &#224; notre &#233;chelle ? La m&#233;canique classique ne permet pas de trancher. Elle permet au moins de poser la question proprement.</p>
-<p>##### Le rapprochement avec la m&#233;canique quantique est r&#233;el, mais pas l&#224; o&#249; on l&#39;attend</p>
+<p><strong>Un peu de philosophie : le futur est il entierement determin&#233; par le pr&#233;sent ?</strong> La formulation de Newton part des conditions initiales : position et vitesse maintenant, lois des forces, et le futur en d&#233;coule. Celle de Lagrange semble faire l&#39;inverse : on fixe le d&#233;part, l&#39;arriv&#233;e et la dur&#233;e, et la trajectoire en d&#233;coule. Faut-il y voir une finalit&#233; dans la nature, comme si la particule savait o&#249; elle doit aller ? En m&#233;canique classique, non. Les deux formulations d&#233;crivent la m&#234;me trajectoire, elles ne font que coder l&#39;information diff&#233;remment : par la vitesse de d&#233;part, ou par le point d&#39;arriv&#233;e. Le cycliste qui doit arriver chez sa tante &#224; 14 h planifie vraiment. La particule, elle, ne planifie rien.</p>
+<p>Reste une question plus profonde. M&#234;me si les lois classiques sont d&#233;terministes, nous ne connaissons jamais les conditions initiales parfaitement, et le chaos amplifie les plus petites erreurs. D&#233;terministe ne veut donc pas dire pr&#233;visible. Et la m&#233;canique quantique, o&#249; toutes les trajectoires contribuent avec un poids $e^{iS/\hbar}$, rouvre la question : l&#39;univers est-il, au fond, parfaitement d&#233;terministe, ou seulement en apparence &#224; notre &#233;chelle ? La m&#233;canique classique ne permet pas de trancher. Elle permet au moins de poser la question proprement.</p>
+<h4>Le rapprochement avec la m&#233;canique quantique est r&#233;el, mais pas l&#224; o&#249; on l&#39;attend</h4>
 <p>En m&#233;canique quantique, dans la formulation de Feynman, on calcule l&#39;amplitude de probabilit&#233; pour aller d&#39;un point de d&#233;part &#224; un point d&#39;arriv&#233;e en sommant sur <strong>toutes</strong> les trajectoires imaginables, chacune avec un poids :</p>
 <p>$$e^{iS/\hbar}$$</p>
 <p>o&#249; $S$ est pr&#233;cis&#233;ment l&#39;action classique $\int (T-V)\,dt$ de cette trajectoire.</p>
@@ -211,7 +212,7 @@
 <p>On retrouve l&#39;&#233;quation connue. Rien de nouveau ici, sinon la m&#233;thode.</p>
 <h4>Le double pendule</h4>
 <p>Ici, la deuxi&#232;me masse est accroch&#233;e &#224; la premi&#232;re. Ce n&#39;est pas deux pendules coupl&#233;s par un ressort : le couplage viendra surtout de l&#39;&#233;nergie cin&#233;tique, via un terme crois&#233; en $\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$.</p>
-<p>#### 1. Le syst&#232;me et les coordonn&#233;es g&#233;n&#233;ralis&#233;es</p>
+<h4>1. Le syst&#232;me et les coordonn&#233;es g&#233;n&#233;ralis&#233;es</h4>
 <p>On prend :</p>
 <ul>
 <li>une premi&#232;re masse $m_1$, au bout d&#39;une tige rigide de longueur $\ell_1$ ;</li>
@@ -225,7 +226,7 @@
 <p>Positions :</p>
 <p>$$x_1=\ell_1\sin\theta_1, \qquad y_1=-\ell_1\cos\theta_1$$</p>
 <p>$$x_2=\ell_1\sin\theta_1+\ell_2\sin\theta_2, \qquad y_2=-\ell_1\cos\theta_1-\ell_2\cos\theta_2$$</p>
-<p>#### 2. &#201;nergie cin&#233;tique T</p>
+<h4>2. &#201;nergie cin&#233;tique T</h4>
 <p>$$v_1^2=\ell_1^2\dot\theta_1^2$$</p>
 <p>$$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
 <p><strong>*pourquoi ce terme crois&#233;?</strong>*</p>
@@ -243,15 +244,15 @@
 <p>Le terme crois&#233; en $\cos(\theta_1-\theta_2)$ est le cœur du couplage. Il dit que la vitesse de $m_2$ d&#233;pend de l&#39;angle relatif des deux tiges.</p>
 <p>Donc :</p>
 <p>$$T=\frac12(m_1+m_2)\ell_1^2\dot\theta_1^2+\frac12m_2\ell_2^2\dot\theta_2^2+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
-<p>#### 3. &#201;nergie potentielle V</p>
+<h4>3. &#201;nergie potentielle V</h4>
 <p>Avec $y$ vers le haut, $V=mgy$ :</p>
 <p>$$V=-(m_1+m_2)g\ell_1\cos\theta_1-m_2g\ell_2\cos\theta_2$$</p>
-<p>#### 4. Le lagrangien L=T-V</p>
+<h4>4. Le lagrangien L=T-V</h4>
 <p>$$L=\frac12(m_1+m_2)\ell_1^2\dot\theta_1^2+\frac12m_2\ell_2^2\dot\theta_2^2+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)+(m_1+m_2)g\ell_1\cos\theta_1+m_2g\ell_2\cos\theta_2$$</p>
 <p>L est consid&#233;r&#233;e ensuite comme une fonction de quatre variables ind&#233;pendantes : $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$.</p>
 <p>On va appliquer deux fois :</p>
 <p>$$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot q_i}\right)-\frac{\partial L}{\partial q_i}=0$$</p>
-<p>#### 5. &#201;quation pour $\theta_1$</p>
+<h4>5. &#201;quation pour $\theta_1$</h4>
 <p>D&#39;abord la d&#233;riv&#233;e partielle par rapport &#224; $\dot\theta_1$, en gardant $\theta_1,\theta_2,\dot\theta_2$ constants :</p>
 <p>$$\frac{\partial L}{\partial\dot\theta_1}=(m_1+m_2)\ell_1^2\dot\theta_1+m_2\ell_1\ell_2\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
 <p>C&#39;est le moment conjugu&#233; $p_1$. Remarquez qu&#39;il ne d&#233;pend pas seulement de $\dot\theta_1$ : il contient aussi $\dot\theta_2$. Les deux pendules sont coupl&#233;s d&#232;s le niveau des moments.</p>
@@ -261,7 +262,7 @@
 <p>$$\frac{\partial L}{\partial\theta_1}=-m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\sin(\theta_1-\theta_2)-(m_1+m_2)g\ell_1\sin\theta_1$$</p>
 <p>On soustrait, et apr&#232;s simplification des termes en $\dot\theta_1\dot\theta_2$, on obtient la premi&#232;re &#233;quation du mouvement :</p>
 <p>$$(m_1+m_2)\ell_1\ddot\theta_1+m_2\ell_2\ddot\theta_2\cos(\theta_1-\theta_2)+m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)+(m_1+m_2)g\sin\theta_1=0$$</p>
-<p>#### 6. &#201;quation pour $\theta_2$</p>
+<h4>6. &#201;quation pour $\theta_2$</h4>
 <p>M&#234;me m&#233;thode.</p>
 <p>D&#233;riv&#233;e partielle par rapport &#224; $\dot\theta_2$, &#224; $\theta_1,\theta_2,\dot\theta_1$ constants :</p>
 <p>$$\frac{\partial L}{\partial\dot\theta_2}=m_2\ell_2^2\dot\theta_2+m_2\ell_1\ell_2\dot\theta_1\cos(\theta_1-\theta_2)$$</p>
@@ -271,13 +272,13 @@
 <p>$$\frac{\partial L}{\partial\theta_2}=+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\sin(\theta_1-\theta_2)-m_2g\ell_2\sin\theta_2$$</p>
 <p>Apr&#232;s soustraction et simplification, deuxi&#232;me &#233;quation du mouvement :</p>
 <p>$$\ell_2\ddot\theta_2+\ell_1\ddot\theta_1\cos(\theta_1-\theta_2)-\ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)+g\sin\theta_2=0$$</p>
-<p>#### 7. R&#233;sultat</p>
+<h4>7. R&#233;sultat</h4>
 <p>Les deux &#233;quations sont <strong>coupl&#233;es</strong> : $\ddot\theta_1$ d&#233;pend de $\ddot\theta_2$, et r&#233;ciproquement. Elles sont aussi <strong>non lin&#233;aires</strong> : $\sin\theta_1$, $\sin\theta_2$, $\cos(\theta_1-\theta_2)$, $\dot\theta_1^2$, $\dot\theta_2^2$.</p>
 <p>C&#39;est cette non-lin&#233;arit&#233; qui rend le chaos possible &#224; grande amplitude.</p>
 <p>Pour une simulation, on les r&#233;&#233;crit sous forme matricielle, afin d&#39;isoler $\ddot\theta_1$ et $\ddot\theta_2$ &#224; chaque pas de temps :</p>
 <p>$$\begin{pmatrix} (m_1+m_2)\ell_1 & m_2\ell_2\cos(\theta_1-\theta_2) \\ \ell_1\cos(\theta_1-\theta_2) & \ell_2 \end{pmatrix} \begin{pmatrix} \ddot\theta_1 \\ \ddot\theta_2 \end{pmatrix} = \begin{pmatrix} -m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)-(m_1+m_2)g\sin\theta_1 \\ \ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)-g\sin\theta_2 \end{pmatrix}$$</p>
 <p>&#192; chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les acc&#233;l&#233;rations angulaires, et on avance d&#39;un petit pas de temps. C&#39;est exactement ce que fait le programme de simulation ci dessous.</p>
-<p>#### V&#233;rification rapide</p>
+<h4>V&#233;rification rapide</h4>
 <p>Si les angles sont petits, $\sin\theta\simeq\theta$, $\cos(\theta_1-\theta_2)\simeq1$, et les termes en $\dot\theta^2$ sont n&#233;gligeables au second ordre. Les &#233;quations deviennent lin&#233;aires : on retrouve deux oscillateurs coupl&#233;s, avec modes normaux et battements, sans chaos.</p>
 <p>Le chaos n&#39;appara&#238;t que lorsqu&#39;on sort de cette approximation.</p>
 <p>Pour voir une simulation du double pendule : <a href="../progjava/Double-Pendule.html">Double-Pendule.html</a></p></div>

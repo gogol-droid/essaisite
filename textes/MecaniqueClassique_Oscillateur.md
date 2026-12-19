@@ -1,4 +1,4 @@
-# Un modèle commun aux petites oscillations
+# Un modèle universel aux petites oscillations
 
 Un même type d'équation décrit les petites oscillations de systèmes très différents. On commence par les oscillations libres, puis on étudie la réponse d'un oscillateur soumis à une force périodique et à un faible frottement.
 

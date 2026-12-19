@@ -151,7 +151,7 @@ $$q(t_1)=q_1, \qquad q(t_2)=q_2$$
 
 Question : quelle fonction $q(t)$ rend $S[q]$ stationnaire ?
 
-#### L'idée : déformer un peu la trajectoire
+### L'idée : déformer un peu la trajectoire
 
 Supposons qu'on ait une trajectoire candidate $q(t)$. On la déforme légèrement :
 
@@ -172,7 +172,7 @@ On regarde alors comment $S$ change au premier ordre en $\varepsilon$. Si $q(t)$
 
 C'est l'analogue de $f'(x)=0$ : au minimum, une petite variation de $x$ ne change $f$ qu'au second ordre.
 
-#### Le calcul, une fois pour toutes
+### Le calcul, une fois pour toutes
 
 On écrit :
 
@@ -204,7 +204,7 @@ Voilà l'équation d'Euler-Lagrange. En mécanique, $F=L$, et on retrouve l'équ
 
 Le raisonnement intuitif est le suivant : si le crochet était positif quelque part, on pourrait choisir une déformation $\eta$ concentrée là, positive, et $\delta S$ ne serait pas nul. Donc le crochet doit s'annuler en chaque instant.
 
-#### Le lagrangien
+### Le lagrangien
 
 Pour les systèmes mécaniques usuels, on définit :
 
@@ -225,7 +225,7 @@ $$
 L(q_1,\dots,q_n,\dot q_1,\dots,\dot q_n,t)
 $$
 
-#### Les équations de Lagrange
+### Les équations de Lagrange
 
 Pour chaque coordonnée généralisée $q_i$, on écrit :
 
@@ -261,10 +261,11 @@ Historiquement, ce n'est pas Lagrange qui a inventé l'idée d'un coup. On peut 
 
 4. **Maupertuis, puis Hamilton** : ils reconnaissent que la mécanique elle-même peut s'écrire sous cette forme, avec $F=L=T-V$.
 
-Le saut conceptuel, c'est donc :
+Le saut conceptuel, c'est donc:
+Au lieu de demander « quelle force agit maintenant ? », on demande
+« quel trajet complet rend stationnaire un bilan accumulé le long du trajet ? »
 
-> Au lieu de demander « quelle force agit maintenant ? », on demande « quel trajet complet rend stationnaire un bilan accumulé le long du trajet ? »
-> Imaginez un cycliste qui doit partir à midi et arriver à 14 h, mais qui gagne des points en s'éloignant de la mairie et se fatigue comme le carré de sa vitesse. Il ne choisira ni de rester sur place, ni de sprinter très loin et revenir en catastrophe : il cherchera le meilleur compromis sur tout le trajet. Le lagrangien $L=T-V$ est exactement ce bilan instantané, coût moins gain, et l'action $S=\int\; L\,dt$ est le bilan total. La mécanique de Lagrange dit que la trajectoire réelle est celle qui rend ce bilan stationnaire.
+Imaginez un cycliste qui doit partir à midi et arriver à 14 h, mais qui gagne des points en s'éloignant de la mairie et se fatigue comme le carré de sa vitesse. Il ne choisira ni de rester sur place, ni de sprinter très loin et revenir en catastrophe : il cherchera le meilleur compromis sur tout le trajet. Le lagrangien $L=T-V$ est exactement ce bilan instantané, coût moins gain, et l'action $S=\int\; L\,dt$ est le bilan total. La mécanique de Lagrange dit que la trajectoire réelle est celle qui rend ce bilan stationnaire.
 
 Dans la vision newtonienne, on donne à un instant :
 
@@ -279,15 +280,13 @@ Mais « en principe » cache deux difficultés très réelles :
 - on ne connaît jamais les conditions initiales avec une précision infinie ;
 - même si les lois sont déterministes, le calcul peut devenir pratiquement impossible, par exemple dans un système chaotique comme le double pendule, où une erreur minuscule grandit exponentiellement.
 
-> **Un peu de philosophie : le futur découle-t-il du présent ?**
->
-> La formulation de Newton part des conditions initiales : position et vitesse maintenant, lois des forces, et le futur en découle. Celle de Lagrange semble faire l'inverse : on fixe le départ, l'arrivée et la durée, et la trajectoire en découle. Faut-il y voir une finalité dans la nature, comme si la particule savait où elle doit aller ?
->
-> En mécanique classique, non. Les deux formulations décrivent la même trajectoire, elles ne font que coder l'information différemment : par la vitesse de départ, ou par le point d'arrivée. Le cycliste qui doit arriver chez sa tante à 14 h planifie vraiment. La particule, elle, ne planifie rien.
->
-> Reste une question plus profonde. Même si les lois classiques sont déterministes, nous ne connaissons jamais les conditions initiales parfaitement, et le chaos amplifie les plus petites erreurs. Déterministe ne veut donc pas dire prévisible. Et la mécanique quantique, où toutes les trajectoires contribuent avec un poids $e^{iS/\hbar}$, rouvre la question : l'univers est-il, au fond, parfaitement déterministe, ou seulement en apparence à notre échelle ? La mécanique classique ne permet pas de trancher. Elle permet au moins de poser la question proprement.
+**Un peu de philosophie : le futur est il entierement determiné par le présent ?**
+La formulation de Newton part des conditions initiales : position et vitesse maintenant, lois des forces, et le futur en découle. Celle de Lagrange semble faire l'inverse : on fixe le départ, l'arrivée et la durée, et la trajectoire en découle. Faut-il y voir une finalité dans la nature, comme si la particule savait où elle doit aller ?
+En mécanique classique, non. Les deux formulations décrivent la même trajectoire, elles ne font que coder l'information différemment : par la vitesse de départ, ou par le point d'arrivée. Le cycliste qui doit arriver chez sa tante à 14 h planifie vraiment. La particule, elle, ne planifie rien.
 
-##### Le rapprochement avec la mécanique quantique est réel, mais pas là où on l'attend
+Reste une question plus profonde. Même si les lois classiques sont déterministes, nous ne connaissons jamais les conditions initiales parfaitement, et le chaos amplifie les plus petites erreurs. Déterministe ne veut donc pas dire prévisible. Et la mécanique quantique, où toutes les trajectoires contribuent avec un poids $e^{iS/\hbar}$, rouvre la question : l'univers est-il, au fond, parfaitement déterministe, ou seulement en apparence à notre échelle ? La mécanique classique ne permet pas de trancher. Elle permet au moins de poser la question proprement.
+
+### Le rapprochement avec la mécanique quantique est réel, mais pas là où on l'attend
 
 En mécanique quantique, dans la formulation de Feynman, on calcule l'amplitude de probabilité pour aller d'un point de départ à un point d'arrivée en sommant sur **toutes** les trajectoires imaginables, chacune avec un poids :
 
@@ -397,7 +396,7 @@ On retrouve l'équation connue. Rien de nouveau ici, sinon la méthode.
 
 Ici, la deuxième masse est accrochée à la première. Ce n'est pas deux pendules couplés par un ressort : le couplage viendra surtout de l'énergie cinétique, via un terme croisé en $\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$.
 
-#### 1. Le système et les coordonnées généralisées
+### 1. Le système et les coordonnées généralisées
 
 On prend :
 
@@ -418,7 +417,7 @@ $$x_1=\ell_1\sin\theta_1, \qquad y_1=-\ell_1\cos\theta_1$$
 
 $$x_2=\ell_1\sin\theta_1+\ell_2\sin\theta_2, \qquad y_2=-\ell_1\cos\theta_1-\ell_2\cos\theta_2$$
 
-#### 2. Énergie cinétique T
+### 2. Énergie cinétique T
 
 $$v_1^2=\ell_1^2\dot\theta_1^2$$
 
@@ -454,13 +453,13 @@ Donc :
 
 $$T=\frac12(m_1+m_2)\ell_1^2\dot\theta_1^2+\frac12m_2\ell_2^2\dot\theta_2^2+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$
 
-#### 3. Énergie potentielle V
+### 3. Énergie potentielle V
 
 Avec $y$ vers le haut, $V=mgy$ :
 
 $$V=-(m_1+m_2)g\ell_1\cos\theta_1-m_2g\ell_2\cos\theta_2$$
 
-#### 4. Le lagrangien L=T-V
+### 4. Le lagrangien L=T-V
 
 $$L=\frac12(m_1+m_2)\ell_1^2\dot\theta_1^2+\frac12m_2\ell_2^2\dot\theta_2^2+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)+(m_1+m_2)g\ell_1\cos\theta_1+m_2g\ell_2\cos\theta_2$$
 
@@ -470,7 +469,7 @@ On va appliquer deux fois :
 
 $$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot q_i}\right)-\frac{\partial L}{\partial q_i}=0$$
 
-#### 5. Équation pour $\theta_1$
+### 5. Équation pour $\theta_1$
 
 D'abord la dérivée partielle par rapport à $\dot\theta_1$, en gardant $\theta_1,\theta_2,\dot\theta_2$ constants :
 
@@ -490,7 +489,7 @@ On soustrait, et après simplification des termes en $\dot\theta_1\dot\theta_2$,
 
 $$(m_1+m_2)\ell_1\ddot\theta_1+m_2\ell_2\ddot\theta_2\cos(\theta_1-\theta_2)+m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)+(m_1+m_2)g\sin\theta_1=0$$
 
-#### 6. Équation pour $\theta_2$
+### 6. Équation pour $\theta_2$
 
 Même méthode.
 
@@ -510,7 +509,7 @@ Après soustraction et simplification, deuxième équation du mouvement :
 
 $$\ell_2\ddot\theta_2+\ell_1\ddot\theta_1\cos(\theta_1-\theta_2)-\ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)+g\sin\theta_2=0$$
 
-#### 7. Résultat
+### 7. Résultat
 
 Les deux équations sont **couplées** : $\ddot\theta_1$ dépend de $\ddot\theta_2$, et réciproquement. Elles sont aussi **non linéaires** : $\sin\theta_1$, $\sin\theta_2$, $\cos(\theta_1-\theta_2)$, $\dot\theta_1^2$, $\dot\theta_2^2$.
 
@@ -522,7 +521,7 @@ $$\begin{pmatrix} (m_1+m_2)\ell_1 & m_2\ell_2\cos(\theta_1-\theta_2) \\ \ell_1\c
 
 À chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les accélérations angulaires, et on avance d'un petit pas de temps. C'est exactement ce que fait le programme de simulation ci dessous.
 
-#### Vérification rapide
+### Vérification rapide
 
 Si les angles sont petits, $\sin\theta\simeq\theta$, $\cos(\theta_1-\theta_2)\simeq1$, et les termes en $\dot\theta^2$ sont négligeables au second ordre. Les équations deviennent linéaires : on retrouve deux oscillateurs couplés, avec modes normaux et battements, sans chaos.
 
