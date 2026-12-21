@@ -1,24 +1,341 @@
 # Thermodynamique statistique
 
-La thermodynamique statistique relie les grandeurs macroscopiques aux mouvements microscopiques d'un très grand nombre de particules. Elle explique pourquoi température, pression et entropie sont des propriétés stables bien que les molécules suivent des trajectoires individuelles imprévisibles.
+## Introduction — Du microscopique au macroscopique
 
-## Micro-états et grandeurs observables
+Un gaz enfermé dans un récipient contient typiquement de l'ordre de $10^{23}$ particules.
 
-Un micro-état précise les positions et vitesses de toutes les particules ; un macro-état n'en retient que quelques grandeurs mesurables. Plusieurs micro-états peuvent correspondre au même macro-état. L'entropie augmente avec le nombre de configurations compatibles, ce qui donne une interprétation statistique au deuxième principe.
+Chacune possède une position, une vitesse et une énergie. En principe, si nous connaissions les conditions initiales et les lois de leurs interactions, la mécanique classique permettrait de calculer leur évolution.
 
-## Équilibre et fluctuations
+Mais comment passer de cette multitude de mouvements individuels à quelques grandeurs macroscopiques comme la pression, la température ou l'énergie interne ?
 
-À l'équilibre, les configurations les plus probables dominent l'observation. Des fluctuations subsistent toutefois à petite échelle : elles deviennent visibles dans le mouvement brownien ou les systèmes contenant peu de particules. Les moyennes statistiques retrouvent alors les lois thermodynamiques classiques.
+C'est précisément le problème auquel répond la **thermodynamique statistique**.
 
-## Marche aléatoire et diffusion
+Elle établit un lien entre les propriétés microscopiques de la matière et les grandeurs thermodynamiques mesurables. Elle permet notamment de comprendre pourquoi des systèmes constitués d'un nombre immense de particules présentent des comportements macroscopiques remarquablement réguliers, alors que leur évolution microscopique peut être extrêmement complexe.
 
-Une marche aléatoire est un modèle simple où chaque pas dépend du hasard. Après de nombreux pas, la position moyenne peut rester nulle alors que l'écart typique grandit : c'est une image utile de la diffusion. Elle aide à passer de comportements microscopiques aléatoires à un transport mesurable.
+La démarche repose sur une idée fondamentale : nous ne cherchons généralement pas à connaître l'état exact de chaque particule, mais à déterminer les propriétés statistiques de l'ensemble.
 
-Pour voir une marche aléatoire, consulter : progjava\\gif-marche-aleatoire.html
-Pour explorer un exemple numérique, voir : progjava\\brillouin.html
+## 1. Micro-états et macro-états
 
-## Distribution et interprétation
+Imaginons un gaz parfait constitué de $N$ particules.
 
-La distribution de Boltzmann attribue une probabilité plus faible aux états d'énergie élevée lorsque la température est fixée. Elle permet de relier énergie, température et populations de niveaux. Cette approche ne remplace pas l'expérience : elle fournit un cadre pour prévoir les résultats moyens et leurs fluctuations.
+Pour décrire complètement son état microscopique classique, il faudrait connaître les positions et les quantités de mouvement de toutes les particules.
 
-Pour une présentation des différents types d'équilibres et du potentiel chimique, voir [le potentiel chimique](thermodynamique-statistique-exemples-potentiel.html).
+Un micro-état est donc représenté par un point dans un espace à $6N$ dimensions, appelé **espace des phases** :
+
+$$
+\Gamma=(\vec r_1,\ldots,\vec r_N,\vec p_1,\ldots,\vec p_N)
+$$
+
+Chaque point de cet espace correspond à une configuration microscopique possible.
+
+À notre échelle, nous ne mesurons pourtant que quelques grandeurs globales :
+
+- La pression $P$.
+- Le volume $V$.
+- La température $T$.
+- L'énergie interne $U$.
+- Le nombre de particules $N$.
+
+Ces grandeurs définissent un état macroscopique.
+
+Un même macro-état peut correspondre à un très grand nombre de micro-états différents.
+
+C'est cette multiplicité des configurations microscopiques qui constitue le point de départ de la physique statistique.
+
+### Une première expérience de pensée
+
+Supposons que nous disposions d'un récipient divisé en deux compartiments de même volume.
+
+Nous plaçons un gaz dans le compartiment gauche et laissons le compartiment droit vide.
+
+Lorsque nous supprimons la séparation, le gaz se répartit spontanément dans tout le récipient.
+
+Pourquoi ?
+
+Il existe beaucoup plus de configurations microscopiques correspondant à une répartition homogène qu'à une situation où toutes les particules occupent la moitié du récipient.
+
+Le retour spontané vers la configuration initiale n'est pas interdit par les lois microscopiques, mais il devient extraordinairement improbable lorsque le nombre de particules est immense.
+
+C'est une première interprétation statistique de l'irréversibilité.
+
+## 2. Entropie et multiplicité des configurations
+
+Considérons un système isolé dont l'énergie est fixée.
+
+On peut associer à chaque macro-état un nombre $\Omega$ de micro-états compatibles avec les contraintes imposées.
+
+La formule de Boltzmann donne une interprétation microscopique de l'entropie :
+
+$$
+\boxed{S=k_B\ln\Omega}
+$$
+
+où $k_B$ est la constante de Boltzmann.
+
+L'entropie mesure ainsi, à une constante fondamentale près, le logarithme du nombre de configurations microscopiques compatibles avec la description macroscopique retenue. Pour un système classique, l'espace des phases est continu : $\Omega$ doit alors être défini à partir d'une mesure convenablement normalisée de la région accessible, et ne désigne pas le dénombrement littéral de points.
+
+Pourquoi utiliser un logarithme ?
+
+Parce que le nombre de configurations de deux systèmes indépendants se multiplie :
+
+$$
+\Omega_{AB}=\Omega_A\Omega_B
+$$
+
+alors que leurs entropies doivent s'additionner :
+
+$$
+S_{AB}=S_A+S_B
+$$
+
+Le logarithme permet précisément de passer d'une multiplication à une addition.
+
+### Le deuxième principe retrouve une interprétation microscopique
+
+Lorsqu'un système isolé évolue spontanément vers l'équilibre, il tend vers les macro-états qui correspondent au plus grand nombre de micro-états. On retrouve ainsi le deuxième principe de la thermodynamique :
+
+$$
+\boxed{\Delta S_{\mathrm{total}}\geq 0}
+$$
+
+L'entropie d'équilibre correspond au maximum compatible avec les contraintes imposées.
+
+Il ne s'agit pas d'une interdiction absolue des fluctuations vers des états moins probables. C'est une propriété statistique : pour un système macroscopique, les écarts importants à l'équilibre sont extraordinairement improbables.
+
+**À retenir :** l'entropie n'est pas simplement une mesure du désordre. Elle caractérise la multiplicité des configurations microscopiques compatibles avec la description macroscopique retenue.
+
+## 3. Température et équilibre statistique
+
+La température possède une interprétation particulièrement intéressante en physique statistique.
+
+Imaginons deux systèmes A et B, isolés de l'extérieur, mais pouvant échanger de l'énergie. Leurs volumes et leurs nombres de particules sont maintenus fixes.
+
+Leur énergie totale est conservée :
+
+$$
+U_A+U_B=U_{\mathrm{total}}
+$$
+
+L'entropie totale s'écrit :
+
+$$
+S_{\mathrm{total}}=S_A(U_A)+S_B(U_B)
+$$
+
+À l'équilibre, l'entropie totale est maximale par rapport aux échanges d'énergie. Comme $dU_B=-dU_A$, la condition de stationnarité donne :
+
+$$
+dS_{\mathrm{total}}
+=\left[
+\left(\frac{\partial S_A}{\partial U_A}\right)_{V_A,N_A}
+-\left(\frac{\partial S_B}{\partial U_B}\right)_{V_B,N_B}
+\right]dU_A=0
+$$
+
+pour toute variation admissible $dU_A$. Par conséquent :
+
+$$
+\left(\frac{\partial S_A}{\partial U_A}\right)_{V_A,N_A}
+=\left(\frac{\partial S_B}{\partial U_B}\right)_{V_B,N_B}
+$$
+
+Avec la définition thermodynamique
+
+$$
+\frac{1}{T}=\left(\frac{\partial S}{\partial U}\right)_{V,N}
+$$
+
+on retrouve bien :
+
+$$
+\boxed{T_A=T_B}
+$$
+
+Cette démonstration montre que la température n'est pas une grandeur arbitrairement introduite pour décrire l'agitation thermique. Elle apparaît naturellement lorsqu'on recherche l'équilibre statistique de deux systèmes capables d'échanger de l'énergie.
+
+Elle permet également de comprendre pourquoi la température caractérise une propriété collective d'un très grand nombre de particules.
+
+## 4. Les ensembles statistiques
+
+Pour décrire un système, nous devons préciser les conditions expérimentales auxquelles il est soumis.
+
+Selon les échanges possibles avec l'environnement, on utilise différents ensembles statistiques.
+
+### L'ensemble microcanonique
+
+Le système est isolé :
+
+- Énergie constante.
+- Volume constant.
+- Nombre de particules constant.
+
+Dans le postulat microcanonique, les micro-états accessibles à énergie fixée sont considérés équiprobables à l'équilibre. En mécanique classique, cela correspond à une densité de probabilité uniforme dans l'espace des phases accessible.
+
+C'est le cadre naturel pour introduire l'entropie de Boltzmann.
+
+### L'ensemble canonique
+
+Le système est en contact avec un thermostat.
+
+Son énergie peut fluctuer, mais sa température est imposée.
+
+La probabilité d'un micro-état d'énergie $E_i$ est donnée par la distribution de Boltzmann :
+
+$$
+\boxed{p_i=\frac{1}{Z}e^{-\beta E_i}}
+$$
+
+avec
+
+$$
+\beta=\frac{1}{k_BT}
+$$
+
+et $Z$ la fonction de partition :
+
+$$
+Z=\sum_i e^{-\beta E_i}
+$$
+
+Les états de faible énergie sont statistiquement favorisés, mais les états de plus haute énergie restent accessibles avec une probabilité qui dépend de la température.
+
+### L'ensemble grand canonique
+
+Le système peut échanger à la fois de l'énergie et des particules avec son environnement.
+
+La température et le potentiel chimique sont imposés. Pour un micro-état $i$ d'énergie $E_i$ et de nombre de particules $N_i$, la probabilité s'écrit :
+
+$$
+\boxed{
+p_i=\frac{1}{\mathcal Z}
+e^{-\beta(E_i-\mu N_i)}
+}
+$$
+
+où $\mathcal Z$ est la fonction de partition grand canonique.
+
+Cet ensemble est particulièrement utile pour étudier les échanges de matière, les mélanges et les systèmes dont le nombre de particules n'est pas fixé.
+
+## 5. La fonction de partition : un outil central
+
+La fonction de partition n'est pas seulement un facteur de normalisation des probabilités.
+
+Elle contient une grande partie de l'information thermodynamique du système.
+
+Dans l'ensemble canonique :
+
+$$
+Z=\sum_i e^{-\beta E_i}
+$$
+
+À partir de cette seule fonction, nous pouvons retrouver différentes grandeurs macroscopiques.
+
+L'énergie interne moyenne :
+
+$$
+\boxed{U=-\left(\frac{\partial\ln Z}{\partial\beta}\right)_{V,N}}
+$$
+
+L'énergie libre de Helmholtz :
+
+$$
+\boxed{F=-k_BT\ln Z}
+$$
+
+L'entropie :
+
+$$
+\boxed{S=k_B(\ln Z+\beta U)}
+$$
+
+La physique statistique fournit ainsi une méthode systématique pour reconstruire les propriétés thermodynamiques à partir des niveaux d'énergie microscopiques.
+
+C'est l'un des résultats les plus puissants de cette discipline.
+
+## 6. Fluctuations et comportement macroscopique
+
+La description statistique ne signifie pas que les grandeurs macroscopiques sont parfaitement constantes.
+
+Même à l'équilibre, les grandeurs microscopiques fluctuent.
+
+Dans un ensemble canonique, l'énergie moyenne est :
+
+$$
+\langle E\rangle=U
+$$
+
+mais l'énergie instantanée peut prendre différentes valeurs.
+
+Sa variance est liée à la capacité thermique à volume constant, $C_V=(\partial U/\partial T)_{V,N}$ :
+
+$$
+\boxed{
+\langle E^2\rangle-\langle E\rangle^2
+=k_BT^2C_V
+}
+$$
+
+Les fluctuations relatives deviennent généralement très faibles lorsque le nombre de particules augmente, loin des régimes critiques.
+
+C'est pourquoi un système macroscopique semble présenter des grandeurs thermodynamiques parfaitement stables, même si sa description microscopique reste probabiliste.
+
+À petite échelle, en revanche, ces fluctuations peuvent devenir directement observables.
+
+Le mouvement brownien en constitue un exemple remarquable.
+
+## 7. De la statistique à la diffusion
+
+La physique statistique ne se limite pas à l'étude des états d'équilibre.
+
+Elle permet également de comprendre certains phénomènes de transport.
+
+Une marche aléatoire fournit un premier modèle élémentaire.
+
+Supposons qu'une particule effectue des déplacements successifs, indépendants, de même longueur, dans des directions aléatoires.
+
+Après un grand nombre de pas, sa position moyenne peut rester nulle, tandis que son écart quadratique moyen augmente.
+
+En une dimension, en prenant l'origine à la position de départ et pour des pas indépendants de longueur $a$ et de sens équiprobables :
+
+$$
+\langle x\rangle=0
+$$
+
+$$
+\boxed{\langle x^2\rangle=na^2}
+$$
+
+où $n$ est le nombre de pas.
+
+La distance quadratique moyenne parcourue vaut donc $a\sqrt{n}$. Cette croissance en racine carrée du nombre de pas constitue une première approche de la diffusion.
+
+À une échelle plus grande, ces phénomènes conduisent aux équations de diffusion et permettent de comprendre le transport de matière, de chaleur ou de particules.
+
+La marche aléatoire constitue donc un pont entre les comportements microscopiques et les lois macroscopiques de transport.
+
+## 8. Les limites classiques et quantiques
+
+Jusqu'ici, nous avons principalement considéré des systèmes décrits par la mécanique classique.
+
+Mais les particules microscopiques obéissent en réalité aux lois de la mécanique quantique.
+
+Lorsque les effets quantiques deviennent importants, la statistique de Boltzmann classique doit être remplacée par les statistiques quantiques :
+
+- La statistique de Bose-Einstein pour les bosons.
+- La statistique de Fermi-Dirac pour les fermions.
+
+Ces deux statistiques conduisent à des comportements collectifs très différents.
+
+Elles permettent notamment de comprendre le rayonnement thermique, les gaz quantiques, la condensation de Bose-Einstein et les propriétés électroniques des solides.
+
+La mécanique statistique constitue ainsi un lien fondamental entre mécanique classique, mécanique quantique et thermodynamique.
+
+## Parcours d'approfondissement
+
+Les thèmes suivants permettent de développer progressivement les différents outils de la thermodynamique statistique.
+
+- **Marche aléatoire et diffusion** — Comprendre comment des déplacements individuels aléatoires produisent un transport macroscopique. [Voir le GIF d'une marche aléatoire](progjava/gif-marche-aleatoire.html).
+- **Modèle de Brillouin** — Étudier un système de spins et comprendre comment une distribution statistique conduit à des propriétés collectives. [Explorer une simulation numérique](progjava/brillouin.html). La page de présentation du modèle reste à écrire.
+- **Potentiel chimique et équilibre thermodynamique** — Comprendre les échanges de matière, les ensembles statistiques et les conditions d'équilibre. [Voir la page sur le potentiel chimique](thermodynamique-statistique-exemples-potentiel.html).
+- **Gaz parfaits classiques** — Construire la fonction de partition, retrouver l'équation d'état et calculer l'énergie interne et la capacité thermique. La page reste à écrire.
+- **Statistiques quantiques** — Découvrir les distributions de Bose-Einstein et de Fermi-Dirac et leurs conséquences physiques. La page reste à écrire.
