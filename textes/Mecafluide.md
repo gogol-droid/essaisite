@@ -90,6 +90,8 @@ Il n'y a là aucune création d'énergie : le grand piston se déplace d'autant 
 
 ### 2.4 La poussée d'Archimède
 
+![La poussée d'Archimède](../photos/FigMecaFluide_Archim.png)
+
 La poussée d'Archimède n'est pas une force supplémentaire qu'il faudrait ajouter aux forces de pression. Elle **est** la résultante des forces de pression.
 
 Considérons un corps immergé, de volume $V$. La résultante des forces de pression sur sa surface vaut
