@@ -98,6 +98,8 @@ Si vous voulez un calcul complet : orbite à deux corps, puis oscillateur harmon
 Si vous voulez voir où le modèle se discute : le piston et la pression d'équilibre.
 Et dans tous les cas : commencez par le système, pas par la formule.
 
+![Fig. 0 — Un autre point de vue](../photos/Fig0MecaBalist.png)
+
 ## Un autre point de vue, le lagrangien
 
 **Lagrange : quand Newton devient trop lourd**
