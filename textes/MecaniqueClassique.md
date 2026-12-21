@@ -316,6 +316,8 @@ Il faut donc éviter de confondre :
 
 ## Passons aux exemples
 
+![Fig. 1 — Oscillations mécaniques](../photos/Fig1MecaOscillo.png)
+
 ### Le pendule simple
 
 Avec Lagrange, le pendule n'a en réalité qu'un seul degré de liberté, son angle $\theta$. La longueur du fil est fixe, le calcul de la tension n'est pas nécessaire pour décrire le mouvement.
