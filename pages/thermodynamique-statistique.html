@@ -107,7 +107,7 @@
 <li>Nombre de particules constant.</li>
 </ul>
 <p>Dans le postulat microcanonique, les micro-&#233;tats accessibles &#224; &#233;nergie fix&#233;e sont consid&#233;r&#233;s &#233;quiprobables &#224; l&#39;&#233;quilibre. En m&#233;canique classique, cela correspond &#224; une densit&#233; de probabilit&#233; uniforme dans l&#39;espace des phases accessible.</p>
-<p>C&#39;est le cadre naturel pour introduire l&#39;entropie de Boltzmann.</p>
+<p>C’est le cadre dans lequel l’entropie de Boltzmann a &#233;t&#233; introduite &#224; la section 2</p>
 <h4>L&#39;ensemble canonique</h4>
 <p>Le syst&#232;me est en contact avec un thermostat. Son &#233;nergie peut fluctuer, mais sa temp&#233;rature est impos&#233;e.</p>
 <p>Pourquoi la probabilit&#233; d&#39;un micro-&#233;tat d&#233;pend-elle exponentiellement de son &#233;nergie ? Pour le comprendre, consid&#233;rons ensemble le syst&#232;me et le thermostat. Supposons le couplage faible, de sorte que leurs &#233;nergies s&#39;additionnent, et l&#39;ensemble isol&#233;, d&#39;&#233;nergie totale $E_{\mathrm{tot}}$. Le thermostat joue le r&#244;le d&#39;un r&#233;servoir immense.</p>
@@ -122,13 +122,21 @@
 <p>et la probabilit&#233; du micro-&#233;tat $i$ s&#39;&#233;crit :</p>
 <p>$$ \boxed{p_i=\frac{1}{Z}e^{-\beta E_i}} $$</p>
 <p>$Z$ n&#39;est donc pas introduite arbitrairement : c&#39;est le d&#233;nominateur impos&#233; par la normalisation des probabilit&#233;s. Son nom allemand, *Zustandssumme*, signifie &#171; somme sur les &#233;tats &#187;.</p>
-<p>Le m&#234;me d&#233;veloppement, lorsque le r&#233;servoir &#233;change aussi des particules avec le syst&#232;me, donnera le poids grand canonique rencontr&#233; plus bas.</p>
 <p>Les &#233;tats de faible &#233;nergie sont statistiquement favoris&#233;s, mais les &#233;tats de plus haute &#233;nergie restent accessibles avec une probabilit&#233; qui d&#233;pend de la temp&#233;rature.</p>
 <h4>L&#39;ensemble grand canonique</h4>
-<p>Le syst&#232;me peut &#233;changer &#224; la fois de l&#39;&#233;nergie et des particules avec son environnement.</p>
-<p>La temp&#233;rature et le potentiel chimique sont impos&#233;s. Pour un micro-&#233;tat $i$ d&#39;&#233;nergie $E_i$ et de nombre de particules $N_i$, la probabilit&#233; s&#39;&#233;crit :</p>
+<p>Le syst&#232;me peut &#233;changer &#224; la fois de l&#39;&#233;nergie et des particules avec son environnement. La temp&#233;rature et le potentiel chimique sont impos&#233;s.</p>
+<p>Reprenons le raisonnement du r&#233;servoir. Si le syst&#232;me est dans un micro-&#233;tat $i$ d&#39;&#233;nergie $E_i$ et contenant $N_i$ particules, il reste $E_{\mathrm{tot}}-E_i$ et $N_{\mathrm{tot}}-N_i$ pour le r&#233;servoir. Donc :</p>
+<p>$$ p_i \propto \exp\left(\frac{S_R(E_{\mathrm{tot}}-E_i,N_{\mathrm{tot}}-N_i)}{k_B}\right) $$</p>
+<p>Le r&#233;servoir &#233;tant immense, on d&#233;veloppe son entropie au premier ordre. Comme $dS=\frac{1}{T}dU+\frac{P}{T}dV-\frac{\mu}{T}dN$, on a $\left(\frac{\partial S_R}{\partial E_R}\right)=\frac{1}{T}$ et $\left(\frac{\partial S_R}{\partial N_R}\right)=-\frac{\mu}{T}$, d&#39;o&#249; :</p>
+<p>$$ S_R(E_{\mathrm{tot}}-E_i,N_{\mathrm{tot}}-N_i)\simeq S_R(E_{\mathrm{tot}},N_{\mathrm{tot}})-\frac{E_i}{T}+\frac{\mu N_i}{T} $$</p>
+<p>Le premier terme se simplifie dans la normalisation. Il reste le poids grand canonique :</p>
+<p>$$ p_i \propto e^{-\beta(E_i-\mu N_i)} $$</p>
+<p>On d&#233;finit donc la fonction de partition grand canonique, o&#249; la somme porte sur les micro-&#233;tats de tous les nombres de particules possibles :</p>
+<p>$$ \mathcal Z=\sum_i e^{-\beta(E_i-\mu N_i)} $$</p>
+<p>et la probabilit&#233; s&#39;&#233;crit :</p>
 <p>$$ \boxed{ p_i=\frac{1}{\mathcal Z} e^{-\beta(E_i-\mu N_i)} } $$</p>
-<p>o&#249; $\mathcal Z$ est la fonction de partition grand canonique.</p>
+<p>Le potentiel chimique $\mu$ est celui du r&#233;servoir : &#224; &#233;nergie $E_i$ fix&#233;e, plus $\mu$ est &#233;lev&#233;, plus les &#233;tats contenant davantage de particules sont favoris&#233;s.</p>
+<p>De m&#234;me que $F=-k_BT\ln Z$ dans l&#39;ensemble canonique, on a ici $-k_BT\ln\mathcal Z=F-\mu\langle N\rangle$.</p>
 <p>Cet ensemble est particuli&#232;rement utile pour &#233;tudier les &#233;changes de mati&#232;re, les m&#233;langes et les syst&#232;mes dont le nombre de particules n&#39;est pas fix&#233;.</p>
 <h3>5. La fonction de partition : un outil central</h3>
 <p>La fonction de partition n&#39;est pas seulement un facteur de normalisation des probabilit&#233;s. Elle contient une grande partie de l&#39;information thermodynamique du syst&#232;me.</p>
@@ -152,19 +160,19 @@
 <p>$$ \boxed{U=-\left(\frac{\partial\ln Z}{\partial\beta}\right)_{V,N}} $$</p>
 <p>L&#39;&#233;nergie libre de Helmholtz, obtenue ci-dessus, s&#39;&#233;crit :</p>
 <p>$$ \boxed{F=-k_BT\ln Z} $$</p>
-<p>Et l&#39;entropie :</p>
+<p>Comme $F=U-TS$, on en d&#233;duit l&#39;entropie :</p>
 <p>$$ \boxed{S=k_B(\ln Z+\beta U)} $$</p>
 <p>La physique statistique fournit ainsi une m&#233;thode syst&#233;matique pour reconstruire les propri&#233;t&#233;s thermodynamiques &#224; partir des niveaux d&#39;&#233;nergie microscopiques.</p>
 <p>C&#39;est l&#39;un des r&#233;sultats les plus puissants de cette discipline.</p>
 <h3>6. Fluctuations et comportement macroscopique</h3>
 <p>La description statistique ne signifie pas que les grandeurs macroscopiques sont parfaitement constantes.</p>
-<p>M&#234;me &#224; l&#39;&#233;quilibre, les grandeurs microscopiques fluctuent.</p>
-<p>Dans un ensemble canonique, l&#39;&#233;nergie moyenne est :</p>
-<p>$$ \langle E\rangle=U $$</p>
-<p>mais l&#39;&#233;nergie instantan&#233;e peut prendre diff&#233;rentes valeurs.</p>
-<p>Sa variance est li&#233;e &#224; la capacit&#233; thermique &#224; volume constant, $C_V=(\partial U/\partial T)_{V,N}$ :</p>
+<p>M&#234;me &#224; l&#39;&#233;quilibre, les grandeurs microscopiques fluctuent. Dans un ensemble canonique, l&#39;&#233;nergie moyenne est $\langle E\rangle=U$, mais l&#39;&#233;nergie instantan&#233;e peut prendre diff&#233;rentes valeurs.</p>
+<p>La fonction de partition donne aussi l&#39;ampleur de ces fluctuations. En d&#233;rivant $\ln Z$ une deuxi&#232;me fois par rapport &#224; $\beta$, on obtient la variance de l&#39;&#233;nergie :</p>
+<p>$$ \frac{\partial^2\ln Z}{\partial\beta^2}=\langle E^2\rangle-\langle E\rangle^2 $$</p>
+<p>Or $U=-\frac{\partial\ln Z}{\partial\beta}$, donc cette variance vaut aussi $-\frac{\partial U}{\partial\beta}$. Comme $\beta=\frac{1}{k_BT}$, on a $\frac{\partial}{\partial\beta}=-k_BT^2\frac{\partial}{\partial T}$, et avec $C_V=\left(\frac{\partial U}{\partial T}\right)_{V,N}$ :</p>
 <p>$$ \boxed{ \langle E^2\rangle-\langle E\rangle^2 =k_BT^2C_V } $$</p>
-<p>Les fluctuations relatives deviennent g&#233;n&#233;ralement tr&#232;s faibles lorsque le nombre de particules augmente, loin des r&#233;gimes critiques.</p>
+<p>Pour un gaz, $C_V$ est de l&#39;ordre de $Nk_B$ et $U$ de l&#39;ordre de $Nk_BT$. L&#39;&#233;cart-type de l&#39;&#233;nergie est donc de l&#39;ordre de $\sqrt{N}k_BT$, et la fluctuation relative de l&#39;ordre de $\frac{1}{\sqrt{N}}$. Pour $N\sim 10^{23}$, cela donne environ $3\times 10^{-12}$.</p>
+<p>Les fluctuations relatives deviennent donc tr&#232;s faibles lorsque le nombre de particules augmente, loin des r&#233;gimes critiques o&#249; $C_V$ peut devenir tr&#232;s grande.</p>
 <p>C&#39;est pourquoi un syst&#232;me macroscopique semble pr&#233;senter des grandeurs thermodynamiques parfaitement stables, m&#234;me si sa description microscopique reste probabiliste.</p>
 <p>&#192; petite &#233;chelle, en revanche, ces fluctuations peuvent devenir directement observables.</p>
 <p>Le mouvement brownien en constitue un exemple remarquable.</p>
@@ -176,6 +184,7 @@
 <p>Apr&#232;s un grand nombre de pas, sa position moyenne peut rester nulle, tandis que son &#233;cart quadratique moyen augmente.</p>
 <p>En une dimension, en prenant l&#39;origine &#224; la position de d&#233;part et pour des pas ind&#233;pendants de longueur $a$ et de sens &#233;quiprobables :</p>
 <p>$$ \langle x\rangle=0 $$</p>
+<p>En &#233;crivant $x$ comme somme des pas, les termes crois&#233;s ont une moyenne nulle par ind&#233;pendance, et il ne reste que la somme des carr&#233;s</p>
 <p>$$ \boxed{\langle x^2\rangle=na^2} $$</p>
 <p>o&#249; $n$ est le nombre de pas.</p>
 <p>La distance quadratique moyenne parcourue vaut donc $a\sqrt{n}$. Cette croissance en racine carr&#233;e du nombre de pas constitue une premi&#232;re approche de la diffusion.</p>
@@ -189,8 +198,8 @@
 <li>La statistique de Bose-Einstein pour les bosons.</li>
 <li>La statistique de Fermi-Dirac pour les fermions.</li>
 </ul>
-<p>Ces deux statistiques conduisent &#224; des comportements collectifs tr&#232;s diff&#233;rents.</p>
-<p>Elles permettent notamment de comprendre le rayonnement thermique, les gaz quantiques, la condensation de Bose-Einstein et les propri&#233;t&#233;s &#233;lectroniques des solides.</p>
+<p>Cependant la fonction de partition $Z$ ne dispara&#238;t pas en m&#233;canique quantique, la somme porte alors sur les &#233;tats quantiques et ce sont les r&#232;gles de comptage qui changent.</p>
+<p>Ces deux statistiques (Bose-Einstein et Fermi-Dirac) permettent notamment de comprendre le rayonnement thermique, les gaz quantiques, la condensation de Bose-Einstein et les propri&#233;t&#233;s &#233;lectroniques des solides.</p>
 <p>La m&#233;canique statistique constitue ainsi un lien fondamental entre m&#233;canique classique, m&#233;canique quantique et thermodynamique.</p>
 <h3>Parcours d&#39;approfondissement</h3>
 <p>Les th&#232;mes suivants permettent de d&#233;velopper progressivement les diff&#233;rents outils de la thermodynamique statistique.</p>

@@ -173,7 +173,7 @@ Le système est isolé :
 
 Dans le postulat microcanonique, les micro-états accessibles à énergie fixée sont considérés équiprobables à l'équilibre. En mécanique classique, cela correspond à une densité de probabilité uniforme dans l'espace des phases accessible.
 
-C'est le cadre naturel pour introduire l'entropie de Boltzmann.
+C’est le cadre dans lequel l’entropie de Boltzmann a été introduite à la section 2
 
 ### L'ensemble canonique
 
@@ -203,24 +203,35 @@ $$ \boxed{p_i=\frac{1}{Z}e^{-\beta E_i}} $$
 
 $Z$ n'est donc pas introduite arbitrairement : c'est le dénominateur imposé par la normalisation des probabilités. Son nom allemand, *Zustandssumme*, signifie « somme sur les états ».
 
-Le même développement, lorsque le réservoir échange aussi des particules avec le système, donnera le poids grand canonique rencontré plus bas.
-
 Les états de faible énergie sont statistiquement favorisés, mais les états de plus haute énergie restent accessibles avec une probabilité qui dépend de la température.
 
 ### L'ensemble grand canonique
 
-Le système peut échanger à la fois de l'énergie et des particules avec son environnement.
+Le système peut échanger à la fois de l'énergie et des particules avec son environnement. La température et le potentiel chimique sont imposés.
 
-La température et le potentiel chimique sont imposés. Pour un micro-état $i$ d'énergie $E_i$ et de nombre de particules $N_i$, la probabilité s'écrit :
+Reprenons le raisonnement du réservoir. Si le système est dans un micro-état $i$ d'énergie $E_i$ et contenant $N_i$ particules, il reste $E_{\mathrm{tot}}-E_i$ et $N_{\mathrm{tot}}-N_i$ pour le réservoir. Donc :
 
-$$
-\boxed{
-p_i=\frac{1}{\mathcal Z}
-e^{-\beta(E_i-\mu N_i)}
-}
-$$
+$$ p_i \propto \exp\left(\frac{S_R(E_{\mathrm{tot}}-E_i,N_{\mathrm{tot}}-N_i)}{k_B}\right) $$
 
-où $\mathcal Z$ est la fonction de partition grand canonique.
+Le réservoir étant immense, on développe son entropie au premier ordre. Comme $dS=\frac{1}{T}dU+\frac{P}{T}dV-\frac{\mu}{T}dN$, on a $\left(\frac{\partial S_R}{\partial E_R}\right)=\frac{1}{T}$ et $\left(\frac{\partial S_R}{\partial N_R}\right)=-\frac{\mu}{T}$, d'où :
+
+$$ S_R(E_{\mathrm{tot}}-E_i,N_{\mathrm{tot}}-N_i)\simeq S_R(E_{\mathrm{tot}},N_{\mathrm{tot}})-\frac{E_i}{T}+\frac{\mu N_i}{T} $$
+
+Le premier terme se simplifie dans la normalisation. Il reste le poids grand canonique :
+
+$$ p_i \propto e^{-\beta(E_i-\mu N_i)} $$
+
+On définit donc la fonction de partition grand canonique, où la somme porte sur les micro-états de tous les nombres de particules possibles :
+
+$$ \mathcal Z=\sum_i e^{-\beta(E_i-\mu N_i)} $$
+
+et la probabilité s'écrit :
+
+$$ \boxed{ p_i=\frac{1}{\mathcal Z} e^{-\beta(E_i-\mu N_i)} } $$
+
+Le potentiel chimique $\mu$ est celui du réservoir : à énergie $E_i$ fixée, plus $\mu$ est élevé, plus les états contenant davantage de particules sont favorisés.
+
+De même que $F=-k_BT\ln Z$ dans l'ensemble canonique, on a ici $-k_BT\ln\mathcal Z=F-\mu\langle N\rangle$.
 
 Cet ensemble est particulièrement utile pour étudier les échanges de matière, les mélanges et les systèmes dont le nombre de particules n'est pas fixé.
 
@@ -268,11 +279,9 @@ L'énergie libre de Helmholtz, obtenue ci-dessus, s'écrit :
 
 $$ \boxed{F=-k_BT\ln Z} $$
 
-Et l'entropie :
+Comme $F=U-TS$, on en déduit l'entropie :
 
-$$
-\boxed{S=k_B(\ln Z+\beta U)}
-$$
+$$ \boxed{S=k_B(\ln Z+\beta U)} $$
 
 La physique statistique fournit ainsi une méthode systématique pour reconstruire les propriétés thermodynamiques à partir des niveaux d'énergie microscopiques.
 
@@ -282,26 +291,19 @@ C'est l'un des résultats les plus puissants de cette discipline.
 
 La description statistique ne signifie pas que les grandeurs macroscopiques sont parfaitement constantes.
 
-Même à l'équilibre, les grandeurs microscopiques fluctuent.
+Même à l'équilibre, les grandeurs microscopiques fluctuent. Dans un ensemble canonique, l'énergie moyenne est $\langle E\rangle=U$, mais l'énergie instantanée peut prendre différentes valeurs.
 
-Dans un ensemble canonique, l'énergie moyenne est :
+La fonction de partition donne aussi l'ampleur de ces fluctuations. En dérivant $\ln Z$ une deuxième fois par rapport à $\beta$, on obtient la variance de l'énergie :
 
-$$
-\langle E\rangle=U
-$$
+$$ \frac{\partial^2\ln Z}{\partial\beta^2}=\langle E^2\rangle-\langle E\rangle^2 $$
 
-mais l'énergie instantanée peut prendre différentes valeurs.
+Or $U=-\frac{\partial\ln Z}{\partial\beta}$, donc cette variance vaut aussi $-\frac{\partial U}{\partial\beta}$. Comme $\beta=\frac{1}{k_BT}$, on a $\frac{\partial}{\partial\beta}=-k_BT^2\frac{\partial}{\partial T}$, et avec $C_V=\left(\frac{\partial U}{\partial T}\right)_{V,N}$ :
 
-Sa variance est liée à la capacité thermique à volume constant, $C_V=(\partial U/\partial T)_{V,N}$ :
+$$ \boxed{ \langle E^2\rangle-\langle E\rangle^2 =k_BT^2C_V } $$
 
-$$
-\boxed{
-\langle E^2\rangle-\langle E\rangle^2
-=k_BT^2C_V
-}
-$$
+Pour un gaz, $C_V$ est de l'ordre de $Nk_B$ et $U$ de l'ordre de $Nk_BT$. L'écart-type de l'énergie est donc de l'ordre de $\sqrt{N}k_BT$, et la fluctuation relative de l'ordre de $\frac{1}{\sqrt{N}}$. Pour $N\sim 10^{23}$, cela donne environ $3\times 10^{-12}$.
 
-Les fluctuations relatives deviennent généralement très faibles lorsque le nombre de particules augmente, loin des régimes critiques.
+Les fluctuations relatives deviennent donc très faibles lorsque le nombre de particules augmente, loin des régimes critiques où $C_V$ peut devenir très grande.
 
 C'est pourquoi un système macroscopique semble présenter des grandeurs thermodynamiques parfaitement stables, même si sa description microscopique reste probabiliste.
 
@@ -327,6 +329,8 @@ $$
 \langle x\rangle=0
 $$
 
+En écrivant $x$ comme somme des pas, les termes croisés ont une moyenne nulle par indépendance, et il ne reste que la somme des carrés
+
 $$
 \boxed{\langle x^2\rangle=na^2}
 $$
@@ -350,9 +354,9 @@ Lorsque les effets quantiques deviennent importants, la statistique de Boltzmann
 - La statistique de Bose-Einstein pour les bosons.
 - La statistique de Fermi-Dirac pour les fermions.
 
-Ces deux statistiques conduisent à des comportements collectifs très différents.
+Cependant la fonction de partition $Z$ ne disparaît pas en mécanique quantique, la somme porte alors sur les états quantiques et ce sont les règles de comptage qui changent.
 
-Elles permettent notamment de comprendre le rayonnement thermique, les gaz quantiques, la condensation de Bose-Einstein et les propriétés électroniques des solides.
+Ces deux statistiques (Bose-Einstein et Fermi-Dirac) permettent notamment de comprendre le rayonnement thermique, les gaz quantiques, la condensation de Bose-Einstein et les propriétés électroniques des solides.
 
 La mécanique statistique constitue ainsi un lien fondamental entre mécanique classique, mécanique quantique et thermodynamique.
 
