@@ -5,15 +5,15 @@ $pages = @(
   @{ Page = "mecanique-classique-exemples-calculs.html"; Title = "Exemple de mouvement à force centrale"; Text = "MecaniqueClassique_Gravitation.md"; Parent = "mecanique-classique.html"; ParentTitle = "Mécanique classique"; Index = $false },
   @{ Page = "mecanique-classique-exemples-oscillateur.html"; Title = "Oscillateur harmonique"; Text = "MecaniqueClassique_Oscillateur.md"; Parent = "mecanique-classique.html"; ParentTitle = "Mécanique classique"; Index = $false },
   @{ Page = "mecanique-classique.html"; Title = "Mécanique classique"; Text = "MecaniqueClassique.md"; Photo = "illustMecaClass.png"; Width = 437; Height = 497 },
-  @{ Page = "thermodynamique-classique.html"; Title = "Thermo dynamique classique"; Text = "Thermodynamique.md"; Photo = "illustThermoClass.png"; Width = 446; Height = 431 },
+  @{ Page = "thermodynamique-classique.html"; Title = "Thermodynamique classique"; Text = "Thermodynamique.md"; Photo = "illustThermoClass.png"; Width = 446; Height = 431 },
   @{ Page = "thermodynamique-classique-exemples-equilibre.html"; Title = "Température d'équilibre entre deux corps"; Text = "souspage1Thermo.md"; Parent = "thermodynamique-classique.html"; ParentTitle = "Thermodynamique classique"; Index = $false; Eyebrow = "Exemple de calcul" },
   @{ Page = "thermodynamique-classique-exemples-pression.html"; Title = "La pression d'équilibre entre deux compartiments"; Text = "souspage2Thermo.md"; Parent = "thermodynamique-classique.html"; ParentTitle = "Thermodynamique classique"; Index = $false; Eyebrow = "Exemple de calcul" },
-  @{ Page = "thermodynamique-statistique.html"; Title = "Thermo dynamique statistique"; Text = "ThermodynamiqueStatistique.md"; Photo = "illustThermoStat.png"; Width = 567; Height = 802 },
+  @{ Page = "thermodynamique-statistique.html"; Title = "Thermodynamique statistique"; Text = "ThermodynamiqueStatistique.md"; Photo = "illustThermoStat.png"; Width = 567; Height = 802 },
   @{ Page = "thermodynamique-statistique-exemples-potentiel.html"; Title = "Potentiel chimique et équilibre thermodynamique"; Text = "ThermoStat_potentielchimique.md"; Parent = "thermodynamique-statistique.html"; ParentTitle = "Thermodynamique statistique"; Index = $false; Eyebrow = "Approfondissement" },
   @{ Page = "mecanique-quantique.html"; Title = "Mécanique quantique"; Text = "MecaniqueQuantique.md"; Photo = "illustMecaQ.png"; Width = 1125; Height = 630 },
-  @{ Page = "electromagnetisme.html"; Title = "Électro magnétisme"; Text = "Electromag.md"; Photo = "illustElectromag.png"; Width = 818; Height = 630 },
-  @{ Page = "electromagnetisme-sources.html"; Title = "Sources des champs électro magnétiques"; Text = "sources_champs_electromagnetiques.md"; Parent = "electromagnetisme.html"; ParentTitle = "Électromagnétisme"; Index = $false; Eyebrow = "Sous-page 1" },
-  @{ Page = "electromagnetisme-matiere.html"; Title = "Le champ électro magnétique et la matière"; Text = "champ_electromagnetique_matiere.md"; Parent = "electromagnetisme.html"; ParentTitle = "Électromagnétisme"; Index = $false; Eyebrow = "Sous-page 2" },
+  @{ Page = "electromagnetisme.html"; Title = "Électromagnétisme"; Text = "Electromag.md"; Photo = "illustElectromag.png"; Width = 818; Height = 630 },
+  @{ Page = "electromagnetisme-sources.html"; Title = "Sources des champs électromagnétiques"; Text = "sources_champs_electromagnetiques.md"; Parent = "electromagnetisme.html"; ParentTitle = "Électromagnétisme"; Index = $false; Eyebrow = "Sous-page 1" },
+  @{ Page = "electromagnetisme-matiere.html"; Title = "Le champ électromagnétique et la matière"; Text = "champ_electromagnetique_matiere.md"; Parent = "electromagnetisme.html"; ParentTitle = "Électromagnétisme"; Index = $false; Eyebrow = "Sous-page 2" },
   @{ Page = "relativite-restreinte.html"; Title = "Relativité restreinte"; Text = "Relativite.md"; Photo = "illustRelatRest.png"; Width = 832; Height = 682 },
   @{ Page = "relativite-generale.html"; Title = "Relativité générale"; Text = "RelativiteGen.md"; Photo = "IllustRelatGen.png"; Width = 700; Height = 487 },
   @{ Page = "optique.html"; Title = "Optique"; Text = "Optique.md"; Photo = "illustOptic.png"; Width = 4032; Height = 3024 },
@@ -178,7 +178,7 @@ function Convert-Markdown([string]$content) {
     } elseif ($line -match "^\s*(#{1,5})\s+(.+?)\s*$") {
       Write-List
       Write-Paragraph
-      $level = [Math]::Min($Matches[1].Length + 1, 6)
+      $level = [Math]::Min($Matches[1].Length + 1, 4)
       $heading = [System.Net.WebUtility]::HtmlEncode($Matches[2].Trim("* ").Trim())
       # On ne doit pas encoder le LaTeX dans les titres non plus
       $result.Add("<h$level>$heading</h$level>")

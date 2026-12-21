@@ -4,7 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' https://cdn.jsdelivr.net; connect-src 'self'; base-uri 'none'">
-    <title>Thermo dynamique statistique — Toute la Physique</title>
+    <title>Thermodynamique statistique — Toute la Physique</title>
     <link rel="stylesheet" href="../styles.css">
     <script>
       window.MathJax = {
@@ -18,10 +18,10 @@
     <main class="container">
       <section class="panel topic-page">
         <p class="eyebrow">Domaine de physique</p>
-        <h1>Thermo dynamique statistique</h1>
+        <h1>Thermodynamique statistique</h1>
                 <figure class="topic-figure">
-          <img class="topic-image" src="../photos/illustThermoStat.png" width="567" height="802" alt="Illustration de Thermo dynamique statistique" loading="lazy">
-          <figcaption>Illustration de Thermo dynamique statistique.</figcaption>
+          <img class="topic-image" src="../photos/illustThermoStat.png" width="567" height="802" alt="Illustration de Thermodynamique statistique" loading="lazy">
+          <figcaption>Illustration de Thermodynamique statistique.</figcaption>
         </figure>
         <div class="topic-content"><h2>Thermodynamique statistique</h2>
 <h3>Introduction — Du microscopique au macroscopique</h3>
@@ -62,7 +62,7 @@
 <p>$$ dS = \frac{\delta Q_{\mathrm{rev}}}{T} $$</p>
 <p>Cette d&#233;finition est tr&#232;s efficace, mais elle laisse une question sans r&#233;ponse : pourquoi l&#39;entropie augmente-t-elle dans les processus irr&#233;versibles, alors que les lois microscopiques de la m&#233;canique sont r&#233;versibles ? Si l&#39;on renversait instantan&#233;ment les vitesses de toutes les mol&#233;cules d&#39;un gaz qui vient de se d&#233;tendre, la m&#233;canique classique pr&#233;voit qu&#39;il referait son histoire en sens inverse.</p>
 <p>La r&#233;ponse de Ludwig Boltzmann consiste &#224; changer le statut du second principe. Le retour en arri&#232;re n&#39;est pas interdit, il est seulement extraordinairement improbable. Si les micro-&#233;tats accessibles sont &#233;quiprobables, la probabilit&#233; d&#39;un macro-&#233;tat est proportionnelle au nombre $\Omega$ de micro-&#233;tats qui le r&#233;alisent. L&#39;&#233;quilibre correspond donc au macro-&#233;tat qui poss&#232;de, de tr&#232;s loin, le plus grand nombre de r&#233;alisations microscopiques.</p>
-<h5>Pourquoi un logarithme ?</h5>
+<h4>Pourquoi un logarithme ?</h4>
 <p>Consid&#233;rons un syst&#232;me isol&#233; dont l&#39;&#233;nergie est fix&#233;e. On peut associer &#224; chaque macro-&#233;tat un nombre $\Omega$ de micro-&#233;tats compatibles avec les contraintes impos&#233;es.</p>
 <p>Nous cherchons une fonction $S(\Omega)$ croissante, et telle que l&#39;entropie de deux syst&#232;mes ind&#233;pendants soit la somme de leurs entropies. Or les nombres de configurations se multiplient, alors que les entropies s&#39;additionnent :</p>
 <p>$$ \Omega_{AB}=\Omega_A\Omega_B \qquad S_{AB}=S_A+S_B $$</p>
@@ -107,7 +107,7 @@
 <li>Nombre de particules constant.</li>
 </ul>
 <p>Dans le postulat microcanonique, les micro-&#233;tats accessibles &#224; &#233;nergie fix&#233;e sont consid&#233;r&#233;s &#233;quiprobables &#224; l&#39;&#233;quilibre. En m&#233;canique classique, cela correspond &#224; une densit&#233; de probabilit&#233; uniforme dans l&#39;espace des phases accessible.</p>
-<p>C’est le cadre dans lequel l’entropie de Boltzmann a &#233;t&#233; introduite &#224; la section 2</p>
+<p>C’est le cadre dans lequel l’entropie de Boltzmann a &#233;t&#233; introduite &#224; la section 2.</p>
 <h4>L&#39;ensemble canonique</h4>
 <p>Le syst&#232;me est en contact avec un thermostat. Son &#233;nergie peut fluctuer, mais sa temp&#233;rature est impos&#233;e.</p>
 <p>Pourquoi la probabilit&#233; d&#39;un micro-&#233;tat d&#233;pend-elle exponentiellement de son &#233;nergie ? Pour le comprendre, consid&#233;rons ensemble le syst&#232;me et le thermostat. Supposons le couplage faible, de sorte que leurs &#233;nergies s&#39;additionnent, et l&#39;ensemble isol&#233;, d&#39;&#233;nergie totale $E_{\mathrm{tot}}$. Le thermostat joue le r&#244;le d&#39;un r&#233;servoir immense.</p>
@@ -136,7 +136,7 @@
 <p>et la probabilit&#233; s&#39;&#233;crit :</p>
 <p>$$ \boxed{ p_i=\frac{1}{\mathcal Z} e^{-\beta(E_i-\mu N_i)} } $$</p>
 <p>Le potentiel chimique $\mu$ est celui du r&#233;servoir : &#224; &#233;nergie $E_i$ fix&#233;e, plus $\mu$ est &#233;lev&#233;, plus les &#233;tats contenant davantage de particules sont favoris&#233;s.</p>
-<p>De m&#234;me que $F=-k_BT\ln Z$ dans l&#39;ensemble canonique, on a ici $-k_BT\ln\mathcal Z=F-\mu\langle N\rangle$.</p>
+<p>De m&#234;me que $F=-k_BT\ln Z$ dans l&#39;ensemble canonique, on a ici $-k_BT\ln\mathcal Z=F-\mu\langle N\rangle$. o&#249; F est l&#39;energie libre introduite &#224; la section suivante.</p>
 <p>Cet ensemble est particuli&#232;rement utile pour &#233;tudier les &#233;changes de mati&#232;re, les m&#233;langes et les syst&#232;mes dont le nombre de particules n&#39;est pas fix&#233;.</p>
 <h3>5. La fonction de partition : un outil central</h3>
 <p>La fonction de partition n&#39;est pas seulement un facteur de normalisation des probabilit&#233;s. Elle contient une grande partie de l&#39;information thermodynamique du syst&#232;me.</p>
@@ -154,7 +154,7 @@
 <p>$$ k_B\ln Z\simeq S(E^*)-\frac{E^*}{T} $$</p>
 <p>On reconna&#238;t l&#39;&#233;nergie libre $F=E^*-TS(E^*)$, donc $F\simeq -k_BT\ln Z$.</p>
 <p>Au niveau macroscopique, passer de $S(U)$ &#224; $F(T)=U-TS$ est une transform&#233;e de Legendre, qui &#233;change la variable naturelle $U$ contre la temp&#233;rature $T$. La fonction de partition en est la version microscopique, sous la forme d&#39;une transform&#233;e de Laplace.</p>
-<h5>Retrouver les grandeurs macroscopiques</h5>
+<h4>Retrouver les grandeurs macroscopiques</h4>
 <p>&#192; partir de cette seule fonction, nous pouvons retrouver diff&#233;rentes grandeurs macroscopiques.</p>
 <p>D&#233;river $\ln Z$ par rapport &#224; $\beta$ fait descendre un facteur $-E_i$ dans la somme, d&#39;o&#249; l&#39;&#233;nergie interne moyenne :</p>
 <p>$$ \boxed{U=-\left(\frac{\partial\ln Z}{\partial\beta}\right)_{V,N}} $$</p>
@@ -184,7 +184,7 @@
 <p>Apr&#232;s un grand nombre de pas, sa position moyenne peut rester nulle, tandis que son &#233;cart quadratique moyen augmente.</p>
 <p>En une dimension, en prenant l&#39;origine &#224; la position de d&#233;part et pour des pas ind&#233;pendants de longueur $a$ et de sens &#233;quiprobables :</p>
 <p>$$ \langle x\rangle=0 $$</p>
-<p>En &#233;crivant $x$ comme somme des pas, les termes crois&#233;s ont une moyenne nulle par ind&#233;pendance, et il ne reste que la somme des carr&#233;s</p>
+<p>En &#233;crivant $x$ comme somme des pas, les termes crois&#233;s ont une moyenne nulle par ind&#233;pendance, et il ne reste que la somme des carr&#233;s:</p>
 <p>$$ \boxed{\langle x^2\rangle=na^2} $$</p>
 <p>o&#249; $n$ est le nombre de pas.</p>
 <p>La distance quadratique moyenne parcourue vaut donc $a\sqrt{n}$. Cette croissance en racine carr&#233;e du nombre de pas constitue une premi&#232;re approche de la diffusion.</p>

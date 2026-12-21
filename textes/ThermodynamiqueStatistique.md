@@ -173,7 +173,7 @@ Le système est isolé :
 
 Dans le postulat microcanonique, les micro-états accessibles à énergie fixée sont considérés équiprobables à l'équilibre. En mécanique classique, cela correspond à une densité de probabilité uniforme dans l'espace des phases accessible.
 
-C’est le cadre dans lequel l’entropie de Boltzmann a été introduite à la section 2
+C’est le cadre dans lequel l’entropie de Boltzmann a été introduite à la section 2.
 
 ### L'ensemble canonique
 
@@ -231,7 +231,7 @@ $$ \boxed{ p_i=\frac{1}{\mathcal Z} e^{-\beta(E_i-\mu N_i)} } $$
 
 Le potentiel chimique $\mu$ est celui du réservoir : à énergie $E_i$ fixée, plus $\mu$ est élevé, plus les états contenant davantage de particules sont favorisés.
 
-De même que $F=-k_BT\ln Z$ dans l'ensemble canonique, on a ici $-k_BT\ln\mathcal Z=F-\mu\langle N\rangle$.
+De même que $F=-k_BT\ln Z$ dans l'ensemble canonique, on a ici $-k_BT\ln\mathcal Z=F-\mu\langle N\rangle$. où F est l'energie libre introduite à la section suivante.
 
 Cet ensemble est particulièrement utile pour étudier les échanges de matière, les mélanges et les systèmes dont le nombre de particules n'est pas fixé.
 
@@ -329,7 +329,7 @@ $$
 \langle x\rangle=0
 $$
 
-En écrivant $x$ comme somme des pas, les termes croisés ont une moyenne nulle par indépendance, et il ne reste que la somme des carrés
+En écrivant $x$ comme somme des pas, les termes croisés ont une moyenne nulle par indépendance, et il ne reste que la somme des carrés:
 
 $$
 \boxed{\langle x^2\rangle=na^2}
