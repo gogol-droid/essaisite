@@ -73,7 +73,7 @@ $$ \boxed{f(r)=\frac{r}{\sigma^2}\exp\left(-\frac{r^2}{2\sigma^2}\right)} $$
 
 #### Note sur la simulation
 
-On tire d'abord le nombre $h$ de pas horizontaux, qui suit une loi binomiale $\mathcal B(n,1/2)$. Parmi ces $h$ pas, le nombre de pas vers la droite suit $\mathcal B(h,1/2)$, d'où la coordonnée finale $x$. On procède de même en vertical avec les $n-h$ pas restants.
+On tire d'abord le nombre $h$ de pas horizontaux, qui suit une loi binomiale $\mathcal B(n,1/2)$. Parmi ces $h$ pas, le nombre de pas vers la droite suit $\mathcal B(h,1/2)$, d'où la coordonnée finale $x=2\mathcal B(h,1/2)-h$ . On procède de même en vertical avec les $n-h$ pas restants.
 
 Cette méthode donne exactement la même distribution de la position finale que la simulation pas à pas. En revanche, elle ne fournit pas les trajectoires : pour les dessiner, il faut simuler les pas un par un, mais sur quelques marches seulement.
 

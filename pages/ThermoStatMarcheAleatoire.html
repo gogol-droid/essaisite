@@ -61,7 +61,7 @@
 <figure class="topic-figure"><img class="topic-image" src="../photos/FigDistribRandomWalk.png" alt="Distribution des distances parcourues" loading="lazy"><figcaption>Distribution des distances parcourues</figcaption></figure>
 <p><em>Distance finale apr&#232;s 10 000 pas de longueur 1, pour 100 000 marches al&#233;atoires sur le r&#233;seau carr&#233;. La courbe est la loi de Rayleigh, avec $\sigma=\sqrt{\langle r^2\rangle/2}=70{,}51$, &#224; comparer &#224; la valeur th&#233;orique $\sqrt{10000/2}\simeq70{,}71$.</em></p>
 <h4>Note sur la simulation</h4>
-<p>On tire d&#39;abord le nombre $h$ de pas horizontaux, qui suit une loi binomiale $\mathcal B(n,1/2)$. Parmi ces $h$ pas, le nombre de pas vers la droite suit $\mathcal B(h,1/2)$, d&#39;o&#249; la coordonn&#233;e finale $x$. On proc&#232;de de m&#234;me en vertical avec les $n-h$ pas restants.</p>
+<p>On tire d&#39;abord le nombre $h$ de pas horizontaux, qui suit une loi binomiale $\mathcal B(n,1/2)$. Parmi ces $h$ pas, le nombre de pas vers la droite suit $\mathcal B(h,1/2)$, d&#39;o&#249; la coordonn&#233;e finale $x=2\mathcal B(h,1/2)-h$ . On proc&#232;de de m&#234;me en vertical avec les $n-h$ pas restants.</p>
 <p>Cette m&#233;thode donne exactement la m&#234;me distribution de la position finale que la simulation pas &#224; pas. En revanche, elle ne fournit pas les trajectoires : pour les dessiner, il faut simuler les pas un par un, mais sur quelques marches seulement.</p>
 <p>Pour $n=10000$ et $a=1$, on obtient :</p>
 <ul>

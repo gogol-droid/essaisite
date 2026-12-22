@@ -368,4 +368,4 @@ Les thèmes suivants permettent de développer progressivement les différents o
 - **Modèle de Brillouin** — Étudier un système de spins et comprendre comment une distribution statistique conduit à des propriétés collectives. La page de présentation du modèle reste à écrire.
 - **Potentiel chimique et équilibre thermodynamique** — Comprendre les échanges de matière, les ensembles statistiques et les conditions d'équilibre. [Voir la page sur le potentiel chimique](thermodynamique-statistique-exemples-potentiel.html).
 - **Gaz parfaits classiques** — Construire la fonction de partition, retrouver l'équation d'état et calculer l'énergie interne et la capacité thermique. La page reste à écrire.
-- **Statistiques quantiques** — Découvrir les distributions de Bose-Einstein et de Fermi-Dirac et leurs conséquences physiques. La page reste à écrire.
+- **Statistiques quantiques** — [Voir un exemple avec la statistique de Bose-Einstein](ThermoStatCorpsNoir.html). Découvrir la distribution de Fermi-Dirac et ses conséquences physiques : cette page reste à écrire.

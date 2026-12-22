@@ -83,6 +83,7 @@ Associations actuelles :
 - `pages/thermodynamique-classique-exemples-equilibre.html` : `textes/souspage1Thermo.md` (sous-page liée, exclue de la liste des domaines)
 - `pages/thermodynamique-classique-exemples-pression.html` : `textes/souspage2Thermo.md` (sous-page liée, exclue de la liste des domaines)
 - `pages/thermodynamique-statistique.html` : `photos/illustThermoStat.png` et `textes/ThermodynamiqueStatistique.md`
+- `pages/ThermoStatCorpsNoir.html` : `textes/ThermoStatCorpsNoir.md` (sous-page liée depuis la thermodynamique statistique)
 - `pages/mecanique-quantique.html` : `photos/illustMecaQ.png` et `textes/MecaniqueQuantique.md`
 - `pages/electromagnetisme.html` : `photos/illustElectromag.png` et `textes/Electromag.md`
 - `pages/electromagnetisme-sources.html` et `pages/electromagnetisme-matiere.html` : sous-pages liées depuis l'électromagnétisme, exclues de la liste des domaines
