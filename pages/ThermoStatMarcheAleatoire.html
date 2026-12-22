@@ -58,8 +58,11 @@
 <p>$$ p(x,y)=\frac{1}{2\pi\sigma^2}\exp\left(-\frac{x^2+y^2}{2\sigma^2}\right) $$</p>
 <p>Mais ce qui nous int&#233;resse ici, c&#39;est la distance $r=\sqrt{x^2+y^2}$. En coordonn&#233;es polaires, l&#39;&#233;l&#233;ment d&#39;aire vaut $r\,dr\,d\theta$ : le facteur $r$ traduit le fait qu&#39;un anneau de rayon $r$ a une circonf&#233;rence proportionnelle &#224; $r$. En int&#233;grant sur l&#39;angle $\theta$, on obtient la <strong>loi de Rayleigh</strong> :</p>
 <p>$$ \boxed{f(r)=\frac{r}{\sigma^2}\exp\left(-\frac{r^2}{2\sigma^2}\right)} $$</p>
-<figure class="topic-figure"><img class="topic-image" src="../photos/FigDistribRandomWalk.png" alt="Distribution des distances parcourue apr&#232;s 10 000 pas au hasard" loading="lazy"><figcaption>Distribution des distances parcourue apr&#232;s 10 000 pas au hasard</figcaption></figure>
+<figure class="topic-figure"><img class="topic-image" src="../photos/FigDistribRandomWalk.png" alt="Distribution des distances parcourues" loading="lazy"><figcaption>Distribution des distances parcourues</figcaption></figure>
 <p><em>Distance finale apr&#232;s 10 000 pas de longueur 1, pour 100 000 marches al&#233;atoires sur le r&#233;seau carr&#233;. La courbe est la loi de Rayleigh, avec $\sigma=\sqrt{\langle r^2\rangle/2}=70{,}51$, &#224; comparer &#224; la valeur th&#233;orique $\sqrt{10000/2}\simeq70{,}71$.</em></p>
+<h4>Note sur la simulation</h4>
+<p>On tire d&#39;abord le nombre $h$ de pas horizontaux, qui suit une loi binomiale $\mathcal B(n,1/2)$. Parmi ces $h$ pas, le nombre de pas vers la droite suit $\mathcal B(h,1/2)$, d&#39;o&#249; la coordonn&#233;e finale $x$. On proc&#232;de de m&#234;me en vertical avec les $n-h$ pas restants.</p>
+<p>Cette m&#233;thode donne exactement la m&#234;me distribution de la position finale que la simulation pas &#224; pas. En revanche, elle ne fournit pas les trajectoires : pour les dessiner, il faut simuler les pas un par un, mais sur quelques marches seulement.</p>
 <p>Pour $n=10000$ et $a=1$, on obtient :</p>
 <ul>
 <li>distance la plus probable : $\sigma\simeq70{,}7$ pas ;</li>
@@ -76,7 +79,7 @@
 <p>$$ \langle R^2\rangle=\frac{a^2}{\tau}t $$</p>
 <p>On &#233;crit traditionnellement, dans le plan :</p>
 <p>$$ \boxed{\langle R^2\rangle=4Dt} $$</p>
-<p>o&#249; $D$ est le <strong>coefficient de diffusion</strong>. Pour notre marche sur r&#233;seau carr&#233;, $D=a^2/(4\tau)$. En une dimension, on a $\langle x^2\rangle=2Dt$, et en trois dimensions $\langle R^2\rangle=6Dt$.</p>
+<p>o&#249; $D$ est le <strong>coefficient de diffusion</strong>. Pour cette marche dans le plan, $D=a^2/(4\tau)$. En une dimension, on a $\langle x^2\rangle=2Dt$, et en trois dimensions $\langle R^2\rangle=6Dt$.</p>
 <p>La densit&#233; de probabilit&#233; de trouver la particule en $(x,y)$ au temps $t$ devient :</p>
 <p>$$ p(x,y,t)=\frac{1}{4\pi Dt}\exp\left(-\frac{x^2+y^2}{4Dt}\right) $$</p>
 <p>Elle ob&#233;it &#224; l&#39;<strong>&#233;quation de diffusion</strong> :</p>
@@ -87,10 +90,21 @@
 <p>L&#39;explication quantitative arrive en 1905 avec Albert Einstein, et ind&#233;pendamment en 1906 avec Marian Smoluchowski : la particule visible re&#231;oit les chocs des mol&#233;cules invisibles du liquide. Chaque choc est minuscule, mais leur accumulation produit une marche al&#233;atoire observable.</p>
 <p>Le point d&#233;cisif est que la th&#233;orie fait une pr&#233;diction mesurable. Pour une sph&#232;re de rayon $b$ dans un fluide de viscosit&#233; $\eta$, le coefficient de diffusion vaut :</p>
 <p>$$ \boxed{D=\frac{k_BT}{6\pi\eta b}} $$</p>
-<p>C&#39;est la relation de Stokes-Einstein. Elle relie une grandeur observable, la vitesse d&#39;&#233;talement du mouvement brownien, &#224; la constante de Boltzmann $k_B$, donc au nombre d&#39;Avogadro via la constante R des gaz parfait kB=R/NA.</p>
+<p>C&#39;est la relation de Stokes-Einstein. Elle relie une grandeur observable, la vitesse d&#39;&#233;talement du mouvement brownien, &#224; la constante de Boltzmann $k_B$, donc au nombre d&#39;Avogadro via la constante R des gaz parfaits  $k_B=R/N_A$.</p>
 <p>Jean Perrin r&#233;alise alors des exp&#233;riences minutieuses sur des grains de r&#233;sine presque identiques, en suspension dans l&#39;eau. En mesurant leurs d&#233;placements et leur r&#233;partition en hauteur, il obtient une valeur du nombre d&#39;Avogadro voisine de $6\times10^{23}$ par mole, en accord avec des m&#233;thodes compl&#232;tement diff&#233;rentes.</p>
 <p>L&#39;existence des atomes, encore discut&#233;e au d&#233;but du XXe si&#232;cle, devient tr&#232;s difficile &#224; nier. Perrin re&#231;oit le prix Nobel de physique en 1926 pour ces travaux.</p>
 <p>Petite pr&#233;cision historique : Einstein n&#39;a pas re&#231;u le prix Nobel pour le mouvement brownien, mais pour l&#39;effet photo&#233;lectrique. La marche al&#233;atoire a n&#233;anmoins servi &#224; fortement &#233;tablir la r&#233;alit&#233; des atomes, ce qui n&#39;est pas rien.</p>
+<p><strong>D&#39;o&#249; vient la relation de Stokes-Einstein ?</strong></p>
+<p>On peut la retrouver par un mod&#232;le tr&#232;s simple, d&#251; &#224; Langevin. La particule, de masse $m$, subit deux effets des mol&#233;cules du liquide : une force de frottement $-\alpha\,dx/dt$, et une force al&#233;atoire $F(t)$, de moyenne nulle, qui repr&#233;sente les chocs mol&#233;culaires :</p>
+<p>$$ m\frac{d^2x}{dt^2}=F(t)-\alpha\frac{dx}{dt} $$</p>
+<p>Sans la force al&#233;atoire, le frottement arr&#234;terait la particule. Sans le frottement, les chocs la chaufferaient ind&#233;finiment. Les deux effets, de m&#234;me origine microscopique, se compensent en moyenne &#224; la temp&#233;rature $T$.</p>
+<p>Multiplions l&#39;&#233;quation par $x$ et prenons la moyenne. Avec $v=dx/dt$ :</p>
+<p>$$ m\frac{d}{dt}\langle xv\rangle=m\langle v^2\rangle-\alpha\langle xv\rangle+\langle xF(t)\rangle $$</p>
+<p>La position ne r&#233;pondant pas instantan&#233;ment &#224; un choc tr&#232;s bref, $\langle xF(t)\rangle=0$ dans ce mod&#232;le. L&#39;&#233;quipartition de l&#39;&#233;nergie donne par ailleurs $\frac12 m\langle v^2\rangle=\frac12 k_BT$.</p>
+<p>Aux temps longs devant le temps de relaxation $m/\alpha$, le membre de gauche devient n&#233;gligeable, donc $\alpha\langle xv\rangle=k_BT$. Or $\langle xv\rangle=\frac12\frac{d}{dt}\langle x^2\rangle$, d&#39;o&#249; :</p>
+<p>$$ \frac{d}{dt}\langle x^2\rangle=\frac{2k_BT}{\alpha} $$</p>
+<p>En comparant &#224; $\langle x^2\rangle=2Dt$, on obtient $D=k_BT/\alpha$. Pour une sph&#232;re de rayon $b$ dans un fluide de viscosit&#233; $\eta$, la loi de Stokes donne $\alpha=6\pi\eta b$, ce qui conduit &#224; la relation de Stokes-Einstein annonc&#233;e plus haut.</p>
+<p>Le lien avec la marche al&#233;atoire est direct : en une dimension, $\langle x^2\rangle=(t/\tau)a^2$, donc $a^2/\tau=2k_BT/\alpha$. La longueur et la dur&#233;e du pas effectif ne sont pas arbitraires, elles sont fix&#233;es par la temp&#233;rature et par le frottement.</p>
 <h4>6. Pourquoi ce mod&#232;le est partout</h4>
 <p>La marche al&#233;atoire r&#233;appara&#238;t chaque fois qu&#39;un grand nombre de petites contributions ind&#233;pendantes s&#39;additionnent.</p>
 <h4>Les polym&#232;res</h4>

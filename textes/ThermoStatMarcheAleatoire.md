@@ -67,9 +67,15 @@ Mais ce qui nous intéresse ici, c'est la distance $r=\sqrt{x^2+y^2}$. En coordo
 
 $$ \boxed{f(r)=\frac{r}{\sigma^2}\exp\left(-\frac{r^2}{2\sigma^2}\right)} $$
 
-![Distribution des distances parcourue après 10 000 pas au hasard](../photos/FigDistribRandomWalk.png)
+![Distribution des distances parcourues](../photos/FigDistribRandomWalk.png)
 
 *Distance finale après 10 000 pas de longueur 1, pour 100 000 marches aléatoires sur le réseau carré. La courbe est la loi de Rayleigh, avec $\sigma=\sqrt{\langle r^2\rangle/2}=70{,}51$, à comparer à la valeur théorique $\sqrt{10000/2}\simeq70{,}71$.*
+
+#### Note sur la simulation
+
+On tire d'abord le nombre $h$ de pas horizontaux, qui suit une loi binomiale $\mathcal B(n,1/2)$. Parmi ces $h$ pas, le nombre de pas vers la droite suit $\mathcal B(h,1/2)$, d'où la coordonnée finale $x$. On procède de même en vertical avec les $n-h$ pas restants.
+
+Cette méthode donne exactement la même distribution de la position finale que la simulation pas à pas. En revanche, elle ne fournit pas les trajectoires : pour les dessiner, il faut simuler les pas un par un, mais sur quelques marches seulement.
 
 Pour $n=10000$ et $a=1$, on obtient :
 
@@ -96,7 +102,7 @@ On écrit traditionnellement, dans le plan :
 
 $$ \boxed{\langle R^2\rangle=4Dt} $$
 
-où $D$ est le **coefficient de diffusion**. Pour notre marche sur réseau carré, $D=a^2/(4\tau)$. En une dimension, on a $\langle x^2\rangle=2Dt$, et en trois dimensions $\langle R^2\rangle=6Dt$.
+où $D$ est le **coefficient de diffusion**. Pour cette marche dans le plan, $D=a^2/(4\tau)$. En une dimension, on a $\langle x^2\rangle=2Dt$, et en trois dimensions $\langle R^2\rangle=6Dt$.
 
 La densité de probabilité de trouver la particule en $(x,y)$ au temps $t$ devient :
 
@@ -118,13 +124,35 @@ Le point décisif est que la théorie fait une prédiction mesurable. Pour une s
 
 $$ \boxed{D=\frac{k_BT}{6\pi\eta b}} $$
 
-C'est la relation de Stokes-Einstein. Elle relie une grandeur observable, la vitesse d'étalement du mouvement brownien, à la constante de Boltzmann $k_B$, donc au nombre d'Avogadro via la constante R des gaz parfait kB=R/NA.
+C'est la relation de Stokes-Einstein. Elle relie une grandeur observable, la vitesse d'étalement du mouvement brownien, à la constante de Boltzmann $k_B$, donc au nombre d'Avogadro via la constante R des gaz parfaits  $k_B=R/N_A$.
 
 Jean Perrin réalise alors des expériences minutieuses sur des grains de résine presque identiques, en suspension dans l'eau. En mesurant leurs déplacements et leur répartition en hauteur, il obtient une valeur du nombre d'Avogadro voisine de $6\times10^{23}$ par mole, en accord avec des méthodes complètement différentes.
 
 L'existence des atomes, encore discutée au début du XXe siècle, devient très difficile à nier. Perrin reçoit le prix Nobel de physique en 1926 pour ces travaux.
 
 Petite précision historique : Einstein n'a pas reçu le prix Nobel pour le mouvement brownien, mais pour l'effet photoélectrique. La marche aléatoire a néanmoins servi à fortement établir la réalité des atomes, ce qui n'est pas rien.
+
+**D'où vient la relation de Stokes-Einstein ?**
+
+On peut la retrouver par un modèle très simple, dû à Langevin. La particule, de masse $m$, subit deux effets des molécules du liquide : une force de frottement $-\alpha\,dx/dt$, et une force aléatoire $F(t)$, de moyenne nulle, qui représente les chocs moléculaires :
+
+$$ m\frac{d^2x}{dt^2}=F(t)-\alpha\frac{dx}{dt} $$
+
+Sans la force aléatoire, le frottement arrêterait la particule. Sans le frottement, les chocs la chaufferaient indéfiniment. Les deux effets, de même origine microscopique, se compensent en moyenne à la température $T$.
+
+Multiplions l'équation par $x$ et prenons la moyenne. Avec $v=dx/dt$ :
+
+$$ m\frac{d}{dt}\langle xv\rangle=m\langle v^2\rangle-\alpha\langle xv\rangle+\langle xF(t)\rangle $$
+
+La position ne répondant pas instantanément à un choc très bref, $\langle xF(t)\rangle=0$ dans ce modèle. L'équipartition de l'énergie donne par ailleurs $\frac12 m\langle v^2\rangle=\frac12 k_BT$.
+
+Aux temps longs devant le temps de relaxation $m/\alpha$, le membre de gauche devient négligeable, donc $\alpha\langle xv\rangle=k_BT$. Or $\langle xv\rangle=\frac12\frac{d}{dt}\langle x^2\rangle$, d'où :
+
+$$ \frac{d}{dt}\langle x^2\rangle=\frac{2k_BT}{\alpha} $$
+
+En comparant à $\langle x^2\rangle=2Dt$, on obtient $D=k_BT/\alpha$. Pour une sphère de rayon $b$ dans un fluide de viscosité $\eta$, la loi de Stokes donne $\alpha=6\pi\eta b$, ce qui conduit à la relation de Stokes-Einstein annoncée plus haut.
+
+Le lien avec la marche aléatoire est direct : en une dimension, $\langle x^2\rangle=(t/\tau)a^2$, donc $a^2/\tau=2k_BT/\alpha$. La longueur et la durée du pas effectif ne sont pas arbitraires, elles sont fixées par la température et par le frottement.
 
 ### 6. Pourquoi ce modèle est partout
 
