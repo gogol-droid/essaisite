@@ -37,9 +37,10 @@
 <p>Si $\mathbf v(\mathbf r(t),t)$ est la vitesse de la parcelle qui se trouve en $\mathbf r(t)$ &#224; l&#39;instant $t$, son acc&#233;l&#233;ration s&#39;&#233;crit</p>
 <p>$$\frac{D\mathbf v}{Dt} = \frac{\partial \mathbf v}{\partial t} + (\mathbf v \cdot \nabla)\mathbf v.$$</p>
 <p>Le premier terme d&#233;crit la variation du champ de vitesse en un point fixe. Le second d&#233;crit la variation rencontr&#233;e par la parcelle parce qu&#39;elle se d&#233;place. On appelle $D/Dt$ la <strong>d&#233;riv&#233;e particulaire</strong>, ou d&#233;riv&#233;e lagrangienne.</p>
-<p>&gt; <strong>&#192; retenir</strong> &gt; &gt; En r&#233;gime stationnaire, $\partial \mathbf v/\partial t = 0$, mais l&#39;acc&#233;l&#233;ration d&#39;une parcelle n&#39;est en g&#233;n&#233;ral pas nulle : il reste le terme $(\mathbf v \cdot \nabla)\mathbf v$. C&#39;est lui qui rend la m&#233;canique des fluides non lin&#233;aire, et donc riche.</p>
+<blockquote><p><strong>&#192; retenir</strong></p>
+<p>En r&#233;gime stationnaire, $\partial \mathbf v/\partial t = 0$, mais l&#39;acc&#233;l&#233;ration d&#39;une parcelle n&#39;est en g&#233;n&#233;ral pas nulle : il reste le terme $(\mathbf v \cdot \nabla)\mathbf v$. C&#39;est lui qui rend la m&#233;canique des fluides non lin&#233;aire, et donc riche.</p></blockquote>
 <p>On appelle <strong>ligne de courant</strong> une courbe tangente en chaque point au vecteur vitesse &#224; un instant donn&#233;. En r&#233;gime stationnaire, les lignes de courant co&#239;ncident avec les trajectoires des parcelles de fluide. Ce n&#39;est plus vrai en r&#233;gime instationnaire.</p>
-<p>*[Simulation &#224; pr&#233;voir : des particules traversant un champ de vitesse, avec bascule entre trajectoires des particules et lignes de courant instantan&#233;es.]*</p>
+<p><em>[Simulation &#224; pr&#233;voir : des particules traversant un champ de vitesse, avec bascule entre trajectoires des particules et lignes de courant instantan&#233;es.]</em></p>
 <h3>2. Hydrostatique : ce qu&#39;est la pression</h3>
 <p>Commen&#231;ons par le cas le plus simple : un fluide au repos.</p>
 <p>Consid&#233;rons une petite surface plane immerg&#233;e dans le fluide. Le fluide situ&#233; d&#39;un c&#244;t&#233; exerce une force sur le fluide situ&#233; de l&#39;autre c&#244;t&#233;. Pour un fluide au repos, cette force est perpendiculaire &#224; la surface : s&#39;il existait une composante tangentielle, les couches de fluide glisseraient les unes sur les autres, et le fluide ne serait pas au repos.</p>
@@ -76,7 +77,8 @@
 <p>$$\mathbf F = -\rho_f V \mathbf g.$$</p>
 <p>C&#39;est l&#39;oppos&#233; du poids du fluide d&#233;plac&#233; : la pouss&#233;e est verticale, dirig&#233;e vers le haut, et &#233;gale au poids du volume de fluide remplac&#233; par le corps.</p>
 <p>Cette d&#233;monstration montre aussi les limites du r&#233;sultat : si le fluide n&#39;est pas au repos, ou si le corps touche le fond de fa&#231;on &#233;tanche, de sorte que le fluide ne peut pas exercer sa pression sous le corps, la pouss&#233;e d&#39;Archim&#232;de sous sa forme habituelle ne s&#39;applique plus.</p>
-<p>&gt; <strong>&#192; retenir</strong> &gt; &gt; L&#39;hydrostatique tient en une &#233;quation, $\nabla p = \rho \mathbf g$. Pascal, le paradoxe hydrostatique, la presse hydraulique et Archim&#232;de en sont des cons&#233;quences, pas des lois s&#233;par&#233;es.</p>
+<blockquote><p><strong>&#192; retenir</strong></p>
+<p>L&#39;hydrostatique tient en une &#233;quation, $\nabla p = \rho \mathbf g$. Pascal, le paradoxe hydrostatique, la presse hydraulique et Archim&#232;de en sont des cons&#233;quences, pas des lois s&#233;par&#233;es.</p></blockquote>
 <h3>3. Conservation de la masse</h3>
 <p>Passons maintenant &#224; un fluide en mouvement. La premi&#232;re loi &#224; &#233;crire n&#39;est pas une loi de force, mais un bilan : la masse ne dispara&#238;t pas.</p>
 <p>Consid&#233;rons un volume fixe. La variation de la masse qu&#39;il contient est &#233;gale &#224; la masse qui entre moins la masse qui sort &#224; travers sa surface. Localement, cela s&#39;&#233;crit</p>
@@ -105,7 +107,8 @@
 <li>$\rho \mathbf g$ est le poids par unit&#233; de volume.</li>
 </ul>
 <p>Remarquons que l&#39;hydrostatique est contenue dans cette &#233;quation : si $\mathbf v = 0$, il reste $0 = -\nabla p + \rho \mathbf g$, c&#39;est-&#224;-dire $\nabla p = \rho \mathbf g$.</p>
-<p>&gt; <strong>Hypoth&#232;ses du mod&#232;le</strong> &gt; &gt; Fluide parfait : pas de viscosit&#233;, donc pas de frottement interne, et pas de force tangentielle sur les parois. Le fluide peut glisser le long d&#39;une paroi solide. Nous verrons que le fluide r&#233;el, lui, adh&#232;re &#224; la paroi.</p>
+<blockquote><p><strong>Hypoth&#232;ses du mod&#232;le</strong></p>
+<p>Fluide parfait : pas de viscosit&#233;, donc pas de frottement interne, et pas de force tangentielle sur les parois. Le fluide peut glisser le long d&#39;une paroi solide. Nous verrons que le fluide r&#233;el, lui, adh&#232;re &#224; la paroi.</p></blockquote>
 <h3>5. L&#39;&#233;quation de Bernoulli</h3>
 <p>L&#39;&#233;quation d&#39;Euler est une &#233;quation vectorielle, souvent difficile &#224; r&#233;soudre. Mais dans un cas particulier tr&#232;s utile, elle se ram&#232;ne &#224; une relation scalaire simple.</p>
 <p>Supposons l&#39;&#233;coulement <strong>stationnaire</strong>, le fluide <strong>incompressible</strong> et <strong>parfait</strong>. Projetons l&#39;&#233;quation d&#39;Euler le long d&#39;une ligne de courant et int&#233;grons. On obtient</p>
@@ -133,7 +136,7 @@
 <p>donc la pression diminue l&#224; o&#249; la vitesse augmente.</p>
 <p>C&#39;est l&#39;<strong>effet Venturi</strong>. Il est utilis&#233; dans les vaporisateurs, les trompes &#224; eau de laboratoire, certains d&#233;bitm&#232;tres, et il explique pourquoi une douche peut aspirer le rideau vers l&#39;int&#233;rieur, ou pourquoi deux bateaux qui se croisent de pr&#232;s ont tendance &#224; se rapprocher.</p>
 <p>Il faut cependant &#233;viter une formulation trompeuse que l&#39;on rencontre souvent : &#171; l&#39;air rapide a une basse pression &#187;. La vitesse seule ne d&#233;termine pas la pression. Ce qui est vrai, c&#39;est que <strong>le long d&#39;une m&#234;me ligne de courant</strong>, dans les conditions de Bernoulli, une augmentation de vitesse s&#39;accompagne d&#39;une diminution de pression. Comparer deux &#233;coulements diff&#233;rents, ou deux lignes de courant sans rapport, n&#39;a pas de sens avec cette seule formule.</p>
-<p>*[Simulation &#224; pr&#233;voir : tube de Venturi avec curseurs pour le d&#233;bit et le rapport des sections ; affichage simultan&#233; de la vitesse et de la pression le long du tube.]*</p>
+<p><em>[Simulation &#224; pr&#233;voir : tube de Venturi avec curseurs pour le d&#233;bit et le rapport des sections ; affichage simultan&#233; de la vitesse et de la pression le long du tube.]</em></p>
 <h4>5.3 La formule de Torricelli</h4>
 <p>Un r&#233;servoir rempli d&#39;eau jusqu&#39;&#224; une hauteur $h$ au-dessus d&#39;un petit orifice : &#224; quelle vitesse l&#39;eau sort-elle ?</p>
 <p>Appliquons Bernoulli entre un point de la surface libre, o&#249; la pression est la pression atmosph&#233;rique et la vitesse pratiquement nulle si le r&#233;servoir est large, et un point du jet &#224; la sortie, o&#249; la pression est aussi la pression atmosph&#233;rique. Il reste</p>

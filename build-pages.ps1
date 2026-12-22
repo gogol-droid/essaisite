@@ -10,6 +10,7 @@ $pages = @(
   @{ Page = "thermodynamique-classique-exemples-pression.html"; Title = "La pression d'équilibre entre deux compartiments"; Text = "souspage2Thermo.md"; Parent = "thermodynamique-classique.html"; ParentTitle = "Thermodynamique classique"; Index = $false; Eyebrow = "Exemple de calcul" },
   @{ Page = "thermodynamique-statistique.html"; Title = "Thermodynamique statistique"; Text = "ThermodynamiqueStatistique.md"; Photo = "illustThermoStat.png"; Width = 567; Height = 802 },
   @{ Page = "thermodynamique-statistique-exemples-potentiel.html"; Title = "Potentiel chimique et équilibre thermodynamique"; Text = "ThermoStat_potentielchimique.md"; Parent = "thermodynamique-statistique.html"; ParentTitle = "Thermodynamique statistique"; Index = $false; Eyebrow = "Approfondissement" },
+  @{ Page = "ThermoStatMarcheAleatoire.html"; Title = "Marche aléatoire et diffusion"; Text = "ThermoStatMarcheAleatoire.md"; Parent = "thermodynamique-statistique.html"; ParentTitle = "Thermodynamique statistique"; Index = $false; Eyebrow = "Approfondissement" },
   @{ Page = "mecanique-quantique.html"; Title = "Mécanique quantique"; Text = "MecaniqueQuantique.md"; Photo = "illustMecaQ.png"; Width = 1125; Height = 630 },
   @{ Page = "electromagnetisme.html"; Title = "Électromagnétisme"; Text = "Electromag.md"; Photo = "illustElectromag.png"; Width = 818; Height = 630 },
   @{ Page = "electromagnetisme-sources.html"; Title = "Sources des champs électromagnétiques"; Text = "sources_champs_electromagnetiques.md"; Parent = "electromagnetisme.html"; ParentTitle = "Électromagnétisme"; Index = $false; Eyebrow = "Sous-page 1" },
@@ -33,6 +34,7 @@ function Convert-Paragraph([string]$text) {
 
   $encoded = [System.Net.WebUtility]::HtmlEncode($protected.Trim())
   $encoded = [Regex]::Replace($encoded, "\*\*(.+?)\*\*", "<strong>`$1</strong>")
+  $encoded = [Regex]::Replace($encoded, '(?<!\*)\*([^*]+?)\*(?!\*)', "<em>`$1</em>")
 
   $pageLinks = [Collections.Generic.List[string]]::new()
   $encoded = [Regex]::Replace($encoded, '\[(?<label>[^\]]+)\]\((?<path>[^)]+\.html)\)', {
@@ -169,6 +171,28 @@ function Convert-Markdown([string]$content) {
       $alt = [System.Net.WebUtility]::HtmlEncode($imageMatch.Groups["alt"].Value)
       $path = $imageMatch.Groups["path"].Value
       $result.Add("<figure class=`"topic-figure`"><img class=`"topic-image`" src=`"$path`" alt=`"$alt`" loading=`"lazy`"><figcaption>$alt</figcaption></figure>")
+    } elseif ($line -match '^\s*>\s?(?<text>.*)$') {
+      Write-List
+      Write-Paragraph
+      $quoteParagraphs = [Collections.Generic.List[string]]::new()
+      $quoteLines = [Collections.Generic.List[string]]::new()
+      while ($lineIndex -lt $lines.Count -and $lines[$lineIndex] -match '^\s*>\s?(?<text>.*)$') {
+        $quoteText = $Matches["text"]
+        if ([string]::IsNullOrWhiteSpace($quoteText)) {
+          if ($quoteLines.Count -gt 0) {
+            $quoteParagraphs.Add((Convert-Paragraph ($quoteLines -join " ")))
+            $quoteLines.Clear()
+          }
+        } else {
+          $quoteLines.Add($quoteText.Trim())
+        }
+        $lineIndex++
+      }
+      if ($quoteLines.Count -gt 0) {
+        $quoteParagraphs.Add((Convert-Paragraph ($quoteLines -join " ")))
+      }
+      $lineIndex--
+      $result.Add("<blockquote>$($quoteParagraphs -join "`n")</blockquote>")
     } elseif ($line -match "^\s*-\s+(.+?)\s*$") {
       Write-Paragraph
       $listItems.Add($Matches[1])

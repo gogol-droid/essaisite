@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' https://cdn.jsdelivr.net; connect-src 'self'; base-uri 'none'">
+    <meta name="site-index" content="false">
+    <title>Marche al&#233;atoire et diffusion — Toute la Physique</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] },
+        svg: { fontCache: 'global' }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel topic-page">
+        <p class="eyebrow">Approfondissement</p>
+        <h1>Marche al&#233;atoire et diffusion</h1>
+        
+        <div class="topic-content"><h3>Marche al&#233;atoire et diffusion</h3>
+<h4>Introduction : le hasard qui produit une loi</h4>
+<p>Une particule qui re&#231;oit des chocs dans toutes les directions, un grain de pollen agit&#233; dans l&#39;eau, une mol&#233;cule qui se d&#233;place dans un liquide : ces situations semblent d&#39;abord relever du d&#233;sordre complet.</p>
+<p>Pourtant, si l&#39;on r&#233;p&#232;te l&#39;exp&#233;rience un tr&#232;s grand nombre de fois, une loi pr&#233;cise appara&#238;t. La position finale reste impr&#233;visible dans le d&#233;tail, mais sa distribution ob&#233;it &#224; des formules simples.</p>
+<p>C&#39;est le principe de la <strong>marche al&#233;atoire</strong> : un mod&#232;le presque trop simple, qui se r&#233;v&#232;le d&#233;crire la diffusion, le mouvement brownien, la taille des polym&#232;res et bien d&#39;autres ph&#233;nom&#232;nes.</p>
+<h4>1. Un mod&#232;le presque trop simple</h4>
+<p>Consid&#233;rons un marcheur dans le plan. &#192; chaque pas, il avance d&#39;une longueur $a$ dans l&#39;une des quatre directions du r&#233;seau carr&#233; : droite, gauche, haut ou bas, avec la m&#234;me probabilit&#233;.</p>
+<p>C&#39;est exactement la simulation pr&#233;sent&#233;e plus loin, avec $a=1$.</p>
+<p>Notons $\vec s_i$ le d&#233;placement du pas num&#233;ro $i$. Apr&#232;s $n$ pas, la position est :</p>
+<p>$$ \vec R_n=\vec s_1+\vec s_2+\cdots+\vec s_n $$</p>
+<p>Nous faisons deux hypoth&#232;ses essentielles :</p>
+<ul>
+<li>les pas sont ind&#233;pendants les uns des autres ;</li>
+<li>aucune direction n&#39;est favoris&#233;e, donc $\langle\vec s_i\rangle=\vec 0$.</li>
+</ul>
+<p>La question est alors la suivante : apr&#232;s un tr&#232;s grand nombre de pas, &#224; quelle distance de son point de d&#233;part le marcheur se trouve-t-il typiquement ?</p>
+<h4>2. Pourquoi la distance cro&#238;t en racine carr&#233;e du nombre de pas</h4>
+<p>La position moyenne est imm&#233;diate :</p>
+<p>$$ \langle\vec R_n\rangle=\vec 0 $$</p>
+<p>Mais cela ne signifie pas que le marcheur reste pr&#232;s de l&#39;origine. Il faut regarder le carr&#233; de la distance :</p>
+<p>$$ R_n^2=\vec R_n\cdot\vec R_n=\sum_i \vec s_i^{\,2}+\sum_{i\ne j}\vec s_i\cdot\vec s_j $$</p>
+<p>Chaque pas a pour longueur $a$, donc $\vec s_i^{\,2}=a^2$. Pour les termes crois&#233;s, l&#39;ind&#233;pendance des pas donne :</p>
+<p>$$ \langle\vec s_i\cdot\vec s_j\rangle=\langle\vec s_i\rangle\cdot\langle\vec s_j\rangle=0 \qquad (i\ne j) $$</p>
+<p>Il reste donc :</p>
+<p>$$ \boxed{\langle R_n^2\rangle=na^2} $$</p>
+<p>La distance quadratique moyenne vaut ainsi $a\sqrt{n}$. Apr&#232;s 10 000 pas de longueur 1, elle vaut 100, et non 10 000 : les pas se compensent en grande partie.</p>
+<p>Remarque : la croissance en $\sqrt{n}$ est universelle. Pour un pas $\vec s$ de longueur fix&#233;e $a$, on a toujours :</p>
+<p>$$\langle R_n^2\rangle=na^2$$</p>
+<p>que les directions soient continues sur la sph&#232;re ou limit&#233;es aux axes du r&#233;seau. Cette partie ne d&#233;pend ni de la dimension, ni du d&#233;tail de la distribution des directions, tant que les pas sont ind&#233;pendants et de moyenne nulle.</p>
+<blockquote><p>En r&#233;sum&#233;: Avec des directions continues uniform&#233;ment r&#233;parties dans le plan, on obtiendrait la m&#234;me chose qu&#39;avec un quadrillage carr&#233; $\langle x^2\rangle=na^2/2$, car la variance totale $na^2$ se r&#233;partit &#233;galement sur les deux coordonn&#233;es. Le r&#233;seau ne modifie que les d&#233;tails de la distribution &#224; $n$ fini, pas sa limite gaussienne.</p></blockquote>
+<h4>3.La distribution de la distance finale</h4>
+<p>On peut aller plus loin que la seule valeur moyenne. Par le th&#233;or&#232;me central limite, apr&#232;s un grand nombre de pas, chaque coordonn&#233;e suit approximativement une loi gaussienne, de moyenne nulle et d&#39;&#233;cart-type :</p>
+<p>$$ \sigma=a\sqrt{\frac{n}{2}} $$</p>
+<p>La densit&#233; de probabilit&#233; de la position $(x,y)$ s&#39;&#233;crit alors :</p>
+<p>$$ p(x,y)=\frac{1}{2\pi\sigma^2}\exp\left(-\frac{x^2+y^2}{2\sigma^2}\right) $$</p>
+<p>Mais ce qui nous int&#233;resse ici, c&#39;est la distance $r=\sqrt{x^2+y^2}$. En coordonn&#233;es polaires, l&#39;&#233;l&#233;ment d&#39;aire vaut $r\,dr\,d\theta$ : le facteur $r$ traduit le fait qu&#39;un anneau de rayon $r$ a une circonf&#233;rence proportionnelle &#224; $r$. En int&#233;grant sur l&#39;angle $\theta$, on obtient la <strong>loi de Rayleigh</strong> :</p>
+<p>$$ \boxed{f(r)=\frac{r}{\sigma^2}\exp\left(-\frac{r^2}{2\sigma^2}\right)} $$</p>
+<p>[Ins&#233;rer ici l&#39;histogramme de la simulation]</p>
+<p><em>Distance finale apr&#232;s 10 000 pas de longueur 1, pour 100 000 marches al&#233;atoires sur le r&#233;seau carr&#233;. La courbe est la loi de Rayleigh, avec $\sigma=\sqrt{\langle r^2\rangle/2}=70{,}66$, &#224; comparer &#224; la valeur th&#233;orique $\sqrt{10000/2}\simeq70{,}71$.</em></p>
+<p>Pour $n=10000$ et $a=1$, on obtient :</p>
+<ul>
+<li>distance la plus probable : $\sigma\simeq70{,}7$ pas ;</li>
+<li>distance m&#233;diane : $\sigma\sqrt{2\ln 2}\simeq83{,}3$ pas ;</li>
+<li>distance moyenne : $\sigma\sqrt{\pi/2}\simeq88{,}6$ pas ;</li>
+<li>distance quadratique moyenne : $\sqrt{2}\sigma=100$ pas.</li>
+</ul>
+<p>Le r&#233;sultat le plus contre-intuitif est le premier : la position moyenne est l&#39;origine, mais la distance finale la plus probable n&#39;est pas z&#233;ro. Il y a tout simplement beaucoup plus de place &#224; distance 70 de l&#39;origine qu&#39;&#224; distance 1.</p>
+<p>On peut aussi calculer la probabilit&#233; de d&#233;passer une distance $R$ :</p>
+<p>$$ P(r&gt;R)=\exp\left(-\frac{R^2}{2\sigma^2}\right) $$</p>
+<p>Par exemple, d&#233;passer 200 pas apr&#232;s 10 000 pas n&#39;arrive que dans environ 1,8 % des cas.</p>
+<h4>4. Du nombre de pas au temps : le coefficient de diffusion</h4>
+<p>Supposons maintenant qu&#39;un pas dure un temps $\tau$. Apr&#232;s un temps $t=n\tau$ :</p>
+<p>$$ \langle R^2\rangle=\frac{a^2}{\tau}t $$</p>
+<p>On &#233;crit traditionnellement, dans le plan :</p>
+<p>$$ \boxed{\langle R^2\rangle=4Dt} $$</p>
+<p>o&#249; $D$ est le <strong>coefficient de diffusion</strong>. Pour notre marche sur r&#233;seau carr&#233;, $D=a^2/(4\tau)$. En une dimension, on a $\langle x^2\rangle=2Dt$, et en trois dimensions $\langle R^2\rangle=6Dt$.</p>
+<p>La densit&#233; de probabilit&#233; de trouver la particule en $(x,y)$ au temps $t$ devient :</p>
+<p>$$ p(x,y,t)=\frac{1}{4\pi Dt}\exp\left(-\frac{x^2+y^2}{4Dt}\right) $$</p>
+<p>Elle ob&#233;it &#224; l&#39;<strong>&#233;quation de diffusion</strong> :</p>
+<p>$$ \frac{\partial p}{\partial t}=D\left(\frac{\partial^2 p}{\partial x^2}+\frac{\partial^2 p}{\partial y^2}\right) $$</p>
+<p>Cons&#233;quence pratique : pour doubler la distance typique parcourue, il faut attendre quatre fois plus longtemps. La diffusion est efficace &#224; petite &#233;chelle, mais tr&#232;s lente &#224; grande distance. C&#39;est pour cela qu&#39;une cellule ne peut pas compter uniquement sur elle pour transporter des mol&#233;cules d&#39;un bout &#224; l&#39;autre.</p>
+<h4>5. Le mouvement brownien : voir les atomes sans les voir</h4>
+<p>En 1827, le botaniste Robert Brown observe au microscope de minuscules particules issues de grains de pollen, agit&#233;es dans l&#39;eau d&#39;un mouvement incessant et d&#233;sordonn&#233;. Il v&#233;rifie que le ph&#233;nom&#232;ne existe aussi avec de la mati&#232;re morte : ce n&#39;est pas un signe de vie.</p>
+<p>L&#39;explication quantitative arrive en 1905 avec Albert Einstein, et ind&#233;pendamment en 1906 avec Marian Smoluchowski : la particule visible re&#231;oit les chocs des mol&#233;cules invisibles du liquide. Chaque choc est minuscule, mais leur accumulation produit une marche al&#233;atoire observable.</p>
+<p>Le point d&#233;cisif est que la th&#233;orie fait une pr&#233;diction mesurable. Pour une sph&#232;re de rayon $b$ dans un fluide de viscosit&#233; $\eta$, le coefficient de diffusion vaut :</p>
+<p>$$ \boxed{D=\frac{k_BT}{6\pi\eta b}} $$</p>
+<p>C&#39;est la relation de Stokes-Einstein. Elle relie une grandeur observable, la vitesse d&#39;&#233;talement du mouvement brownien, &#224; la constante de Boltzmann $k_B$, donc au nombre d&#39;Avogadro.</p>
+<p>Jean Perrin r&#233;alise alors des exp&#233;riences minutieuses sur des grains de r&#233;sine presque identiques, en suspension dans l&#39;eau. En mesurant leurs d&#233;placements et leur r&#233;partition en hauteur, il obtient une valeur du nombre d&#39;Avogadro voisine de $6\times10^{23}$ par mole, en accord avec des m&#233;thodes compl&#232;tement diff&#233;rentes.</p>
+<p>L&#39;existence des atomes, encore discut&#233;e au d&#233;but du XXe si&#232;cle, devient tr&#232;s difficile &#224; nier. Perrin re&#231;oit le prix Nobel de physique en 1926 pour ces travaux.</p>
+<p>Petite pr&#233;cision historique : Einstein n&#39;a pas re&#231;u le prix Nobel pour le mouvement brownien, mais pour l&#39;effet photo&#233;lectrique. La marche al&#233;atoire a n&#233;anmoins servi &#224; prouver que les atomes existent, ce qui n&#39;est pas rien.</p>
+<h4>6. Pourquoi ce mod&#232;le est partout</h4>
+<p>La marche al&#233;atoire r&#233;appara&#238;t chaque fois qu&#39;un grand nombre de petites contributions ind&#233;pendantes s&#39;additionnent.</p>
+<h4>Les polym&#232;res</h4>
+<p>Une cha&#238;ne de polym&#232;re id&#233;ale peut &#234;tre vue comme une suite de segments orient&#233;s au hasard. Le vecteur qui relie ses deux extr&#233;mit&#233;s est une somme de pas : sa longueur typique cro&#238;t donc en $\sqrt{N}$, o&#249; $N$ est le nombre de segments. Les polym&#232;res r&#233;els sont plus subtils, car la cha&#238;ne ne peut pas se traverser elle-m&#234;me, mais le mod&#232;le id&#233;al reste le point de d&#233;part.</p>
+<h4>La biologie</h4>
+<p>Prot&#233;ines, nutriments et signaux chimiques se d&#233;placent souvent par diffusion dans les cellules. Le temps n&#233;cessaire pour parcourir une distance $L$ est de l&#39;ordre de $L^2/D$ : excellent &#224; l&#39;&#233;chelle du microm&#232;tre, d&#233;sastreux &#224; l&#39;&#233;chelle du m&#232;tre. Les organismes complexes ont donc d&#233;velopp&#233; des syst&#232;mes de transport actif.</p>
+<h4>Les algorithmes</h4>
+<p>Certaines m&#233;thodes de calcul, dites de Monte-Carlo par cha&#238;nes de Markov, explorent un espace immense en effectuant une marche al&#233;atoire guid&#233;e par des r&#232;gles d&#39;acceptation. On &#233;chantillonne ainsi des distributions de probabilit&#233; impossibles &#224; calculer directement.</p>
+<h4>L&#39;intelligence artificielle</h4>
+<p>Les mod&#232;les de diffusion, utilis&#233;s pour g&#233;n&#233;rer des images, ajoutent progressivement du bruit gaussien &#224; une image, par petites &#233;tapes, puis apprennent &#224; inverser le processus. La parent&#233; avec la marche al&#233;atoire est math&#233;matique : il ne s&#39;agit pas d&#39;une diffusion physique de mati&#232;re, mais le formalisme est le m&#234;me.</p>
+<h4>7. Les limites du mod&#232;le</h4>
+<p>La marche al&#233;atoire simple suppose des pas ind&#233;pendants et de longueur typique bien d&#233;finie. Lorsque ces hypoth&#232;ses tombent, le comportement change :</p>
+<ul>
+<li>si les pas sont corr&#233;l&#233;s, par exemple avec une tendance &#224; continuer dans la m&#234;me direction, la distance cro&#238;t plus vite que $\sqrt{n}$ ;</li>
+<li>si de tr&#232;s grands sauts rares dominent, on parle de vols de L&#233;vy ;</li>
+<li>dans les milieux encombr&#233;s ou d&#233;sordonn&#233;s, on observe souvent une diffusion anormale, avec $\langle R^2\rangle\propto t^\alpha$ et $\alpha\ne1$.</li>
+</ul>
+<p>Ces &#233;carts ne sont pas des &#233;checs du mod&#232;le : ils servent de diagnostic. Mesurer l&#39;exposant $\alpha$ renseigne sur le milieu dans lequel la particule se d&#233;place.</p>
+<h4>&#192; retenir</h4>
+<ul>
+<li>La position moyenne d&#39;une marche al&#233;atoire sans direction privil&#233;gi&#233;e est nulle, mais la distance typique cro&#238;t en $\sqrt{n}$.</li>
+<li>Dans le plan, la distance finale suit la loi de Rayleigh, et sa valeur la plus probable n&#39;est pas z&#233;ro.</li>
+<li>Le passage au temps continu donne $\langle R^2\rangle=4Dt$ et l&#39;&#233;quation de diffusion.</li>
+<li>Le mouvement brownien a transform&#233; ce mod&#232;le math&#233;matique en preuve exp&#233;rimentale de l&#39;existence des atomes.</li>
+</ul></div>
+        <p><a href="thermodynamique-statistique.html">← Retour à Thermodynamique statistique</a></p>
+      </section>
+    </main>
+  </body>
+</html>
