@@ -21,8 +21,8 @@
         <p class="eyebrow">Approfondissement</p>
         <h1>Marche al&#233;atoire et diffusion</h1>
         
-        <div class="topic-content"><h3>Marche al&#233;atoire et diffusion</h3>
-<h4>Introduction : le hasard qui produit une loi</h4>
+        <div class="topic-content"><h2>un mod&#232;le universel</h2>
+<h3>Introduction : le hasard qui produit une loi</h3>
 <p>Une particule qui re&#231;oit des chocs dans toutes les directions, un grain de pollen agit&#233; dans l&#39;eau, une mol&#233;cule qui se d&#233;place dans un liquide : ces situations semblent d&#39;abord relever du d&#233;sordre complet.</p>
 <p>Pourtant, si l&#39;on r&#233;p&#232;te l&#39;exp&#233;rience un tr&#232;s grand nombre de fois, une loi pr&#233;cise appara&#238;t. La position finale reste impr&#233;visible dans le d&#233;tail, mais sa distribution ob&#233;it &#224; des formules simples.</p>
 <p>C&#39;est le principe de la <strong>marche al&#233;atoire</strong> : un mod&#232;le presque trop simple, qui se r&#233;v&#232;le d&#233;crire la diffusion, le mouvement brownien, la taille des polym&#232;res et bien d&#39;autres ph&#233;nom&#232;nes.</p>
@@ -50,16 +50,16 @@
 <p>Remarque : la croissance en $\sqrt{n}$ est universelle. Pour un pas $\vec s$ de longueur fix&#233;e $a$, on a toujours :</p>
 <p>$$\langle R_n^2\rangle=na^2$$</p>
 <p>que les directions soient continues sur la sph&#232;re ou limit&#233;es aux axes du r&#233;seau. Cette partie ne d&#233;pend ni de la dimension, ni du d&#233;tail de la distribution des directions, tant que les pas sont ind&#233;pendants et de moyenne nulle.</p>
-<blockquote><p>En r&#233;sum&#233;: Avec des directions continues uniform&#233;ment r&#233;parties dans le plan, on obtiendrait la m&#234;me chose qu&#39;avec un quadrillage carr&#233; $\langle x^2\rangle=na^2/2$, car la variance totale $na^2$ se r&#233;partit &#233;galement sur les deux coordonn&#233;es. Le r&#233;seau ne modifie que les d&#233;tails de la distribution &#224; $n$ fini, pas sa limite gaussienne.</p></blockquote>
-<h4>3.La distribution de la distance finale</h4>
+<blockquote><p>En r&#233;sum&#233; : Avec des directions continues uniform&#233;ment r&#233;parties dans le plan, on obtiendrait la m&#234;me chose qu&#39;avec un quadrillage carr&#233; $\langle x^2\rangle=na^2/2$, car la variance totale $na^2$ se r&#233;partit &#233;galement sur les deux coordonn&#233;es. Le r&#233;seau ne modifie que les d&#233;tails de la distribution &#224; $n$ fini, pas sa limite gaussienne.</p></blockquote>
+<h4>3. La distribution de la distance finale</h4>
 <p>On peut aller plus loin que la seule valeur moyenne. Par le th&#233;or&#232;me central limite, apr&#232;s un grand nombre de pas, chaque coordonn&#233;e suit approximativement une loi gaussienne, de moyenne nulle et d&#39;&#233;cart-type :</p>
 <p>$$ \sigma=a\sqrt{\frac{n}{2}} $$</p>
 <p>La densit&#233; de probabilit&#233; de la position $(x,y)$ s&#39;&#233;crit alors :</p>
 <p>$$ p(x,y)=\frac{1}{2\pi\sigma^2}\exp\left(-\frac{x^2+y^2}{2\sigma^2}\right) $$</p>
 <p>Mais ce qui nous int&#233;resse ici, c&#39;est la distance $r=\sqrt{x^2+y^2}$. En coordonn&#233;es polaires, l&#39;&#233;l&#233;ment d&#39;aire vaut $r\,dr\,d\theta$ : le facteur $r$ traduit le fait qu&#39;un anneau de rayon $r$ a une circonf&#233;rence proportionnelle &#224; $r$. En int&#233;grant sur l&#39;angle $\theta$, on obtient la <strong>loi de Rayleigh</strong> :</p>
 <p>$$ \boxed{f(r)=\frac{r}{\sigma^2}\exp\left(-\frac{r^2}{2\sigma^2}\right)} $$</p>
-<p>[Ins&#233;rer ici l&#39;histogramme de la simulation]</p>
-<p><em>Distance finale apr&#232;s 10 000 pas de longueur 1, pour 100 000 marches al&#233;atoires sur le r&#233;seau carr&#233;. La courbe est la loi de Rayleigh, avec $\sigma=\sqrt{\langle r^2\rangle/2}=70{,}66$, &#224; comparer &#224; la valeur th&#233;orique $\sqrt{10000/2}\simeq70{,}71$.</em></p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/FigDistribRandomWalk.png" alt="Distribution des distances parcourue apr&#232;s 10 000 pas au hasard" loading="lazy"><figcaption>Distribution des distances parcourue apr&#232;s 10 000 pas au hasard</figcaption></figure>
+<p><em>Distance finale apr&#232;s 10 000 pas de longueur 1, pour 100 000 marches al&#233;atoires sur le r&#233;seau carr&#233;. La courbe est la loi de Rayleigh, avec $\sigma=\sqrt{\langle r^2\rangle/2}=70{,}51$, &#224; comparer &#224; la valeur th&#233;orique $\sqrt{10000/2}\simeq70{,}71$.</em></p>
 <p>Pour $n=10000$ et $a=1$, on obtient :</p>
 <ul>
 <li>distance la plus probable : $\sigma\simeq70{,}7$ pas ;</li>
@@ -68,9 +68,9 @@
 <li>distance quadratique moyenne : $\sqrt{2}\sigma=100$ pas.</li>
 </ul>
 <p>Le r&#233;sultat le plus contre-intuitif est le premier : la position moyenne est l&#39;origine, mais la distance finale la plus probable n&#39;est pas z&#233;ro. Il y a tout simplement beaucoup plus de place &#224; distance 70 de l&#39;origine qu&#39;&#224; distance 1.</p>
-<p>On peut aussi calculer la probabilit&#233; de d&#233;passer une distance $R$ :</p>
+<p>On peut aussi estimer la probabilit&#233; de d&#233;passer une distance $R$ :</p>
 <p>$$ P(r&gt;R)=\exp\left(-\frac{R^2}{2\sigma^2}\right) $$</p>
-<p>Par exemple, d&#233;passer 200 pas apr&#232;s 10 000 pas n&#39;arrive que dans environ 1,8 % des cas.</p>
+<p>Selon cette approximation, la probabilit&#233; de d&#233;passer 200 pas apr&#232;s 10 000 pas est d&#39;environ 1,8 % des cas.</p>
 <h4>4. Du nombre de pas au temps : le coefficient de diffusion</h4>
 <p>Supposons maintenant qu&#39;un pas dure un temps $\tau$. Apr&#232;s un temps $t=n\tau$ :</p>
 <p>$$ \langle R^2\rangle=\frac{a^2}{\tau}t $$</p>
@@ -87,10 +87,10 @@
 <p>L&#39;explication quantitative arrive en 1905 avec Albert Einstein, et ind&#233;pendamment en 1906 avec Marian Smoluchowski : la particule visible re&#231;oit les chocs des mol&#233;cules invisibles du liquide. Chaque choc est minuscule, mais leur accumulation produit une marche al&#233;atoire observable.</p>
 <p>Le point d&#233;cisif est que la th&#233;orie fait une pr&#233;diction mesurable. Pour une sph&#232;re de rayon $b$ dans un fluide de viscosit&#233; $\eta$, le coefficient de diffusion vaut :</p>
 <p>$$ \boxed{D=\frac{k_BT}{6\pi\eta b}} $$</p>
-<p>C&#39;est la relation de Stokes-Einstein. Elle relie une grandeur observable, la vitesse d&#39;&#233;talement du mouvement brownien, &#224; la constante de Boltzmann $k_B$, donc au nombre d&#39;Avogadro.</p>
+<p>C&#39;est la relation de Stokes-Einstein. Elle relie une grandeur observable, la vitesse d&#39;&#233;talement du mouvement brownien, &#224; la constante de Boltzmann $k_B$, donc au nombre d&#39;Avogadro via la constante R des gaz parfait kB=R/NA.</p>
 <p>Jean Perrin r&#233;alise alors des exp&#233;riences minutieuses sur des grains de r&#233;sine presque identiques, en suspension dans l&#39;eau. En mesurant leurs d&#233;placements et leur r&#233;partition en hauteur, il obtient une valeur du nombre d&#39;Avogadro voisine de $6\times10^{23}$ par mole, en accord avec des m&#233;thodes compl&#232;tement diff&#233;rentes.</p>
 <p>L&#39;existence des atomes, encore discut&#233;e au d&#233;but du XXe si&#232;cle, devient tr&#232;s difficile &#224; nier. Perrin re&#231;oit le prix Nobel de physique en 1926 pour ces travaux.</p>
-<p>Petite pr&#233;cision historique : Einstein n&#39;a pas re&#231;u le prix Nobel pour le mouvement brownien, mais pour l&#39;effet photo&#233;lectrique. La marche al&#233;atoire a n&#233;anmoins servi &#224; prouver que les atomes existent, ce qui n&#39;est pas rien.</p>
+<p>Petite pr&#233;cision historique : Einstein n&#39;a pas re&#231;u le prix Nobel pour le mouvement brownien, mais pour l&#39;effet photo&#233;lectrique. La marche al&#233;atoire a n&#233;anmoins servi &#224; fortement &#233;tablir la r&#233;alit&#233; des atomes, ce qui n&#39;est pas rien.</p>
 <h4>6. Pourquoi ce mod&#232;le est partout</h4>
 <p>La marche al&#233;atoire r&#233;appara&#238;t chaque fois qu&#39;un grand nombre de petites contributions ind&#233;pendantes s&#39;additionnent.</p>
 <h4>Les polym&#232;res</h4>

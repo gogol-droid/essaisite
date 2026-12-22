@@ -1,6 +1,6 @@
-## Marche aléatoire et diffusion
+# un modèle universel
 
-### Introduction : le hasard qui produit une loi
+## Introduction : le hasard qui produit une loi
 
 Une particule qui reçoit des chocs dans toutes les directions, un grain de pollen agité dans l'eau, une molécule qui se déplace dans un liquide : ces situations semblent d'abord relever du désordre complet.
 
@@ -51,13 +51,9 @@ $$\langle R_n^2\rangle=na^2$$
 
 que les directions soient continues sur la sphère ou limitées aux axes du réseau. Cette partie ne dépend ni de la dimension, ni du détail de la distribution des directions, tant que les pas sont indépendants et de moyenne nulle.
 
+> En résumé : Avec des directions continues uniformément réparties dans le plan, on obtiendrait la même chose qu'avec un quadrillage carré $\langle x^2\rangle=na^2/2$, car la variance totale $na^2$ se répartit également sur les deux coordonnées. Le réseau ne modifie que les détails de la distribution à $n$ fini, pas sa limite gaussienne.
 
-
-> En résumé: Avec des directions continues uniformément réparties dans le plan, on obtiendrait la même chose qu'avec un quadrillage carré $\langle x^2\rangle=na^2/2$, car la variance totale $na^2$ se répartit également sur les deux coordonnées. Le réseau ne modifie que les détails de la distribution à $n$ fini, pas sa limite gaussienne.
-
-
-
-### 3.La distribution de la distance finale
+### 3. La distribution de la distance finale
 
 On peut aller plus loin que la seule valeur moyenne. Par le théorème central limite, après un grand nombre de pas, chaque coordonnée suit approximativement une loi gaussienne, de moyenne nulle et d'écart-type :
 
@@ -71,9 +67,9 @@ Mais ce qui nous intéresse ici, c'est la distance $r=\sqrt{x^2+y^2}$. En coordo
 
 $$ \boxed{f(r)=\frac{r}{\sigma^2}\exp\left(-\frac{r^2}{2\sigma^2}\right)} $$
 
-[Insérer ici l'histogramme de la simulation]
+![Distribution des distances parcourue après 10 000 pas au hasard](../photos/FigDistribRandomWalk.png)
 
-*Distance finale après 10 000 pas de longueur 1, pour 100 000 marches aléatoires sur le réseau carré. La courbe est la loi de Rayleigh, avec $\sigma=\sqrt{\langle r^2\rangle/2}=70{,}66$, à comparer à la valeur théorique $\sqrt{10000/2}\simeq70{,}71$.*
+*Distance finale après 10 000 pas de longueur 1, pour 100 000 marches aléatoires sur le réseau carré. La courbe est la loi de Rayleigh, avec $\sigma=\sqrt{\langle r^2\rangle/2}=70{,}51$, à comparer à la valeur théorique $\sqrt{10000/2}\simeq70{,}71$.*
 
 Pour $n=10000$ et $a=1$, on obtient :
 
@@ -84,11 +80,11 @@ Pour $n=10000$ et $a=1$, on obtient :
 
 Le résultat le plus contre-intuitif est le premier : la position moyenne est l'origine, mais la distance finale la plus probable n'est pas zéro. Il y a tout simplement beaucoup plus de place à distance 70 de l'origine qu'à distance 1.
 
-On peut aussi calculer la probabilité de dépasser une distance $R$ :
+On peut aussi estimer la probabilité de dépasser une distance $R$ :
 
 $$ P(r>R)=\exp\left(-\frac{R^2}{2\sigma^2}\right) $$
 
-Par exemple, dépasser 200 pas après 10 000 pas n'arrive que dans environ 1,8 % des cas.
+Selon cette approximation, la probabilité de dépasser 200 pas après 10 000 pas est d'environ 1,8 % des cas.
 
 ### 4. Du nombre de pas au temps : le coefficient de diffusion
 
@@ -122,13 +118,13 @@ Le point décisif est que la théorie fait une prédiction mesurable. Pour une s
 
 $$ \boxed{D=\frac{k_BT}{6\pi\eta b}} $$
 
-C'est la relation de Stokes-Einstein. Elle relie une grandeur observable, la vitesse d'étalement du mouvement brownien, à la constante de Boltzmann $k_B$, donc au nombre d'Avogadro.
+C'est la relation de Stokes-Einstein. Elle relie une grandeur observable, la vitesse d'étalement du mouvement brownien, à la constante de Boltzmann $k_B$, donc au nombre d'Avogadro via la constante R des gaz parfait kB=R/NA.
 
 Jean Perrin réalise alors des expériences minutieuses sur des grains de résine presque identiques, en suspension dans l'eau. En mesurant leurs déplacements et leur répartition en hauteur, il obtient une valeur du nombre d'Avogadro voisine de $6\times10^{23}$ par mole, en accord avec des méthodes complètement différentes.
 
 L'existence des atomes, encore discutée au début du XXe siècle, devient très difficile à nier. Perrin reçoit le prix Nobel de physique en 1926 pour ces travaux.
 
-Petite précision historique : Einstein n'a pas reçu le prix Nobel pour le mouvement brownien, mais pour l'effet photoélectrique. La marche aléatoire a néanmoins servi à prouver que les atomes existent, ce qui n'est pas rien.
+Petite précision historique : Einstein n'a pas reçu le prix Nobel pour le mouvement brownien, mais pour l'effet photoélectrique. La marche aléatoire a néanmoins servi à fortement établir la réalité des atomes, ce qui n'est pas rien.
 
 ### 6. Pourquoi ce modèle est partout
 
