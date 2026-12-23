@@ -56,7 +56,7 @@ C'est la loi de Rayleigh-Jeans. Prolongée à toutes les fréquences, elle donne
 
 On exprime aussi le spectre par unité de longueur d'onde :
 
-$$ u_\lambda=\frac{8\pi hc}{\lambda^5}\,\frac{1}{e^{hc/\lambda k_BT}-1} $$
+$$ u_\lambda=\frac{8\pi hc}{\lambda^5}\,\frac{1}{e^{hc/(\lambda k_BT)}-1} $$
 
 Attention, le maximum de $u_\lambda$ et celui de $u_\nu$ ne se correspondent pas par $\lambda=c/\nu$, car changer de variable déforme la densité. Pour $u_\lambda$, le maximum vérifie la loi de déplacement de Wien :
 
