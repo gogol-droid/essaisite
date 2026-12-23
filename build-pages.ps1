@@ -20,7 +20,7 @@ $pages = @(
   @{ Page = "relativite-generale.html"; Title = "Relativité générale"; Text = "RelativiteGen.md"; Photo = "IllustRelatGen.png"; Caption = "Illustration de la relativité générale."; Width = 700; Height = 487 },
   @{ Page = "optique.html"; Title = "Optique"; Text = "Optique.md"; Photo = "illustOptic.png"; Caption = "Illustration de l'optique."; Width = 4032; Height = 3024 },
   @{ Page = "physique-des-particules.html"; Title = "Physique des particules"; Text = "PhysParticule.md"; Photo = "illustPhysParticule.png"; Caption = "Illustration de la physique des particules."; Width = 612; Height = 582 },
-  @{ Page = "mecanique-des-fluides.html"; Title = "Mécanique des fluides"; Text = "Mecafluide.md"; Photo = "Mecafluide.png"; Caption = "Illustration de la mécanique des fluides."; Width = 1060; Height = 790 }
+  @{ Page = "mecanique-des-fluides.html"; Title = "Mécanique des fluides"; Text = "Mecafluide.md"; Photo = "Mecafluide.png"; Caption = "On commencera par l'eau sèche (sans viscosité, sans tension superficielle) et on finira par l'eau qui mouille."; Width = 1060; Height = 790 }
 )
 
 function Convert-Paragraph([string]$text) {
