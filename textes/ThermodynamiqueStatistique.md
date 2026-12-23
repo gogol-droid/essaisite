@@ -83,7 +83,7 @@ Il faut donc une fonction qui transforme une multiplication en addition. À une 
 $$ \boxed{S=k_B\ln\Omega} $$
 
 où $k_B$ est la constante de Boltzmann. Boltzmann avait établi que $S$ est proportionnelle à $\ln\Omega$ ; l'écriture avec la constante $k_B$ est due à Max Planck. Cette constante relie le comptage microscopique, sans dimension, aux unités de l'entropie thermodynamique, et elle fixe l'échelle de température.
-![Pour deux systèmes indépendants, les multiplicités se multiplient et les entropies s’additionnent.](../photos/Fig1ThermostatEntropie.png)
+![Pour deux systèmes indépendants, les configurations se multiplient et les entropies s’additionnent.](../photos/Fig1ThermostatEntropie.png)
 
 Un contrôle simple permet de vérifier la cohérence des deux descriptions. Lorsqu'un gaz se détend en doublant son volume, le nombre de configurations de positions est multiplié par $2^N$, donc :
 
