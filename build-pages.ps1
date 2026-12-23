@@ -4,23 +4,23 @@ $root = $PSScriptRoot
 $pages = @(
   @{ Page = "mecanique-classique-exemples-calculs.html"; Title = "Exemple de mouvement à force centrale"; Text = "MecaniqueClassique_Gravitation.md"; Parent = "mecanique-classique.html"; ParentTitle = "Mécanique classique"; Index = $false },
   @{ Page = "mecanique-classique-exemples-oscillateur.html"; Title = "Oscillateur harmonique"; Text = "MecaniqueClassique_Oscillateur.md"; Parent = "mecanique-classique.html"; ParentTitle = "Mécanique classique"; Index = $false },
-  @{ Page = "mecanique-classique.html"; Title = "Mécanique classique"; Text = "MecaniqueClassique.md"; Photo = "illustMecaClass.png"; Width = 437; Height = 497 },
-  @{ Page = "thermodynamique-classique.html"; Title = "Thermodynamique classique"; Text = "Thermodynamique.md"; Photo = "illustThermoClass.png"; Width = 446; Height = 431 },
+  @{ Page = "mecanique-classique.html"; Title = "Mécanique classique"; Text = "MecaniqueClassique.md"; Photo = "illustMecaClass.png"; Caption = "Elle explique la quasi totalité des phénomènes physiques de notre quotidien, mais ne représente qu'une infime fraction de la réalité fondamentale de l'Univers."; Width = 437; Height = 497 },
+  @{ Page = "thermodynamique-classique.html"; Title = "Thermodynamique classique"; Text = "Thermodynamique.md"; Photo = "illustThermoClass.png"; Caption = "Illustration de Thermodynamique classique."; Width = 446; Height = 431 },
   @{ Page = "thermodynamique-classique-exemples-equilibre.html"; Title = "Température d'équilibre entre deux corps"; Text = "souspage1Thermo.md"; Parent = "thermodynamique-classique.html"; ParentTitle = "Thermodynamique classique"; Index = $false; Eyebrow = "Exemple de calcul" },
   @{ Page = "thermodynamique-classique-exemples-pression.html"; Title = "La pression d'équilibre entre deux compartiments"; Text = "souspage2Thermo.md"; Parent = "thermodynamique-classique.html"; ParentTitle = "Thermodynamique classique"; Index = $false; Eyebrow = "Exemple de calcul" },
-  @{ Page = "thermodynamique-statistique.html"; Title = "Thermodynamique statistique"; Text = "ThermodynamiqueStatistique.md"; Photo = "illustThermoStat.png"; Width = 567; Height = 802 },
+  @{ Page = "thermodynamique-statistique.html"; Title = "Thermodynamique statistique"; Text = "ThermodynamiqueStatistique.md"; Photo = "illustThermoStat.png"; Caption = "Illustration de Thermodynamique statistique."; Width = 567; Height = 802 },
   @{ Page = "thermodynamique-statistique-exemples-potentiel.html"; Title = "Potentiel chimique et équilibre thermodynamique"; Text = "ThermoStat_potentielchimique.md"; Parent = "thermodynamique-statistique.html"; ParentTitle = "Thermodynamique statistique"; Index = $false; Eyebrow = "Approfondissement" },
   @{ Page = "ThermoStatCorpsNoir.html"; Title = "Corps noir et gaz de photons"; Text = "ThermoStatCorpsNoir.md"; Parent = "thermodynamique-statistique.html"; ParentTitle = "Thermodynamique statistique"; Index = $false; Eyebrow = "Approfondissement" },
   @{ Page = "ThermoStatMarcheAleatoire.html"; Title = "Marche aléatoire et diffusion"; Text = "ThermoStatMarcheAleatoire.md"; Parent = "thermodynamique-statistique.html"; ParentTitle = "Thermodynamique statistique"; Index = $false; Eyebrow = "Approfondissement" },
-  @{ Page = "mecanique-quantique.html"; Title = "Mécanique quantique"; Text = "MecaniqueQuantique.md"; Photo = "illustMecaQ.png"; Width = 1125; Height = 630 },
-  @{ Page = "electromagnetisme.html"; Title = "Électromagnétisme"; Text = "Electromag.md"; Photo = "illustElectromag.png"; Width = 818; Height = 630 },
+  @{ Page = "mecanique-quantique.html"; Title = "Mécanique quantique"; Text = "MecaniqueQuantique.md"; Photo = "illustMecaQ.png"; Caption = "Illustration de Mécanique quantique."; Width = 1125; Height = 630 },
+  @{ Page = "electromagnetisme.html"; Title = "Électromagnétisme"; Text = "Electromag.md"; Photo = "illustElectromag.png"; Caption = "Illustration de l'électromagnétisme."; Width = 818; Height = 630 },
   @{ Page = "electromagnetisme-sources.html"; Title = "Sources des champs électromagnétiques"; Text = "sources_champs_electromagnetiques.md"; Parent = "electromagnetisme.html"; ParentTitle = "Électromagnétisme"; Index = $false; Eyebrow = "Sous-page 1" },
   @{ Page = "electromagnetisme-matiere.html"; Title = "Le champ électromagnétique et la matière"; Text = "champ_electromagnetique_matiere.md"; Parent = "electromagnetisme.html"; ParentTitle = "Électromagnétisme"; Index = $false; Eyebrow = "Sous-page 2" },
-  @{ Page = "relativite-restreinte.html"; Title = "Relativité restreinte"; Text = "Relativite.md"; Photo = "illustRelatRest.png"; Width = 832; Height = 682 },
-  @{ Page = "relativite-generale.html"; Title = "Relativité générale"; Text = "RelativiteGen.md"; Photo = "IllustRelatGen.png"; Width = 700; Height = 487 },
-  @{ Page = "optique.html"; Title = "Optique"; Text = "Optique.md"; Photo = "illustOptic.png"; Width = 4032; Height = 3024 },
-  @{ Page = "physique-des-particules.html"; Title = "Physique des particules"; Text = "PhysParticule.md"; Photo = "illustPhysParticule.png"; Width = 612; Height = 582 },
-  @{ Page = "mecanique-des-fluides.html"; Title = "Mécanique des fluides"; Text = "Mecafluide.md"; Photo = "Mecafluide.png"; Width = 1060; Height = 790 }
+  @{ Page = "relativite-restreinte.html"; Title = "Relativité restreinte"; Text = "Relativite.md"; Photo = "illustRelatRest.png"; Caption = "Illustration de la relativité restreinte."; Width = 832; Height = 682 },
+  @{ Page = "relativite-generale.html"; Title = "Relativité générale"; Text = "RelativiteGen.md"; Photo = "IllustRelatGen.png"; Caption = "Illustration de la relativité générale."; Width = 700; Height = 487 },
+  @{ Page = "optique.html"; Title = "Optique"; Text = "Optique.md"; Photo = "illustOptic.png"; Caption = "Illustration de l'optique."; Width = 4032; Height = 3024 },
+  @{ Page = "physique-des-particules.html"; Title = "Physique des particules"; Text = "PhysParticule.md"; Photo = "illustPhysParticule.png"; Caption = "Illustration de la physique des particules."; Width = 612; Height = 582 },
+  @{ Page = "mecanique-des-fluides.html"; Title = "Mécanique des fluides"; Text = "Mecafluide.md"; Photo = "Mecafluide.png"; Caption = "Illustration de la mécanique des fluides."; Width = 1060; Height = 790 }
 )
 
 function Convert-Paragraph([string]$text) {
@@ -238,10 +238,11 @@ foreach ($entry in $pages) {
   if ($entry.Photo) {
     $photoPath = Join-Path $root "photos\$($entry.Photo)"
     if (-not (Test-Path -LiteralPath $photoPath)) { throw "Photo introuvable : $photoPath" }
+    $caption = [System.Net.WebUtility]::HtmlEncode($entry.Caption)
     $media = @"
         <figure class="topic-figure">
           <img class="topic-image" src="${relativeRoot}photos/$($entry.Photo)" width="$($entry.Width)" height="$($entry.Height)" alt="Illustration de $title" loading="lazy">
-          <figcaption>Illustration de $title.</figcaption>
+          <figcaption>$caption</figcaption>
         </figure>
 "@
   }

@@ -1,6 +1,6 @@
 # Toute la Physique
 
-Les pages sont statiques : chaque page indique explicitement les fichiers qu'elle utilise. Pour changer une illustration ou un texte, modifiez le fichier HTML de la page correspondante.
+Les pages HTML sont générées depuis les fichiers Markdown de `textes` et la configuration de `build-pages.ps1`. Pour modifier un texte, éditez son fichier Markdown. Pour changer la légende de l'illustration principale, modifiez la propriété `Caption` de la page correspondante dans la liste `$pages` de `build-pages.ps1` ; cette valeur est conservée à chaque génération.
 
 La liste de l'accueil est construite à partir des fichiers HTML présents dans `pages`. Pour ajouter ou retirer une page, ajoutez ou supprimez son fichier HTML, puis régénérez `index.html` :
 
