@@ -62,7 +62,7 @@ Attention, le maximum de $u_\lambda$ et celui de $u_\nu$ ne se correspondent pas
 
 $$ \lambda_{\max}T\simeq2{,}898\times10^{-3}\ \mathrm{m\,K} $$
 
-Plus le corps est chaud, plus son rayonnement se déplace vers les courtes longueurs d'onde : rouge sombre, orange, blanc, puis bleu.
+Plus le corps est chaud, plus son rayonnement se déplace vers les courtes longueurs d'onde : rouge sombre, orange, jaune, puis bleu.
 ![Spectre de Planck par unité de longueur d’onde pour quatre températures, dans une même échelle arbitraire. Quand $T$ augmente, le maximum se déplace vers les courtes longueurs d’onde, tandis que l’aire sous la courbe croît comme $T^4$.](../photos/FigSpectreCorpsNoir.png)
 
 ## 4. Énergie, pression et entropie du gaz de photons
