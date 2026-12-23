@@ -21,12 +21,12 @@
         <p class="eyebrow">Approfondissement</p>
         <h1>Corps noir et gaz de photons</h1>
         
-        <div class="topic-content"><h3>Quand la lumi&#232;re devient un gaz</h3>
-<h4>Introduction : un spectre universel</h4>
+        <div class="topic-content"><h2>Quand la lumi&#232;re devient un gaz</h2>
+<h3>Introduction : un spectre universel</h3>
 <p>Un four chaud, une &#233;toile, un filament de lampe : tous &#233;mettent un rayonnement dont le spectre ne d&#233;pend, dans le cas id&#233;al, que d&#39;une seule grandeur, la temp&#233;rature.</p>
 <p>C&#39;est le <strong>corps noir</strong> : un objet qui absorbe tout le rayonnement qu&#39;il re&#231;oit, et qui, &#224; l&#39;&#233;quilibre thermique, &#233;met un spectre universel. En pratique, on le r&#233;alise par une cavit&#233; perc&#233;e d&#39;un petit trou. Le rayonnement qui en sort a oubli&#233; la nature des parois, il ne se souvient que de leur temp&#233;rature.</p>
 <p>Le probl&#232;me, &#224; la fin du XIXe si&#232;cle, &#233;tait de calculer ce spectre. La physique classique y &#233;chouait spectaculairement. La solution a fait na&#238;tre la m&#233;canique quantique, et elle se relit aujourd&#39;hui tr&#232;s simplement : le rayonnement dans la cavit&#233; est un gaz de photons, et les photons sont des bosons.</p>
-<h4>1. Les photons sont des bosons en nombre non conserv&#233;</h4>
+<h3>1. Les photons sont des bosons en nombre non conserv&#233;</h3>
 <p>Un mode du champ &#233;lectromagn&#233;tique, de fr&#233;quence $\nu$, peut contenir $n=0,1,2,\ldots$ photons, chacun d&#39;&#233;nergie $h\nu$. C&#39;est un &#233;tat quantique occupable sans limite : les photons sont des bosons.</p>
 <p>Particularit&#233; essentielle : leur nombre n&#39;est pas conserv&#233;. Les parois de la cavit&#233; &#233;mettent et absorbent des photons en permanence. &#192; temp&#233;rature et volume fix&#233;s, l&#39;&#233;quilibre minimise l&#39;&#233;nergie libre $F$ par rapport au nombre de photons, donc :</p>
 <p>$$ \mu=\left(\frac{\partial F}{\partial N}\right)_{T,V}=0 $$</p>
@@ -34,13 +34,13 @@
 <p>Pour un mode de fr&#233;quence $\nu$, le poids statistique d&#39;une occupation $n$ est alors $e^{-n h\nu/k_BT}$. La somme sur $n$ est g&#233;om&#233;trique, et l&#39;occupation moyenne vaut :</p>
 <p>$$ \boxed{\langle n\rangle=\frac{1}{e^{h\nu/k_BT}-1}} $$</p>
 <p>C&#39;est la distribution de Bose-Einstein avec $\mu=0$. L&#39;&#233;nergie thermique moyenne du mode est donc $h\nu\langle n\rangle$. On omet l&#39;&#233;nergie de point z&#233;ro $\frac12 h\nu$ de l&#39;oscillateur, ind&#233;pendante de la temp&#233;rature et qui ne participe pas au rayonnement &#233;chang&#233;.</p>
-<h4>2. Compter les modes</h4>
+<h3>2. Compter les modes</h3>
 <p>Il reste &#224; compter combien de modes existent par intervalle de fr&#233;quence. Dans une cavit&#233; de volume $V$ assez grande, les vecteurs d&#39;onde permis forment un r&#233;seau de densit&#233; $V/(2\pi)^3$ dans l&#39;espace des $\vec k$, pour chaque polarisation. Le nombre de modes de module $k$ inf&#233;rieur &#224; $K$, avec les deux polarisations transverses, est donc :</p>
 <p>$$ \mathcal N(K)=2\frac{V}{(2\pi)^3}\frac{4\pi K^3}{3}=\frac{VK^3}{3\pi^2} $$</p>
 <p>Avec $K=2\pi\nu/c$, on obtient le nombre de modes par unit&#233; de volume et par unit&#233; de fr&#233;quence :</p>
 <p>$$ g(\nu)=\frac{8\pi\nu^2}{c^3} $$</p>
 <p>Le facteur $\nu^2$ est purement g&#233;om&#233;trique : c&#39;est l&#39;aire d&#39;une sph&#232;re dans l&#39;espace des vecteurs d&#39;onde.</p>
-<h4>3. Le spectre de Planck</h4>
+<h3>3. Le spectre de Planck</h3>
 <p>L&#39;&#233;nergie par unit&#233; de volume et par unit&#233; de fr&#233;quence s&#39;obtient en multipliant le nombre de modes par l&#39;&#233;nergie moyenne de chacun :</p>
 <p>$$ \boxed{u_\nu=\frac{8\pi h\nu^3}{c^3}\,\frac{1}{e^{h\nu/k_BT}-1}} $$</p>
 <p>C&#39;est la loi de Planck, obtenue en 1900. Bose l&#39;a retrouv&#233;e en 1924 par le comptage statistique des photons esquiss&#233; ci-dessus.</p>
@@ -54,7 +54,8 @@
 <p>Attention, le maximum de $u_\lambda$ et celui de $u_\nu$ ne se correspondent pas par $\lambda=c/\nu$, car changer de variable d&#233;forme la densit&#233;. Pour $u_\lambda$, le maximum v&#233;rifie la loi de d&#233;placement de Wien :</p>
 <p>$$ \lambda_{\max}T\simeq2{,}898\times10^{-3}\ \mathrm{m\,K} $$</p>
 <p>Plus le corps est chaud, plus son rayonnement se d&#233;place vers les courtes longueurs d&#39;onde : rouge sombre, orange, blanc, puis bleu.</p>
-<h4>4. &#201;nergie, pression et entropie du gaz de photons</h4>
+<figure class="topic-figure"><img class="topic-image" src="../photos/FigSpectreCorpsNoir.png" alt="Spectre de Planck par unit&#233; de longueur d’onde pour quatre temp&#233;ratures, dans une m&#234;me &#233;chelle arbitraire. Quand $T$ augmente, le maximum se d&#233;place vers les courtes longueurs d’onde, tandis que l’aire sous la courbe cro&#238;t comme $T^4$." loading="lazy"><figcaption>Spectre de Planck par unit&#233; de longueur d’onde pour quatre temp&#233;ratures, dans une m&#234;me &#233;chelle arbitraire. Quand $T$ augmente, le maximum se d&#233;place vers les courtes longueurs d’onde, tandis que l’aire sous la courbe cro&#238;t comme $T^4$.</figcaption></figure>
+<h3>4. &#201;nergie, pression et entropie du gaz de photons</h3>
 <p>Int&#233;grons le spectre sur toutes les fr&#233;quences. Avec le changement de variable $x=h\nu/k_BT$ et l&#39;int&#233;grale $\int_0^\infty x^3/(e^x-1)\,dx=\pi^4/15$, la densit&#233; d&#39;&#233;nergie totale vaut :</p>
 <p>$$ u=aT^4, \qquad a=\frac{8\pi^5k_B^4}{15h^3c^3} $$</p>
 <p>Le flux &#233;mis par une surface, ou sortant par le petit trou de la cavit&#233;, vaut $cu/4$ : l&#39;int&#233;gration sur l&#39;h&#233;misph&#232;re sortant, pond&#233;r&#233;e par le cosinus de l&#39;angle avec la normale, donne le facteur g&#233;om&#233;trique $1/4$. On obtient la loi de Stefan-Boltzmann :</p>
@@ -64,7 +65,7 @@
 <p>C&#39;est la pression de radiation, importante dans les &#233;toiles massives et dans l&#39;Univers primordial.</p>
 <p>On en d&#233;duit l&#39;entropie $S=\frac43 aVT^3$ et la capacit&#233; thermique &#224; volume constant $C_V=4aVT^3$. Le nombre de photons, lui, cro&#238;t comme $VT^3$ : chauffer la cavit&#233; cr&#233;e des photons, la refroidir les fait dispara&#238;tre dans les parois. L&#39;&#233;nergie moyenne par photon vaut environ $2{,}70\,k_BT$.</p>
 <p>Lors d&#39;une d&#233;tente adiabatique, $S$ reste constante, donc $VT^3$ aussi : le gaz de photons se refroidit en se d&#233;tendant, tout en gardant un spectre de Planck. C&#39;est ce qui est arriv&#233; au rayonnement fossile cosmologique pendant l&#39;expansion de l&#39;Univers.</p>
-<h4>5. Et les lasers dans tout &#231;a ?</h4>
+<h3>5. Et les lasers dans tout &#231;a ?</h3>
 <p>Le corps noir servira de r&#233;f&#233;rence pour comprendre les lasers, par contraste.</p>
 <p>Consid&#233;rons des atomes &#224; deux niveaux d&#39;&#233;nergie $E_1$ et $E_2$, avec $E_2-E_1=h\nu$, en pr&#233;sence d&#39;un rayonnement de densit&#233; spectrale $u_\nu$. Trois processus sont possibles, introduits par Einstein en 1917 :</p>
 <ul>
@@ -80,7 +81,7 @@
 <p>$$ \frac{B_{21}u_\nu}{A_{21}}=\frac{1}{e^{h\nu/k_BT}-1}=\langle n\rangle $$</p>
 <p>C&#39;est exactement l&#39;occupation moyenne du mode. Dans le visible, &#224; temp&#233;rature ordinaire, $h\nu/k_BT$ est de l&#39;ordre de 80 : l&#39;occupation thermique est ridiculement faible, et l&#39;&#233;mission spontan&#233;e domine compl&#232;tement.</p>
 <p>Un laser fait l&#39;inverse du corps noir. Au lieu de r&#233;partir l&#39;&#233;nergie sur tous les modes selon Planck, il concentre un tr&#232;s grand nombre de photons dans un seul mode, o&#249; $\langle n\rangle\gg1$ et o&#249; l&#39;&#233;mission stimul&#233;e domine. Cela exige une inversion de population, $N_2&gt;N_1$, impossible &#224; l&#39;&#233;quilibre thermique, donc un pompage ext&#233;rieur, et une cavit&#233; qui s&#233;lectionne le mode. Le corps noir est le d&#233;sordre thermique maximal du champ ; le laser en est l&#39;organisation extr&#234;me.</p>
-<h4>&#192; retenir</h4>
+<h3>&#192; retenir</h3>
 <ul>
 <li>Les photons sont des bosons de potentiel chimique nul, car leur nombre n&#39;est pas conserv&#233;.</li>
 <li>Le spectre de Planck est le produit d&#39;un comptage g&#233;om&#233;trique de modes en $\nu^2$ et de l&#39;occupation de Bose-Einstein.</li>

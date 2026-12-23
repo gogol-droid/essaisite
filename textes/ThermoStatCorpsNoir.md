@@ -1,6 +1,6 @@
-## Quand la lumière devient un gaz
+# Quand la lumière devient un gaz
 
-### Introduction : un spectre universel
+## Introduction : un spectre universel
 
 Un four chaud, une étoile, un filament de lampe : tous émettent un rayonnement dont le spectre ne dépend, dans le cas idéal, que d'une seule grandeur, la température.
 
@@ -8,7 +8,7 @@ C'est le **corps noir** : un objet qui absorbe tout le rayonnement qu'il reçoit
 
 Le problème, à la fin du XIXe siècle, était de calculer ce spectre. La physique classique y échouait spectaculairement. La solution a fait naître la mécanique quantique, et elle se relit aujourd'hui très simplement : le rayonnement dans la cavité est un gaz de photons, et les photons sont des bosons.
 
-### 1. Les photons sont des bosons en nombre non conservé
+## 1. Les photons sont des bosons en nombre non conservé
 
 Un mode du champ électromagnétique, de fréquence $\nu$, peut contenir $n=0,1,2,\ldots$ photons, chacun d'énergie $h\nu$. C'est un état quantique occupable sans limite : les photons sont des bosons.
 
@@ -24,7 +24,7 @@ $$ \boxed{\langle n\rangle=\frac{1}{e^{h\nu/k_BT}-1}} $$
 
 C'est la distribution de Bose-Einstein avec $\mu=0$. L'énergie thermique moyenne du mode est donc $h\nu\langle n\rangle$. On omet l'énergie de point zéro $\frac12 h\nu$ de l'oscillateur, indépendante de la température et qui ne participe pas au rayonnement échangé.
 
-### 2. Compter les modes
+## 2. Compter les modes
 
 Il reste à compter combien de modes existent par intervalle de fréquence. Dans une cavité de volume $V$ assez grande, les vecteurs d'onde permis forment un réseau de densité $V/(2\pi)^3$ dans l'espace des $\vec k$, pour chaque polarisation. Le nombre de modes de module $k$ inférieur à $K$, avec les deux polarisations transverses, est donc :
 
@@ -36,7 +36,7 @@ $$ g(\nu)=\frac{8\pi\nu^2}{c^3} $$
 
 Le facteur $\nu^2$ est purement géométrique : c'est l'aire d'une sphère dans l'espace des vecteurs d'onde.
 
-### 3. Le spectre de Planck
+## 3. Le spectre de Planck
 
 L'énergie par unité de volume et par unité de fréquence s'obtient en multipliant le nombre de modes par l'énergie moyenne de chacun :
 
@@ -63,8 +63,9 @@ Attention, le maximum de $u_\lambda$ et celui de $u_\nu$ ne se correspondent pas
 $$ \lambda_{\max}T\simeq2{,}898\times10^{-3}\ \mathrm{m\,K} $$
 
 Plus le corps est chaud, plus son rayonnement se déplace vers les courtes longueurs d'onde : rouge sombre, orange, blanc, puis bleu.
+![Spectre de Planck par unité de longueur d’onde pour quatre températures, dans une même échelle arbitraire. Quand $T$ augmente, le maximum se déplace vers les courtes longueurs d’onde, tandis que l’aire sous la courbe croît comme $T^4$.](../photos/FigSpectreCorpsNoir.png)
 
-### 4. Énergie, pression et entropie du gaz de photons
+## 4. Énergie, pression et entropie du gaz de photons
 
 Intégrons le spectre sur toutes les fréquences. Avec le changement de variable $x=h\nu/k_BT$ et l'intégrale $\int_0^\infty x^3/(e^x-1)\,dx=\pi^4/15$, la densité d'énergie totale vaut :
 
@@ -89,7 +90,7 @@ On en déduit l'entropie $S=\frac43 aVT^3$ et la capacité thermique à volume c
 
 Lors d'une détente adiabatique, $S$ reste constante, donc $VT^3$ aussi : le gaz de photons se refroidit en se détendant, tout en gardant un spectre de Planck. C'est ce qui est arrivé au rayonnement fossile cosmologique pendant l'expansion de l'Univers.
 
-### 5. Et les lasers dans tout ça ?
+## 5. Et les lasers dans tout ça ?
 
 Le corps noir servira de référence pour comprendre les lasers, par contraste.
 
@@ -115,7 +116,7 @@ C'est exactement l'occupation moyenne du mode. Dans le visible, à température 
 
 Un laser fait l'inverse du corps noir. Au lieu de répartir l'énergie sur tous les modes selon Planck, il concentre un très grand nombre de photons dans un seul mode, où $\langle n\rangle\gg1$ et où l'émission stimulée domine. Cela exige une inversion de population, $N_2>N_1$, impossible à l'équilibre thermique, donc un pompage extérieur, et une cavité qui sélectionne le mode. Le corps noir est le désordre thermique maximal du champ ; le laser en est l'organisation extrême.
 
-### À retenir
+## À retenir
 
 - Les photons sont des bosons de potentiel chimique nul, car leur nombre n'est pas conservé.
 - Le spectre de Planck est le produit d'un comptage géométrique de modes en $\nu^2$ et de l'occupation de Bose-Einstein.
