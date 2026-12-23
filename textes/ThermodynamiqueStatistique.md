@@ -83,11 +83,13 @@ Il faut donc une fonction qui transforme une multiplication en addition. À une 
 $$ \boxed{S=k_B\ln\Omega} $$
 
 où $k_B$ est la constante de Boltzmann. Boltzmann avait établi que $S$ est proportionnelle à $\ln\Omega$ ; l'écriture avec la constante $k_B$ est due à Max Planck. Cette constante relie le comptage microscopique, sans dimension, aux unités de l'entropie thermodynamique, et elle fixe l'échelle de température.
+![Pour deux systèmes indépendants, les multiplicités se multiplient et les entropies s’additionnent.](../photos/Fig1ThermostatEntropie.png)
 
 Un contrôle simple permet de vérifier la cohérence des deux descriptions. Lorsqu'un gaz se détend en doublant son volume, le nombre de configurations de positions est multiplié par $2^N$, donc :
 
 $$ \Delta S=Nk_B\ln 2 $$
 
+![Doubler le volume double le nombre de positions accessibles à chaque particule ; pour (N) particules, le nombre de configurations est multiplié par (2^N).](../photos/Fig2ThermostatEntropie.png)
 Le calcul thermodynamique, en suivant un chemin isotherme réversible entre les mêmes états, donne pour un gaz parfait $\Delta S=\int P\,dV/T=Nk_B\ln 2$. Les deux descriptions coïncident.
 
 L'entropie mesure ainsi, à une constante fondamentale près, le logarithme du nombre de configurations microscopiques compatibles avec la description macroscopique retenue. Pour un système classique, l'espace des phases est continu : $\Omega$ doit alors être défini à partir d'une mesure convenablement normalisée de la région accessible, et ne désigne pas le dénombrement littéral de points.
