@@ -128,4 +128,4 @@ La théorie doit distinguer l'état physique, la préparation expérimentale et 
 
 ### X — Correspondance
 
-Toute théorie plus générale doit retrouver les théories etablies dans leurs domaines de validite.
+Toute théorie plus générale doit retrouver les théories établies dans leurs domaines de validité.

@@ -62,7 +62,7 @@ Attention, le maximum de $u_\lambda$ et celui de $u_\nu$ ne se correspondent pas
 
 $$ \lambda_{\max}T\simeq2{,}898\times10^{-3}\ \mathrm{m\,K} $$
 
-Plus le corps est chaud, plus son rayonnement se déplace vers les courtes longueurs d'onde : rouge sombre, orange, jaune, puis bleu.
+Plus la température augmente, plus $\lambda_{\max}$ se déplace vers les courtes longueurs d’onde. Cela ne veut pas dire que l’émission rouge diminue : à longueur d’onde fixée, elle augmente au contraire avec $T$. Mais les courtes longueurs d’onde augmentent encore plus vite, le spectre visible devient plus équilibré, et l’œil le traduit par blanc, puis blanc bleuté. Il n’y a pas de longueur d’onde du blanc : c’est la couleur perçue d’un spectre large. Et lorsque $\lambda_{\max}$ traverse le vert, le corps ne paraît pas vert, car le rouge et le bleu restent présents en quantités comparables.
 ![Spectre de Planck par unité de longueur d’onde pour quatre températures, dans une même échelle arbitraire. Quand $T$ augmente, le maximum se déplace vers les courtes longueurs d’onde, tandis que l’aire sous la courbe croît comme $T^4$.](../photos/FigSpectreCorpsNoir.png)
 
 ## 4. Énergie, pression et entropie du gaz de photons
