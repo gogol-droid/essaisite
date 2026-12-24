@@ -141,7 +141,7 @@ $links
           <p>Des simulations locales et des outils externes classés par usage.</p>
           <ul class="resource-list">
             <li><a href="progjava/Pendule.html">Simulation locale : pendule simple</a></li>
-            <li><a href="progjava/brillouin.html">Simulation locale : modèle de Brillouin</a></li>
+            <li><a href="progjava/random_walk.html">Simulation locale : marche aléatoire</a></li>
             <li><a href="progjava/Binet.html">Simulation locale : orbites gravitationnelles</a></li>
             <li><a href="progjava/resonance.html">Simulation locale : phénomène de résonance</a></li>
             <li><a href="progjava/tableau_periodique.html">Simulation locale : tableau périodique</a></li>

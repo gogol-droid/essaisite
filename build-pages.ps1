@@ -253,6 +253,10 @@ foreach ($entry in $pages) {
     $returnTitle = $entry.ParentTitle
   }
   $returnTitle = [System.Net.WebUtility]::HtmlEncode($returnTitle)
+  $topReturn = ""
+  if ($entry.Parent) {
+    $topReturn = "`n        <nav class=`"topic-navigation`" aria-label=`"Navigation de la page`"><a href=`"$returnHref`">← Retour à $returnTitle</a></nav>"
+  }
   $eyebrow = "Domaine de physique"
   if ($entry.Eyebrow) {
     $eyebrow = $entry.Eyebrow
@@ -284,7 +288,7 @@ foreach ($entry in $pages) {
     <main class="container">
       <section class="panel topic-page">
         <p class="eyebrow">$eyebrow</p>
-        <h1>$title</h1>
+        <h1>$title</h1>$topReturn
         $media
         <div class="topic-content">$content</div>
         <p><a href="$returnHref">← Retour à $returnTitle</a></p>

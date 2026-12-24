@@ -60,7 +60,7 @@ $$F_{\mu\nu} = \partial_\mu A_\nu - \partial_\nu A_\mu.$$
 
 Toutes les variables d'une théorie ne représentent donc pas nécessairement des degrés de liberté physiques. Certaines sont des redondances mathématiques ; les observables doivent être indépendantes de ces redondances.
 
-## 6. La connaissance physique est limitee par l'information accessible
+## 6. La connaissance physique est limitée par l'information accessible
 
 En mécanique quantique, les observables position et quantité de mouvement obéissent à
 
@@ -78,54 +78,54 @@ $$P(a) = |\langle a|\psi\rangle|^2.$$
 
 La théorie ne fournit donc pas nécessairement une valeur préexistante pour chaque propriété. Elle permet de calculer des probabilités conditionnelles du type $P(\text{résultat}\mid\text{préparation})$.
 
-## 7. Un principe operationnel et informationnel
+## 7. Un principe opérationnel et informationnel
 
 On peut proposer qu'une théorie physique distingue ce qui est physiquement différent de ce qui ne diffère que dans la description. Une propriété physique a un contenu expérimental si elle peut, au moins en principe, être reliée à une procédure de préparation ou de mesure.
 
 Cette formulation s'inspire de l'approche opérationnelle, sans impliquer que la conscience créerait la réalité. La mécanique quantique n'exige pas cette interprétation.
 
-## 8. Le cadre de validite des theories
+## 8. Le cadre de validité des théories
 
 Une théorie plus générale doit retrouver les prédictions d'une théorie établie dans le domaine où celle-ci fonctionne. La limite classique de la mécanique quantique dépend notamment du régime d'action, de la décohérence et des observables considérées. La limite newtonienne de la relativité générale exige un champ faible, $GM/(rc^2) \ll 1$, et des vitesses faibles devant $c$, $v \ll c$.
 
 On peut ainsi voir les théories comme une hiérarchie de descriptions, dans laquelle une théorie plus fondamentale contient une théorie effective comme approximation dans un domaine déterminé.
 
-### I — Realite experimentale
+### I — Réalite expérimentale
 
-Une affirmation physique doit pouvoir, directement ou indirectement, etre reliee a une experience concevable.
+Une affirmation physique doit pouvoir, directement ou indirectement, etre reliée a une expérience concevable.
 
 ### II — Invariance
 
-Les predictions physiques ne doivent pas dependre des conventions arbitraires utilisees pour decrire le systeme.
+Les prédictions physiques ne doivent pas dépendre des conventions arbitraires utilisées pour decrire le systeme.
 
-### III — Relativite
+### III — Relativité
 
-Les observateurs appartenant a des classes physiquement equivalentes doivent disposer de lois compatibles entre elles.
+Les observateurs appartenant a des classes physiquement équivalentes doivent disposer de lois compatibles entre elles.
 
-### IV — Symetrie
+### IV — Symétrie
 
-Lorsqu'aucune experience pertinente ne distingue deux transformations, la theorie ne doit pas les distinguer sans raison physique.
+Lorsqu'aucune experience pertinente ne distingue deux transformations, la théorie ne doit pas les distinguer sans raison physique.
 
-### V — Localite et champs
+### V — Localité et champs
 
 Les interactions doivent pouvoir etre formulees a partir de structures physiques definies localement dans l'espace-temps, sous reserve des nuances apportees par les correlations quantiques.
 
-### VI — Causalite
+### VI — Causalité
 
 Les effets physiques doivent respecter la structure causale de l'espace-temps.
 
 ### VII — Jauge
 
-La description peut posseder des degres de liberte redondants ; les observables physiques doivent etre invariantes sous les transformations de jauge.
+La description peut posséder des degrés de liberté redondants ; les observables physiques doivent etre invariantes sous les transformations de jauge.
 
 ### VIII — Principe quantique
 
-Les resultats des experiences sont decrits par des amplitudes et des probabilites. Deux observables incompatibles sont caracterisees par une non-commutation, $[A,B] \neq 0$, tandis que $[A,B]=0$ exprime leur compatibilite dans le cadre considere.
+Les résultats des experiences sont décrits par des amplitudes et des probabilités. Deux observables incompatibles sont caracterisées par une non-commutation, $[A,B] \neq 0$, tandis que $[A,B]=0$ exprime leur compatibilité dans le cadre considéré.
 
 ### IX — Information
 
-La theorie doit distinguer l'etat physique, la preparation experimentale et l'information accessible par une mesure. Cette question conduit notamment a l'etude de l'intrication, des inegalites de Bell, de la cryptographie quantique et de la theorie quantique de l'information.
+La théorie doit distinguer l'état physique, la préparation expérimentale et l'information accessible par une mesure. Cette question conduit notamment a l'étude de l'intrication, des inegalités de Bell, de la cryptographie quantique et de la théorie quantique de l'information.
 
 ### X — Correspondance
 
-Toute theorie plus generale doit retrouver les theories etablies dans leurs domaines de validite.
+Toute théorie plus générale doit retrouver les théories etablies dans leurs domaines de validite.

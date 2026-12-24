@@ -45,6 +45,7 @@ h2 { margin: 0; font-size: 1.55rem; }
 h3 { margin: 0 0 1rem; font-size: 1.1rem; }
 .topic-page > h1 { max-width: none; font-size: clamp(2rem, 4.5vw, 3.25rem); }
 .intro { max-width: 550px; margin: 1rem 0 0; color: #e5edff; font-size: 1.1rem; }
+.topic-navigation { margin: .75rem 0 1.25rem; }
 
 main { padding: 2rem 0 4rem; }
 .panel { padding: 1.5rem; background: var(--panel); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
