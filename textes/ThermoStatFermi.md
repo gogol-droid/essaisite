@@ -41,7 +41,7 @@ f(\varepsilon)=0\quad\text{si }\varepsilon>\mu $$
 
 On appelle alors $\mu(0)$ l'**énergie de Fermi**, notée $\varepsilon_F$. Tous les états d'énergie inférieure à $\varepsilon_F$ sont occupés, tous les autres sont vides. L'ensemble des états occupés forme la **mer de Fermi**, et sa frontière dans l'espace des impulsions est la **surface de Fermi**.
 
-Comptons les états d'un gaz libre de fermions de spin $1/2$ dans un volume $V$.
+Il va falloir compter le nombre de modes accessibles à un gaz de fermions de spin $1/2$ dans un volume $V$.
 
 ### Comptons les états.
 
@@ -99,11 +99,15 @@ $$ g(\varepsilon)=\frac{dN}{d\varepsilon}
 
 La densité d'états croît comme $\sqrt{\varepsilon}$ : il y a davantage de places disponibles quand on monte en énergie. Ce détail aura son importance dès que la température ne sera plus nulle.
 
-À température nulle, l'énergie totale vaut $U=\frac35N\varepsilon_F$. Même froid, le gaz contient donc beaucoup d'énergie cinétique. Il exerce aussi une pression, la **pression de dégénérescence** :
+À température nulle, l'énergie totale s'obtient en sommant $\varepsilon$ sur les états occupés :
 
-$$ P=\frac{2}{5}n\varepsilon_F $$
+$$ U=\int_0^{\varepsilon_F}\varepsilon g(\varepsilon)\,d\varepsilon $$
 
-Elle ne vient pas de l'agitation thermique, mais de l'impossibilité de comprimer les fermions dans les mêmes états.
+Comme $g(\varepsilon)\propto\sqrt{\varepsilon}$, l'énergie moyenne par fermion est le rapport de deux intégrales en puissances de $\varepsilon$, ce qui donne $\frac{3}{5}\varepsilon_F$, donc $U=\frac35N\varepsilon_F$. À $N$ fixé, $\varepsilon_F\propto n^{2/3}\propto V^{-2/3}$, donc $U\propto V^{-2/3}$. La pression suit par $P=-(\partial U/\partial V)_N$ :
+
+$$ P=\frac{2U}{3V}=\frac25n\varepsilon_F $$
+
+cette **pression de dégénérescence** ne vient pas de l'agitation thermique, mais de l'impossibilité de comprimer les fermions dans les mêmes états.
 
 On définit enfin la température de Fermi :
 
@@ -124,8 +128,17 @@ $$ \mu(T)\simeq\varepsilon_F
 
 tant que $T\ll T_F$.
 
-![L'axe vertical représente l'occupation moyenne et l'axe horizontal l'énergie réduite epsilon/epsilon_F. Plusieurs températures T/T_F sont comparées ; le saut à température nulle s'adoucit autour du potentiel chimique mu quand la température augmente.](../photos/Fig2Fermi_Dirac.png)
+![Le saut à température nulle s'adoucit autour du potentiel chimique mu quand la température augmente sur une largeur de l'ordre de $k_BT$ autour de $\mu$.](../photos/Fig2Fermi_Dirac.png)
 
+Le potentiel chimique est fixé par la conservation du nombre de particules, $N=\int_0^\infty g(\varepsilon)f(\varepsilon)\,d\varepsilon$. À basse température, le développement de Sommerfeld donne :
+
+$$ N\simeq\int_0^\mu g(\varepsilon)\,d\varepsilon
++\frac{\pi^2}{6}(k_BT)^2g'(\mu) $$
+
+Le terme thermique est positif parce que $g(\varepsilon)$ croît avec $\varepsilon$ : l'adoucissement de l'escalier fait gagner plus d'états au-dessus de $\mu$ qu'il n'en vide au-dessous. Pour garder $N$ constant, $\mu$ doit donc reculer. Avec $g(\varepsilon)\propto\sqrt{\varepsilon}$, on obtient :
+
+$$ \mu(T)\simeq\varepsilon_F
+\left[1-\frac{\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right] $$
 Pour un métal à température ambiante, $T/T_F$ vaut quelques millièmes : la courbe serait indiscernable de l'escalier à cette échelle.
 
 ### 4. Les électrons dans un métal

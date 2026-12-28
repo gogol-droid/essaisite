@@ -48,7 +48,7 @@
 <p>&#192; $T=0$, la distribution devient un escalier parfait :</p>
 <p>$$ f(\varepsilon)=1\quad\text{si }\varepsilon&lt;\mu, \qquad f(\varepsilon)=0\quad\text{si }\varepsilon&gt;\mu $$</p>
 <p>On appelle alors $\mu(0)$ l&#39;<strong>&#233;nergie de Fermi</strong>, not&#233;e $\varepsilon_F$. Tous les &#233;tats d&#39;&#233;nergie inf&#233;rieure &#224; $\varepsilon_F$ sont occup&#233;s, tous les autres sont vides. L&#39;ensemble des &#233;tats occup&#233;s forme la <strong>mer de Fermi</strong>, et sa fronti&#232;re dans l&#39;espace des impulsions est la <strong>surface de Fermi</strong>.</p>
-<p>Comptons les &#233;tats d&#39;un gaz libre de fermions de spin $1/2$ dans un volume $V$.</p>
+<p>Il va falloir compter le nombre de modes accessibles &#224; un gaz de fermions de spin $1/2$ dans un volume $V$.</p>
 <h4>Comptons les &#233;tats.</h4>
 <p>Pla&#231;ons les fermions dans un cube de c&#244;t&#233; $L$, de volume $V=L^3$. Comme une corde fix&#233;e &#224; ses deux extr&#233;mit&#233;s, une onde stationnaire doit loger un nombre entier de demi-longueurs d&#39;onde dans la bo&#238;te :</p>
 <p>$$ L=n\frac{\lambda}{2}, \qquad n=1,2,3,\ldots $$</p>
@@ -73,9 +73,11 @@
 <p>En d&#233;rivant par rapport &#224; $\varepsilon$ :</p>
 <p>$$ g(\varepsilon)=\frac{dN}{d\varepsilon} =\frac{V}{2\pi^2} \left(\frac{2m}{\hbar^2}\right)^{3/2}\sqrt{\varepsilon} $$</p>
 <p>La densit&#233; d&#39;&#233;tats cro&#238;t comme $\sqrt{\varepsilon}$ : il y a davantage de places disponibles quand on monte en &#233;nergie. Ce d&#233;tail aura son importance d&#232;s que la temp&#233;rature ne sera plus nulle.</p>
-<p>&#192; temp&#233;rature nulle, l&#39;&#233;nergie totale vaut $U=\frac35N\varepsilon_F$. M&#234;me froid, le gaz contient donc beaucoup d&#39;&#233;nergie cin&#233;tique. Il exerce aussi une pression, la <strong>pression de d&#233;g&#233;n&#233;rescence</strong> :</p>
-<p>$$ P=\frac{2}{5}n\varepsilon_F $$</p>
-<p>Elle ne vient pas de l&#39;agitation thermique, mais de l&#39;impossibilit&#233; de comprimer les fermions dans les m&#234;mes &#233;tats.</p>
+<p>&#192; temp&#233;rature nulle, l&#39;&#233;nergie totale s&#39;obtient en sommant $\varepsilon$ sur les &#233;tats occup&#233;s :</p>
+<p>$$ U=\int_0^{\varepsilon_F}\varepsilon g(\varepsilon)\,d\varepsilon $$</p>
+<p>Comme $g(\varepsilon)\propto\sqrt{\varepsilon}$, l&#39;&#233;nergie moyenne par fermion est le rapport de deux int&#233;grales en puissances de $\varepsilon$, ce qui donne $\frac{3}{5}\varepsilon_F$, donc $U=\frac35N\varepsilon_F$. &#192; $N$ fix&#233;, $\varepsilon_F\propto n^{2/3}\propto V^{-2/3}$, donc $U\propto V^{-2/3}$. La pression suit par $P=-(\partial U/\partial V)_N$ :</p>
+<p>$$ P=\frac{2U}{3V}=\frac25n\varepsilon_F $$</p>
+<p>cette <strong>pression de d&#233;g&#233;n&#233;rescence</strong> ne vient pas de l&#39;agitation thermique, mais de l&#39;impossibilit&#233; de comprimer les fermions dans les m&#234;mes &#233;tats.</p>
 <p>On d&#233;finit enfin la temp&#233;rature de Fermi :</p>
 <p>$$ T_F=\frac{\varepsilon_F}{k_B} $$</p>
 <p>Ce n&#39;est pas une temp&#233;rature r&#233;elle du syst&#232;me, mais l&#39;&#233;chelle &#224; comparer &#224; $T$. Si $T\ll T_F$, le gaz est dit d&#233;g&#233;n&#233;r&#233; : il ressemble encore &#224; sa mer de Fermi de temp&#233;rature nulle.</p>
@@ -85,8 +87,11 @@
 <p>La fraction de fermions thermiquement actifs est de l&#39;ordre de $T/T_F$. Le potentiel chimique ne s&#39;&#233;carte que tr&#232;s peu de $\varepsilon_F$ :</p>
 <p>$$ \mu(T)\simeq\varepsilon_F \left[1-\frac{\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right] $$</p>
 <p>tant que $T\ll T_F$.</p>
-<figure class="topic-figure"><img class="topic-image" src="../photos/Fig2Fermi_Dirac.png" alt="L&#39;axe vertical repr&#233;sente l&#39;occupation moyenne et l&#39;axe horizontal l&#39;&#233;nergie r&#233;duite epsilon/epsilon_F. Plusieurs temp&#233;ratures T/T_F sont compar&#233;es ; le saut &#224; temp&#233;rature nulle s&#39;adoucit autour du potentiel chimique mu quand la temp&#233;rature augmente." loading="lazy"><figcaption>L&#39;axe vertical repr&#233;sente l&#39;occupation moyenne et l&#39;axe horizontal l&#39;&#233;nergie r&#233;duite epsilon/epsilon_F. Plusieurs temp&#233;ratures T/T_F sont compar&#233;es ; le saut &#224; temp&#233;rature nulle s&#39;adoucit autour du potentiel chimique mu quand la temp&#233;rature augmente.</figcaption></figure>
-<p>Pour un m&#233;tal &#224; temp&#233;rature ambiante, $T/T_F$ vaut quelques milli&#232;mes : la courbe serait indiscernable de l&#39;escalier &#224; cette &#233;chelle.</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/Fig2Fermi_Dirac.png" alt="Le saut &#224; temp&#233;rature nulle s&#39;adoucit autour du potentiel chimique mu quand la temp&#233;rature augmente sur une largeur de l&#39;ordre de $k_BT$ autour de $\mu$." loading="lazy"><figcaption>Le saut &#224; temp&#233;rature nulle s&#39;adoucit autour du potentiel chimique mu quand la temp&#233;rature augmente sur une largeur de l&#39;ordre de $k_BT$ autour de $\mu$.</figcaption></figure>
+<p>Le potentiel chimique est fix&#233; par la conservation du nombre de particules, $N=\int_0^\infty g(\varepsilon)f(\varepsilon)\,d\varepsilon$. &#192; basse temp&#233;rature, le d&#233;veloppement de Sommerfeld donne :</p>
+<p>$$ N\simeq\int_0^\mu g(\varepsilon)\,d\varepsilon +\frac{\pi^2}{6}(k_BT)^2g'(\mu) $$</p>
+<p>Le terme thermique est positif parce que $g(\varepsilon)$ cro&#238;t avec $\varepsilon$ : l&#39;adoucissement de l&#39;escalier fait gagner plus d&#39;&#233;tats au-dessus de $\mu$ qu&#39;il n&#39;en vide au-dessous. Pour garder $N$ constant, $\mu$ doit donc reculer. Avec $g(\varepsilon)\propto\sqrt{\varepsilon}$, on obtient :</p>
+<p>$$ \mu(T)\simeq\varepsilon_F \left[1-\frac{\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right] $$ Pour un m&#233;tal &#224; temp&#233;rature ambiante, $T/T_F$ vaut quelques milli&#232;mes : la courbe serait indiscernable de l&#39;escalier &#224; cette &#233;chelle.</p>
 <h4>4. Les &#233;lectrons dans un m&#233;tal</h4>
 <p>Les &#233;lectrons de conduction d&#39;un m&#233;tal forment, en premi&#232;re approximation, un gaz de Fermi libre. Pour le cuivre, avec environ un &#233;lectron de conduction par atome, la densit&#233; est $n\simeq8{,}5\times10^{28}\,\mathrm{m^{-3}}$. On obtient :</p>
 <p>$$ \varepsilon_F\simeq7{,}0\ \mathrm{eV}, \qquad T_F\simeq8{,}2\times10^4\ \mathrm{K}, \qquad v_F\simeq1{,}6\times10^6\ \mathrm{m\,s^{-1}} $$</p>
