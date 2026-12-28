@@ -195,6 +195,7 @@ function Convert-Markdown([string]$content) {
           } else {
             $quoteLines.Add($quoteText.Trim())
           }
+          $lineIndex++
         }
         if ($quoteLines.Count -gt 0) {
           $quoteParagraphs.Add((Convert-Paragraph ($quoteLines -join " ")))
