@@ -357,7 +357,8 @@ Comprendre les échanges de matière, les ensembles statistiques et les conditio
 [Voir la page sur le potentiel chimique](thermodynamique-statistique-exemples-potentiel.html).
 
 - **Gaz parfaits classiques**
-Construire la fonction de partition, retrouver l'équation d'état et calculer l'énergie interne et la capacité thermique. La page reste à écrire.
+Construire la fonction de partition, retrouver l'équation d'état et calculer l'énergie interne et la capacité thermique.
+[Le gaz parfait, statistique de Maxwell-Boltzmann](ThermoStatGazParfait.html)
 
 - **Statistiques quantiques**
 Fermions, Bosons, des statistiques différentes:
