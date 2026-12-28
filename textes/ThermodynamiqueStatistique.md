@@ -22,9 +22,7 @@ Pour décrire complètement son état microscopique classique, il faudrait conna
 
 Un micro-état est donc représenté par un point dans un espace à $6N$ dimensions, appelé **espace des phases** :
 
-$$
-\Gamma=(\vec r_1,\ldots,\vec r_N,\vec p_1,\ldots,\vec p_N)
-$$
+$$\Gamma=(\vec r_1,\ldots,\vec r_N,\vec p_1,\ldots,\vec p_N)$$
 
 Chaque point de cet espace correspond à une configuration microscopique possible.
 
@@ -98,9 +96,7 @@ L'entropie mesure ainsi, à une constante fondamentale près, le logarithme du n
 
 Lorsqu'un système isolé évolue spontanément vers l'équilibre, il tend vers les macro-états qui correspondent au plus grand nombre de micro-états. On retrouve ainsi le deuxième principe de la thermodynamique :
 
-$$
-\boxed{\Delta S_{\mathrm{total}}\geq 0}
-$$
+$$\boxed{\Delta S_{\mathrm{total}}\geq 0}$$
 
 L'entropie d'équilibre correspond au maximum compatible avec les contraintes imposées.
 
@@ -116,44 +112,27 @@ Imaginons deux systèmes A et B, isolés de l'extérieur, mais pouvant échanger
 
 Leur énergie totale est conservée :
 
-$$
-U_A+U_B=U_{\mathrm{total}}
-$$
+$$U_A+U_B=U_{\mathrm{total}}$$
 
 L'entropie totale s'écrit :
 
-$$
-S_{\mathrm{total}}=S_A(U_A)+S_B(U_B)
-$$
+$$S_{\mathrm{total}}=S_A(U_A)+S_B(U_B)$$
 
 À l'équilibre, l'entropie totale est maximale par rapport aux échanges d'énergie. Comme $dU_B=-dU_A$, la condition de stationnarité donne :
 
-$$
-dS_{\mathrm{total}}
-=\left[
-\left(\frac{\partial S_A}{\partial U_A}\right)_{V_A,N_A}
--\left(\frac{\partial S_B}{\partial U_B}\right)_{V_B,N_B}
-\right]dU_A=0
-$$
+$$dS_{\mathrm{total}} =\left[ \left(\frac{\partial S_A}{\partial U_A}\right)_{V_A,N_A} -\left(\frac{\partial S_B}{\partial U_B}\right)_{V_B,N_B} \right]dU_A=0$$
 
 pour toute variation admissible $dU_A$. Par conséquent :
 
-$$
-\left(\frac{\partial S_A}{\partial U_A}\right)_{V_A,N_A}
-=\left(\frac{\partial S_B}{\partial U_B}\right)_{V_B,N_B}
-$$
+$$\left(\frac{\partial S_A}{\partial U_A}\right)_{V_A,N_A} =\left(\frac{\partial S_B}{\partial U_B}\right)_{V_B,N_B}$$
 
 Avec la définition thermodynamique
 
-$$
-\frac{1}{T}=\left(\frac{\partial S}{\partial U}\right)_{V,N}
-$$
+$$\frac{1}{T}=\left(\frac{\partial S}{\partial U}\right)_{V,N}$$
 
 on retrouve bien :
 
-$$
-\boxed{T_A=T_B}
-$$
+$$\boxed{T_A=T_B}$$
 
 Cette démonstration montre que la température n'est pas une grandeur arbitrairement introduite pour décrire l'agitation thermique. Elle apparaît naturellement lorsqu'on recherche l'équilibre statistique de deux systèmes capables d'échanger de l'énergie.
 
@@ -327,15 +306,11 @@ Après un grand nombre de pas, sa position moyenne peut rester nulle, tandis que
 
 En une dimension, en prenant l'origine à la position de départ et pour des pas indépendants de longueur $a$ et de sens équiprobables :
 
-$$
-\langle x\rangle=0
-$$
+$$\langle x\rangle=0$$
 
 En écrivant $x$ comme somme des pas, les termes croisés ont une moyenne nulle par indépendance, et il ne reste que la somme des carrés:
 
-$$
-\boxed{\langle x^2\rangle=na^2}
-$$
+$$\boxed{\langle x^2\rangle=na^2}$$
 
 où $n$ est le nombre de pas.
 

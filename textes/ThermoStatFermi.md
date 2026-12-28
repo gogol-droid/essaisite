@@ -61,7 +61,7 @@ $$ \varepsilon=\frac{p^2}{2m}
 =\frac{\pi^2\hbar^2}{2mL^2}
 \left(n_x^2+n_y^2+n_z^2\right) $$
 
-À température nulle, on remplit les états d'énergie croissante, donc les points $(n_x,n_y,n_z)$ de plus petit rayon. Les états occupés forment une sphère dans l'espace des impulsions, de rayon $p_F$ : c'est la mer de Fermi, et sa surface $p=p_F$ est la surface de Fermi.
+À température nulle, on remplit les états d'énergie croissante, donc les points $n_x,n_y,n_z$ de plus petit rayon. Les états occupés forment une sphère dans l'espace des impulsions, de rayon $p_F$ : c'est la mer de Fermi, et sa surface $p=p_F$ est la surface de Fermi.
 
 ![Comptage des états orbitaux dans l'espace des impulsions : les états à l'intérieur de la sphère de rayon pF sont occupés à température nulle, avec deux orientations de spin possibles par état orbital.](../photos/Fig1Fermi_Dirac.png)
 
@@ -107,7 +107,7 @@ Comme $g(\varepsilon)\propto\sqrt{\varepsilon}$, l'énergie moyenne par fermion 
 
 $$ P=\frac{2U}{3V}=\frac25n\varepsilon_F $$
 
-cette **pression de dégénérescence** ne vient pas de l'agitation thermique, mais de l'impossibilité de comprimer les fermions dans les mêmes états.
+Cette **pression de dégénérescence** ne vient pas de l'agitation thermique, mais de l'impossibilité de comprimer les fermions dans les mêmes états.
 
 On définit enfin la température de Fermi :
 
@@ -121,14 +121,9 @@ Ce n'est pas une température réelle du système, mais l'échelle à comparer �
 
 C'est le point essentiel. Chauffer un gaz de Fermi dégénéré ne met pas tous les fermions en mouvement thermique. Cela ne remue qu'une couche mince à la surface de la mer.
 
-La fraction de fermions thermiquement actifs est de l'ordre de $T/T_F$. Le potentiel chimique ne s'écarte que très peu de $\varepsilon_F$ :
+La fraction de fermions thermiquement actifs est de l'ordre de $T/T_F$. Le potentiel chimique ne s'écarte que très peu de $\varepsilon_F$ tant que $T\ll T_F$.
 
-$$ \mu(T)\simeq\varepsilon_F
-\left[1-\frac{\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right] $$
-
-tant que $T\ll T_F$.
-
-![Le saut à température nulle s'adoucit autour du potentiel chimique mu quand la température augmente sur une largeur de l'ordre de $k_BT$ autour de $\mu$.](../photos/Fig2Fermi_Dirac.png)
+![Le saut à température nulle s'adoucit autour du potentiel chimique $\mu$ quand la température augmente, sur une largeur de l'ordre de $k_BT$.](../photos/Fig2Fermi_Dirac.png)
 
 Le potentiel chimique est fixé par la conservation du nombre de particules, $N=\int_0^\infty g(\varepsilon)f(\varepsilon)\,d\varepsilon$. À basse température, le développement de Sommerfeld donne :
 

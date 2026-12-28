@@ -72,7 +72,7 @@
 <p>Pour le double pendule, on n&#39;a besoin que de deux nombres : les deux angles $\theta_1$ et $\theta_2$. On &#233;crit $L = T - V$, diff&#233;rence entre l&#39;&#233;nergie cin&#233;tique et l&#39;&#233;nergie potentielle, puis on applique une seule formule pour obtenir les deux &#233;quations du mouvement, sans jamais calculer les tensions.</p>
 <p><strong>L&#39;id&#233;e de l&#39;action</strong> C&#39;est un concept profond, dont le champ d&#39;application s&#39;&#233;tend au-del&#224; de la m&#233;canique classique.</p>
 <p>On d&#233;finit l&#39;<strong>action</strong> entre deux instants $t_1$ et $t_2$ :</p>
-<p>$$ S=\int_{t_1}^{t_2} L\,dt=\int_{t_1}^{t_2}(T-V)\,dt $$</p>
+<div class="math-display">$$S=\int_{t_1}^{t_2} L\,dt=\int_{t_1}^{t_2}(T-V)\,dt$$</div>
 <p>Le principe de moindre action, plus exactement principe d&#39;action stationnaire, dit :</p>
 <blockquote><p>Entre toutes les trajectoires imaginables qui relient la m&#234;me configuration de d&#233;part &#224; la m&#234;me configuration d&#39;arriv&#233;e, la trajectoire r&#233;ellement suivie est celle qui rend l&#39;action $S$ stationnaire.</p></blockquote>
 <p>Les &#233;quations de Lagrange sont exactement la traduction math&#233;matique de ce principe.</p>
@@ -80,9 +80,9 @@
 <p>Imaginez un cycliste qui part de chez lui &#224; midi et doit arriver chez sa tante &#224; 14 h pile, dans le m&#234;me village. Pendant ces deux heures, il gagne des points en s&#39;&#233;loignant de la mairie, mais il se fatigue comme le carr&#233; de sa vitesse. S&#39;il reste pr&#232;s de la mairie, il ne se fatigue pas mais ne gagne rien. S&#39;il part tr&#232;s loin, il gagne beaucoup de points, mais le retour en catastrophe lui co&#251;tera tr&#232;s cher, car rouler deux fois plus vite co&#251;te quatre fois plus cher. Le bon trajet est un compromis sur tout le parcours. Le lagrangien $L=T-V$ est ce bilan instantan&#233;, co&#251;t moins gain, et l&#39;action $S=\int L\,dt$ est le bilan total. La particule, elle, ne planifie rien : l&#39;analogie sert seulement &#224; comprendre la structure math&#233;matique.</p>
 <h4>Le changement de point de vue</h4>
 <p>En optimisation ordinaire, on cherche un nombre $x$ qui minimise une fonction $f(x)$. La condition est :</p>
-<p>$$f'(x)=0$$</p>
+<div class="math-display">$$f'(x)=0$$</div>
 <p>En calcul des variations, on cherche une <strong>fonction</strong> $q(t)$ qui rend stationnaire une <strong>fonctionnelle</strong>, c&#39;est-&#224;-dire un nombre qui d&#233;pend de toute la fonction :</p>
-<p>$$S[q]=\int_{t_1}^{t_2} F(q,\dot q,t)\,dt$$</p>
+<div class="math-display">$$S[q]=\int_{t_1}^{t_2} F(q,\dot q,t)\,dt$$</div>
 <p>Ici :</p>
 <ul>
 <li>$q(t)$ est la trajectoire, ou la courbe, inconnue ;</li>
@@ -92,40 +92,40 @@
 </ul>
 <p>En m&#233;canique, $F=L=T-V$. Pour le cycliste, $F$ est fatigue moins gain. Pour la brachistochrone, $F$ sera li&#233; au temps de parcours.</p>
 <p>On impose en g&#233;n&#233;ral les extr&#233;mit&#233;s :</p>
-<p>$$q(t_1)=q_1, \qquad q(t_2)=q_2$$</p>
+<div class="math-display">$$q(t_1)=q_1, \qquad q(t_2)=q_2$$</div>
 <p>Question : quelle fonction $q(t)$ rend $S[q]$ stationnaire ?</p>
 <h4>L&#39;id&#233;e : d&#233;former un peu la trajectoire</h4>
 <p>Supposons qu&#39;on ait une trajectoire candidate $q(t)$. On la d&#233;forme l&#233;g&#232;rement :</p>
-<p>$$q(t) \longrightarrow q(t)+\varepsilon\eta(t)$$</p>
+<div class="math-display">$$q(t) \longrightarrow q(t)+\varepsilon\eta(t)$$</div>
 <p>o&#249; :</p>
 <ul>
 <li>$\varepsilon$ est un petit nombre ;</li>
 <li>$\eta(t)$ est une d&#233;formation arbitraire, mais qui respecte les extr&#233;mit&#233;s fix&#233;es.</li>
 </ul>
 <p>Donc :</p>
-<p>$$\eta(t_1)=0, \qquad \eta(t_2)=0$$</p>
+<div class="math-display">$$\eta(t_1)=0, \qquad \eta(t_2)=0$$</div>
 <p>On ne d&#233;place ni le d&#233;part ni l&#39;arriv&#233;e. On d&#233;forme seulement l&#39;int&#233;rieur du trajet. Pour le cycliste : m&#234;me d&#233;part &#224; 12 h, m&#234;me arriv&#233;e &#224; 14 h, mais un itin&#233;raire l&#233;g&#232;rement diff&#233;rent entre les deux.</p>
 <p>On regarde alors comment $S$ change au premier ordre en $\varepsilon$. Si $q(t)$ est vraiment stationnaire, ce changement du premier ordre doit &#234;tre nul, quelle que soit la d&#233;formation $\eta(t)$.</p>
 <p>C&#39;est l&#39;analogue de $f'(x)=0$ : au minimum, une petite variation de $x$ ne change $f$ qu&#39;au second ordre.</p>
 <h4>Le calcul, une fois pour toutes</h4>
 <p>On &#233;crit :</p>
-<p>$$S(\varepsilon)=\int_{t_1}^{t_2} F(q+\varepsilon\eta,\dot q+\varepsilon\dot\eta,t)\,dt$$</p>
+<div class="math-display">$$S(\varepsilon)=\int_{t_1}^{t_2} F(q+\varepsilon\eta,\dot q+\varepsilon\dot\eta,t)\,dt$$</div>
 <p>On d&#233;rive par rapport &#224; $\varepsilon$, puis on fait $\varepsilon=0$ :</p>
-<p>$$\left.\frac{dS}{d\varepsilon}\right|_{\varepsilon=0}=\int_{t_1}^{t_2}\left(\frac{\partial F}{\partial q}\eta+\frac{\partial F}{\partial\dot q}\dot\eta\right)dt$$</p>
+<div class="math-display">$$\left.\frac{dS}{d\varepsilon}\right|_{\varepsilon=0}=\int_{t_1}^{t_2}\left(\frac{\partial F}{\partial q}\eta+\frac{\partial F}{\partial\dot q}\dot\eta\right)dt$$</div>
 <p>On veut que ce soit nul pour toute d&#233;formation $\eta$ nulle aux extr&#233;mit&#233;s.</p>
 <p>Le terme g&#234;nant est celui en $\dot\eta$, car on voudrait factoriser $\eta$ partout. On int&#232;gre par parties :</p>
-<p>$$\int_{t_1}^{t_2}\frac{\partial F}{\partial\dot q}\dot\eta\,dt=\left[\frac{\partial F}{\partial\dot q}\eta\right]_{t_1}^{t_2}-\int_{t_1}^{t_2}\frac{d}{dt}\left(\frac{\partial F}{\partial\dot q}\right)\eta\,dt$$</p>
+<div class="math-display">$$\int_{t_1}^{t_2}\frac{\partial F}{\partial\dot q}\dot\eta\,dt=\left[\frac{\partial F}{\partial\dot q}\eta\right]_{t_1}^{t_2}-\int_{t_1}^{t_2}\frac{d}{dt}\left(\frac{\partial F}{\partial\dot q}\right)\eta\,dt$$</div>
 <p>Le terme de bord est nul, parce que $\eta(t_1)=\eta(t_2)=0$. C&#39;est exactement l&#224; qu&#39;on utilise les extr&#233;mit&#233;s fix&#233;es.</p>
 <p>Il reste :</p>
-<p>$$\delta S=\int_{t_1}^{t_2}\left[\frac{\partial F}{\partial q}-\frac{d}{dt}\left(\frac{\partial F}{\partial\dot q}\right)\right]\eta(t)\,dt=0$$</p>
+<div class="math-display">$$\delta S=\int_{t_1}^{t_2}\left[\frac{\partial F}{\partial q}-\frac{d}{dt}\left(\frac{\partial F}{\partial\dot q}\right)\right]\eta(t)\,dt=0$$</div>
 <p>Et ceci doit &#234;tre vrai pour <strong>toute</strong> d&#233;formation $\eta(t)$.</p>
 <p>La seule fa&#231;on, c&#39;est que le crochet soit nul partout :</p>
-<p>$$\frac{d}{dt}\left(\frac{\partial F}{\partial\dot q}\right)-\frac{\partial F}{\partial q}=0$$</p>
+<div class="math-display">$$\frac{d}{dt}\left(\frac{\partial F}{\partial\dot q}\right)-\frac{\partial F}{\partial q}=0$$</div>
 <p>Voil&#224; l&#39;&#233;quation d&#39;Euler-Lagrange. En m&#233;canique, $F=L$, et on retrouve l&#39;&#233;quation de Lagrange.</p>
 <p>Le raisonnement intuitif est le suivant : si le crochet &#233;tait positif quelque part, on pourrait choisir une d&#233;formation $\eta$ concentr&#233;e l&#224;, positive, et $\delta S$ ne serait pas nul. Donc le crochet doit s&#39;annuler en chaque instant.</p>
 <h4>Le lagrangien</h4>
 <p>Pour les syst&#232;mes m&#233;caniques usuels, on d&#233;finit :</p>
-<p>$$ L = T - V $$</p>
+<div class="math-display">$$L = T - V$$</div>
 <p>o&#249; :</p>
 <ul>
 <li>$T$ est l&#39;&#233;nergie cin&#233;tique totale ;</li>
@@ -133,10 +133,10 @@
 </ul>
 <p>Attention au signe : c&#39;est bien $T-V$, pas $T+V$. L&#39;&#233;nergie m&#233;canique totale, elle, vaut $E=T+V$. Le lagrangien n&#39;est pas l&#39;&#233;nergie. C&#39;est un objet de calcul, mais un objet pratique et efficace.</p>
 <p>Toute la m&#233;canique du syst&#232;me est contenue dans une seule fonction :</p>
-<p>$$ L(q_1,\dots,q_n,\dot q_1,\dots,\dot q_n,t) $$</p>
+<div class="math-display">$$L(q_1,\dots,q_n,\dot q_1,\dots,\dot q_n,t)$$</div>
 <h4>Les &#233;quations de Lagrange</h4>
 <p>Pour chaque coordonn&#233;e g&#233;n&#233;ralis&#233;e $q_i$, on &#233;crit :</p>
-<p>$$ \frac{d}{dt}\left(\frac{\partial L}{\partial \dot q_i}\right)-\frac{\partial L}{\partial q_i}=0 $$</p>
+<div class="math-display">$$\frac{d}{dt}\left(\frac{\partial L}{\partial \dot q_i}\right)-\frac{\partial L}{\partial q_i}=0$$</div>
 <p>Il y a donc une &#233;quation par degr&#233; de libert&#233;.</p>
 <p>C&#39;est tout. Toute la m&#233;thode tient dans cette formule.</p>
 <p>La recette pratique devient :</p>
@@ -172,7 +172,7 @@
 <p>Reste une question plus profonde. M&#234;me si les lois classiques sont d&#233;terministes, nous ne connaissons jamais les conditions initiales parfaitement, et le chaos amplifie les plus petites erreurs. D&#233;terministe ne veut donc pas dire pr&#233;visible. Et la m&#233;canique quantique, o&#249; toutes les trajectoires contribuent avec un poids $e^{iS/\hbar}$, rouvre la question : l&#39;univers est-il, au fond, parfaitement d&#233;terministe, ou seulement en apparence &#224; notre &#233;chelle ? La m&#233;canique classique ne permet pas de trancher. Elle permet au moins de poser la question proprement.</p>
 <h4>Le rapprochement avec la m&#233;canique quantique est r&#233;el, mais pas l&#224; o&#249; on l&#39;attend</h4>
 <p>En m&#233;canique quantique, dans la formulation de Feynman, on calcule l&#39;amplitude de probabilit&#233; pour aller d&#39;un point de d&#233;part &#224; un point d&#39;arriv&#233;e en sommant sur <strong>toutes</strong> les trajectoires imaginables, chacune avec un poids :</p>
-<p>$$e^{iS/\hbar}$$</p>
+<div class="math-display">$$e^{iS/\hbar}$$</div>
 <p>o&#249; $S$ est pr&#233;cis&#233;ment l&#39;action classique $\int (T-V)\,dt$ de cette trajectoire.</p>
 <p>Toutes les trajectoires contribuent, mais elles interf&#232;rent. Quand $\hbar$ est tr&#232;s petit devant les actions en jeu, les contributions se d&#233;truisent presque toutes, sauf autour de la trajectoire o&#249; $S$ est stationnaire. On retrouve alors la trajectoire classique.</p>
 <p>Donc :</p>
@@ -192,31 +192,31 @@
 <p>Avec Lagrange, le pendule n&#39;a en r&#233;alit&#233; qu&#39;un seul degr&#233; de libert&#233;, son angle $\theta$. La longueur du fil est fixe, le calcul de la tension n&#39;est pas n&#233;cessaire pour d&#233;crire le mouvement.</p>
 <p>Masse $m$, longueur $\ell$, angle $\theta$ par rapport &#224; la verticale.</p>
 <p>La vitesse vaut $\ell\dot\theta$, donc :</p>
-<p>$$ T=\frac12 m\ell^2\dot\theta^2 $$</p>
+<div class="math-display">$$T=\frac12 m\ell^2\dot\theta^2$$</div>
 <p>Si on prend l&#39;origine des potentiels au point le plus bas :</p>
-<p>$$ V=mg\ell(1-\cos\theta) $$</p>
+<div class="math-display">$$V=mg\ell(1-\cos\theta)$$</div>
 <p>&#192; une constante pr&#232;s, on peut aussi &#233;crire $V=-mg\ell\cos\theta$. Une constante dans $V$ ne change pas les &#233;quations, car elle dispara&#238;t quand on d&#233;rive.</p>
 <p>Donc :</p>
-<p>$$ L=\frac12 m\ell^2\dot\theta^2+mg\ell\cos\theta $$</p>
+<div class="math-display">$$L=\frac12 m\ell^2\dot\theta^2+mg\ell\cos\theta$$</div>
 <p>Lagrange pour $q=\theta$ :</p>
-<p>$$ \frac{\partial L}{\partial \dot\theta}=m\ell^2\dot\theta, \qquad \frac{d}{dt}\left(\frac{\partial L}{\partial \dot\theta}\right)=m\ell^2\ddot\theta, \qquad \frac{\partial L}{\partial\theta}=-mg\ell\sin\theta $$</p>
+<div class="math-display">$$\frac{\partial L}{\partial \dot\theta}=m\ell^2\dot\theta, \qquad \frac{d}{dt}\left(\frac{\partial L}{\partial \dot\theta}\right)=m\ell^2\ddot\theta, \qquad \frac{\partial L}{\partial\theta}=-mg\ell\sin\theta$$</div>
 <p>Donc :</p>
-<p>$$ m\ell^2\ddot\theta+mg\ell\sin\theta=0 $$</p>
+<div class="math-display">$$m\ell^2\ddot\theta+mg\ell\sin\theta=0$$</div>
 <p>soit :</p>
-<p>$$ \ddot\theta+\frac{g}{\ell}\sin\theta=0 $$</p>
+<div class="math-display">$$\ddot\theta+\frac{g}{\ell}\sin\theta=0$$</div>
 <p>C&#39;est l&#39;&#233;quation exacte du pendule, sans approximation des petits angles, et sans jamais avoir calcul&#233; la tension du fil.</p>
 <p>Si $\theta$ est petit, $\sin\theta\simeq\theta$, et on retrouve l&#39;oscillateur harmonique :</p>
-<p>$$ \ddot\theta+\frac{g}{\ell}\theta\simeq 0 $$</p>
+<div class="math-display">$$\ddot\theta+\frac{g}{\ell}\theta\simeq 0$$</div>
 <p>Remarquez le point essentiel : la non-lin&#233;arit&#233; du pendule tient dans ce $\sin\theta$. C&#39;est elle qui, dans le double pendule, finira par produire le chaos.</p>
 <h4>L&#39;oscillateur harmonique</h4>
 <p>Masse $m$, ressort de raideur $k$, position $x$ compt&#233;e depuis l&#39;&#233;quilibre.</p>
-<p>$$ T=\frac12 m\dot x^2, \qquad V=\frac12 kx^2 $$</p>
+<div class="math-display">$$T=\frac12 m\dot x^2, \qquad V=\frac12 kx^2$$</div>
 <p>Donc :</p>
-<p>$$ L=\frac12 m\dot x^2-\frac12 kx^2 $$</p>
+<div class="math-display">$$L=\frac12 m\dot x^2-\frac12 kx^2$$</div>
 <p>On applique Lagrange pour $q=x$ :</p>
-<p>$$ \frac{\partial L}{\partial \dot x}=m\dot x, \qquad \frac{d}{dt}\left(\frac{\partial L}{\partial \dot x}\right)=m\ddot x, \qquad \frac{\partial L}{\partial x}=-kx $$</p>
+<div class="math-display">$$\frac{\partial L}{\partial \dot x}=m\dot x, \qquad \frac{d}{dt}\left(\frac{\partial L}{\partial \dot x}\right)=m\ddot x, \qquad \frac{\partial L}{\partial x}=-kx$$</div>
 <p>Donc :</p>
-<p>$$ m\ddot x+kx=0 $$</p>
+<div class="math-display">$$m\ddot x+kx=0$$</div>
 <p>On retrouve l&#39;&#233;quation connue. Rien de nouveau ici, sinon la m&#233;thode.</p>
 <h4>Le double pendule</h4>
 <p>Ici, la deuxi&#232;me masse est accroch&#233;e &#224; la premi&#232;re. Ce n&#39;est pas deux pendules coupl&#233;s par un ressort : le couplage viendra surtout de l&#39;&#233;nergie cin&#233;tique, via un terme crois&#233; en $\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$.</p>
@@ -229,62 +229,62 @@
 <li>$\theta_2$ : angle de la deuxi&#232;me tige par rapport &#224; la verticale descendante.</li>
 </ul>
 <p>Il y a 2 degr&#233;s de libert&#233; :</p>
-<p>$$q_1=\theta_1, \qquad q_2=\theta_2$$</p>
+<div class="math-display">$$q_1=\theta_1, \qquad q_2=\theta_2$$</div>
 <p>On place l&#39;origine au pivot fixe, $x$ horizontal, $y$ vertical vers le haut.</p>
 <p>Positions :</p>
-<p>$$x_1=\ell_1\sin\theta_1, \qquad y_1=-\ell_1\cos\theta_1$$</p>
-<p>$$x_2=\ell_1\sin\theta_1+\ell_2\sin\theta_2, \qquad y_2=-\ell_1\cos\theta_1-\ell_2\cos\theta_2$$</p>
+<div class="math-display">$$x_1=\ell_1\sin\theta_1, \qquad y_1=-\ell_1\cos\theta_1$$</div>
+<div class="math-display">$$x_2=\ell_1\sin\theta_1+\ell_2\sin\theta_2, \qquad y_2=-\ell_1\cos\theta_1-\ell_2\cos\theta_2$$</div>
 <h4>2. &#201;nergie cin&#233;tique T</h4>
-<p>$$v_1^2=\ell_1^2\dot\theta_1^2$$</p>
-<p>$$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
+<div class="math-display">$$v_1^2=\ell_1^2\dot\theta_1^2$$</div>
+<div class="math-display">$$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</div>
 <p><strong>Pourquoi ce terme crois&#233; ?</strong></p>
 <p>La vitesse de $m_2$ se d&#233;compose en :</p>
-<p>$$\vec v_2 = \vec v_1 + \vec v_{2/1}$$</p>
+<div class="math-display">$$\vec v_2 = \vec v_1 + \vec v_{2/1}$$</div>
 <p>o&#249; $\vec v_{2/1}$ est la vitesse de $m_2$ par rapport &#224; $m_1$, c&#39;est-&#224;-dire la vitesse due &#224; la rotation de la deuxi&#232;me tige autour de $m_1$.</p>
 <p>Les vecteurs sont tangents aux deux tiges. Leur produit scalaire vaut :</p>
-<p>$$\vec v_1\cdot\vec v_{2/1}=\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
+<div class="math-display">$$\vec v_1\cdot\vec v_{2/1}=\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</div>
 <p>En effet, l&#39;angle entre les directions tangentes est le m&#234;me que l&#39;angle entre les deux tiges, &#224; un signe pr&#232;s :</p>
-<p>$$\theta_1-\theta_2$$</p>
+<div class="math-display">$$\theta_1-\theta_2$$</div>
 <p>La relation $\vec v_2=\vec v_1+\vec v_{2/1}$ donne alors :</p>
-<p>$$v_2^2=v_1^2+v_{2/1}^2+2\vec v_1\cdot\vec v_{2/1}$$</p>
+<div class="math-display">$$v_2^2=v_1^2+v_{2/1}^2+2\vec v_1\cdot\vec v_{2/1}$$</div>
 <p>Avec $v_1^2=\ell_1^2\dot\theta_1^2$ et $v_{2/1}^2=\ell_2^2\dot\theta_2^2$, on obtient :</p>
-<p>$$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
+<div class="math-display">$$v_2^2=\ell_1^2\dot\theta_1^2+\ell_2^2\dot\theta_2^2+2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</div>
 <p>Le terme crois&#233; en $\cos(\theta_1-\theta_2)$ est le cœur du couplage. Il dit que la vitesse de $m_2$ d&#233;pend de l&#39;angle relatif des deux tiges.</p>
 <p>Donc :</p>
-<p>$$T=\frac12(m_1+m_2)\ell_1^2\dot\theta_1^2+\frac12m_2\ell_2^2\dot\theta_2^2+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
+<div class="math-display">$$T=\frac12(m_1+m_2)\ell_1^2\dot\theta_1^2+\frac12m_2\ell_2^2\dot\theta_2^2+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)$$</div>
 <h4>3. &#201;nergie potentielle V</h4>
 <p>Avec $y$ vers le haut, $V=mgy$ :</p>
-<p>$$V=-(m_1+m_2)g\ell_1\cos\theta_1-m_2g\ell_2\cos\theta_2$$</p>
+<div class="math-display">$$V=-(m_1+m_2)g\ell_1\cos\theta_1-m_2g\ell_2\cos\theta_2$$</div>
 <h4>4. Le lagrangien L=T-V</h4>
-<p>$$L=\frac12(m_1+m_2)\ell_1^2\dot\theta_1^2+\frac12m_2\ell_2^2\dot\theta_2^2+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)+(m_1+m_2)g\ell_1\cos\theta_1+m_2g\ell_2\cos\theta_2$$</p>
+<div class="math-display">$$L=\frac12(m_1+m_2)\ell_1^2\dot\theta_1^2+\frac12m_2\ell_2^2\dot\theta_2^2+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\cos(\theta_1-\theta_2)+(m_1+m_2)g\ell_1\cos\theta_1+m_2g\ell_2\cos\theta_2$$</div>
 <p>L est consid&#233;r&#233;e ensuite comme une fonction de quatre variables ind&#233;pendantes : $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$.</p>
 <p>On va appliquer deux fois :</p>
-<p>$$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot q_i}\right)-\frac{\partial L}{\partial q_i}=0$$</p>
+<div class="math-display">$$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot q_i}\right)-\frac{\partial L}{\partial q_i}=0$$</div>
 <h4>5. &#201;quation pour $\theta_1$</h4>
 <p>D&#39;abord la d&#233;riv&#233;e partielle par rapport &#224; $\dot\theta_1$, en gardant $\theta_1,\theta_2,\dot\theta_2$ constants :</p>
-<p>$$\frac{\partial L}{\partial\dot\theta_1}=(m_1+m_2)\ell_1^2\dot\theta_1+m_2\ell_1\ell_2\dot\theta_2\cos(\theta_1-\theta_2)$$</p>
+<div class="math-display">$$\frac{\partial L}{\partial\dot\theta_1}=(m_1+m_2)\ell_1^2\dot\theta_1+m_2\ell_1\ell_2\dot\theta_2\cos(\theta_1-\theta_2)$$</div>
 <p>C&#39;est le moment conjugu&#233; $p_1$. Remarquez qu&#39;il ne d&#233;pend pas seulement de $\dot\theta_1$ : il contient aussi $\dot\theta_2$. Les deux pendules sont coupl&#233;s d&#232;s le niveau des moments.</p>
 <p>Ensuite, d&#233;riv&#233;e totale par rapport au temps, le long du mouvement r&#233;el :</p>
-<p>$$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot\theta_1}\right)=(m_1+m_2)\ell_1^2\ddot\theta_1+m_2\ell_1\ell_2\ddot\theta_2\cos(\theta_1-\theta_2)-m_2\ell_1\ell_2\dot\theta_2\sin(\theta_1-\theta_2)(\dot\theta_1-\dot\theta_2)$$</p>
+<div class="math-display">$$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot\theta_1}\right)=(m_1+m_2)\ell_1^2\ddot\theta_1+m_2\ell_1\ell_2\ddot\theta_2\cos(\theta_1-\theta_2)-m_2\ell_1\ell_2\dot\theta_2\sin(\theta_1-\theta_2)(\dot\theta_1-\dot\theta_2)$$</div>
 <p>Puis la d&#233;riv&#233;e partielle par rapport &#224; $\theta_1$, en gardant $\dot\theta_1,\dot\theta_2,\theta_2$ constants :</p>
-<p>$$\frac{\partial L}{\partial\theta_1}=-m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\sin(\theta_1-\theta_2)-(m_1+m_2)g\ell_1\sin\theta_1$$</p>
+<div class="math-display">$$\frac{\partial L}{\partial\theta_1}=-m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\sin(\theta_1-\theta_2)-(m_1+m_2)g\ell_1\sin\theta_1$$</div>
 <p>On soustrait, et apr&#232;s simplification des termes en $\dot\theta_1\dot\theta_2$, on obtient la premi&#232;re &#233;quation du mouvement :</p>
-<p>$$(m_1+m_2)\ell_1\ddot\theta_1+m_2\ell_2\ddot\theta_2\cos(\theta_1-\theta_2)+m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)+(m_1+m_2)g\sin\theta_1=0$$</p>
+<div class="math-display">$$(m_1+m_2)\ell_1\ddot\theta_1+m_2\ell_2\ddot\theta_2\cos(\theta_1-\theta_2)+m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)+(m_1+m_2)g\sin\theta_1=0$$</div>
 <h4>6. &#201;quation pour $\theta_2$</h4>
 <p>M&#234;me m&#233;thode.</p>
 <p>D&#233;riv&#233;e partielle par rapport &#224; $\dot\theta_2$, &#224; $\theta_1,\theta_2,\dot\theta_1$ constants :</p>
-<p>$$\frac{\partial L}{\partial\dot\theta_2}=m_2\ell_2^2\dot\theta_2+m_2\ell_1\ell_2\dot\theta_1\cos(\theta_1-\theta_2)$$</p>
+<div class="math-display">$$\frac{\partial L}{\partial\dot\theta_2}=m_2\ell_2^2\dot\theta_2+m_2\ell_1\ell_2\dot\theta_1\cos(\theta_1-\theta_2)$$</div>
 <p>D&#233;riv&#233;e totale en temps :</p>
-<p>$$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot\theta_2}\right)=m_2\ell_2^2\ddot\theta_2+m_2\ell_1\ell_2\ddot\theta_1\cos(\theta_1-\theta_2)-m_2\ell_1\ell_2\dot\theta_1\sin(\theta_1-\theta_2)(\dot\theta_1-\dot\theta_2)$$</p>
+<div class="math-display">$$\frac{d}{dt}\left(\frac{\partial L}{\partial\dot\theta_2}\right)=m_2\ell_2^2\ddot\theta_2+m_2\ell_1\ell_2\ddot\theta_1\cos(\theta_1-\theta_2)-m_2\ell_1\ell_2\dot\theta_1\sin(\theta_1-\theta_2)(\dot\theta_1-\dot\theta_2)$$</div>
 <p>D&#233;riv&#233;e partielle par rapport &#224; $\theta_2$, &#224; $\dot\theta_1,\dot\theta_2,\theta_1$ constants. Attention au signe : d&#233;river $\cos(\theta_1-\theta_2)$ par rapport &#224; $\theta_2$ donne $+\sin(\theta_1-\theta_2)$.</p>
-<p>$$\frac{\partial L}{\partial\theta_2}=+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\sin(\theta_1-\theta_2)-m_2g\ell_2\sin\theta_2$$</p>
+<div class="math-display">$$\frac{\partial L}{\partial\theta_2}=+m_2\ell_1\ell_2\dot\theta_1\dot\theta_2\sin(\theta_1-\theta_2)-m_2g\ell_2\sin\theta_2$$</div>
 <p>Apr&#232;s soustraction et simplification, deuxi&#232;me &#233;quation du mouvement :</p>
-<p>$$\ell_2\ddot\theta_2+\ell_1\ddot\theta_1\cos(\theta_1-\theta_2)-\ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)+g\sin\theta_2=0$$</p>
+<div class="math-display">$$\ell_2\ddot\theta_2+\ell_1\ddot\theta_1\cos(\theta_1-\theta_2)-\ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)+g\sin\theta_2=0$$</div>
 <h4>7. R&#233;sultat</h4>
 <p>Les deux &#233;quations sont <strong>coupl&#233;es</strong> : $\ddot\theta_1$ d&#233;pend de $\ddot\theta_2$, et r&#233;ciproquement. Elles sont aussi <strong>non lin&#233;aires</strong> : $\sin\theta_1$, $\sin\theta_2$, $\cos(\theta_1-\theta_2)$, $\dot\theta_1^2$, $\dot\theta_2^2$.</p>
 <p>C&#39;est cette non-lin&#233;arit&#233; qui rend le chaos possible &#224; grande amplitude.</p>
 <p>Pour une simulation, on les r&#233;&#233;crit sous forme matricielle, afin d&#39;isoler $\ddot\theta_1$ et $\ddot\theta_2$ &#224; chaque pas de temps :</p>
-<p>$$\begin{pmatrix} (m_1+m_2)\ell_1 & m_2\ell_2\cos(\theta_1-\theta_2) \\ \ell_1\cos(\theta_1-\theta_2) & \ell_2 \end{pmatrix} \begin{pmatrix} \ddot\theta_1 \\ \ddot\theta_2 \end{pmatrix} = \begin{pmatrix} -m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)-(m_1+m_2)g\sin\theta_1 \\ \ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)-g\sin\theta_2 \end{pmatrix}$$</p>
+<div class="math-display">$$\begin{pmatrix} (m_1+m_2)\ell_1 & m_2\ell_2\cos(\theta_1-\theta_2) \\ \ell_1\cos(\theta_1-\theta_2) & \ell_2 \end{pmatrix} \begin{pmatrix} \ddot\theta_1 \\ \ddot\theta_2 \end{pmatrix} = \begin{pmatrix} -m_2\ell_2\dot\theta_2^2\sin(\theta_1-\theta_2)-(m_1+m_2)g\sin\theta_1 \\ \ell_1\dot\theta_1^2\sin(\theta_1-\theta_2)-g\sin\theta_2 \end{pmatrix}$$</div>
 <p>&#192; chaque instant, connaissant $\theta_1,\theta_2,\dot\theta_1,\dot\theta_2$, on inverse cette matrice $2\times2$, on obtient les acc&#233;l&#233;rations angulaires, et on avance d&#39;un petit pas de temps. C&#39;est exactement ce que fait le programme de simulation ci-dessous.</p>
 <h4>V&#233;rification rapide</h4>
 <p>Si les angles sont petits, $\sin\theta\simeq\theta$, $\cos(\theta_1-\theta_2)\simeq1$, et les termes en $\dot\theta^2$ sont n&#233;gligeables au second ordre. Les &#233;quations deviennent lin&#233;aires : on retrouve deux oscillateurs coupl&#233;s, avec modes normaux et battements, sans chaos.</p>

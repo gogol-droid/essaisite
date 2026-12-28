@@ -35,7 +35,7 @@
 <p>Imaginons un gaz parfait constitu&#233; de $N$ particules.</p>
 <p>Pour d&#233;crire compl&#232;tement son &#233;tat microscopique classique, il faudrait conna&#238;tre les positions et les quantit&#233;s de mouvement de toutes les particules.</p>
 <p>Un micro-&#233;tat est donc repr&#233;sent&#233; par un point dans un espace &#224; $6N$ dimensions, appel&#233; <strong>espace des phases</strong> :</p>
-<p>$$ \Gamma=(\vec r_1,\ldots,\vec r_N,\vec p_1,\ldots,\vec p_N) $$</p>
+<div class="math-display">$$\Gamma=(\vec r_1,\ldots,\vec r_N,\vec p_1,\ldots,\vec p_N)$$</div>
 <p>Chaque point de cet espace correspond &#224; une configuration microscopique possible.</p>
 <p>&#192; notre &#233;chelle, nous ne mesurons pourtant que quelques grandeurs globales :</p>
 <ul>
@@ -59,25 +59,25 @@
 <h3>2. Entropie et multiplicit&#233; des configurations</h3>
 <h4>D&#39;o&#249; vient la notion d&#39;entropie ?</h4>
 <p>L&#39;entropie n&#39;a pas d&#39;abord &#233;t&#233; d&#233;finie &#224; partir des atomes. En 1865, Rudolf Clausius l&#39;introduit en thermodynamique macroscopique. Pour une transformation r&#233;versible, sa variation est :</p>
-<p>$$ dS = \frac{\delta Q_{\mathrm{rev}}}{T} $$</p>
+<div class="math-display">$$ dS = \frac{\delta Q_{\mathrm{rev}}}{T} $$</div>
 <p>Cette d&#233;finition est tr&#232;s efficace, mais elle laisse une question sans r&#233;ponse : pourquoi l&#39;entropie augmente-t-elle dans les processus irr&#233;versibles, alors que les lois microscopiques de la m&#233;canique sont r&#233;versibles ? Si l&#39;on renversait instantan&#233;ment les vitesses de toutes les mol&#233;cules d&#39;un gaz qui vient de se d&#233;tendre, la m&#233;canique classique pr&#233;voit qu&#39;il referait son histoire en sens inverse.</p>
 <p>La r&#233;ponse de Ludwig Boltzmann consiste &#224; changer le statut du second principe. Le retour en arri&#232;re n&#39;est pas interdit, il est seulement extraordinairement improbable. Si les micro-&#233;tats accessibles sont &#233;quiprobables, la probabilit&#233; d&#39;un macro-&#233;tat est proportionnelle au nombre $\Omega$ de micro-&#233;tats qui le r&#233;alisent. L&#39;&#233;quilibre correspond donc au macro-&#233;tat qui poss&#232;de, de tr&#232;s loin, le plus grand nombre de r&#233;alisations microscopiques.</p>
 <h4>Pourquoi un logarithme ?</h4>
 <p>Consid&#233;rons un syst&#232;me isol&#233; dont l&#39;&#233;nergie est fix&#233;e. On peut associer &#224; chaque macro-&#233;tat un nombre $\Omega$ de micro-&#233;tats compatibles avec les contraintes impos&#233;es.</p>
 <p>Nous cherchons une fonction $S(\Omega)$ croissante, et telle que l&#39;entropie de deux syst&#232;mes ind&#233;pendants soit la somme de leurs entropies. Or les nombres de configurations se multiplient, alors que les entropies s&#39;additionnent :</p>
-<p>$$ \Omega_{AB}=\Omega_A\Omega_B \qquad S_{AB}=S_A+S_B $$</p>
+<div class="math-display">$$ \Omega_{AB}=\Omega_A\Omega_B \qquad S_{AB}=S_A+S_B $$</div>
 <p>Il faut donc une fonction qui transforme une multiplication en addition. &#192; une constante multiplicative pr&#232;s, c&#39;est le logarithme :</p>
-<p>$$ \boxed{S=k_B\ln\Omega} $$</p>
+<div class="math-display">$$ \boxed{S=k_B\ln\Omega} $$</div>
 <p>o&#249; $k_B$ est la constante de Boltzmann. Boltzmann avait &#233;tabli que $S$ est proportionnelle &#224; $\ln\Omega$ ; l&#39;&#233;criture avec la constante $k_B$ est due &#224; Max Planck. Cette constante relie le comptage microscopique, sans dimension, aux unit&#233;s de l&#39;entropie thermodynamique, et elle fixe l&#39;&#233;chelle de temp&#233;rature.</p>
 <figure class="topic-figure"><img class="topic-image" src="../photos/Fig1ThermostatEntropie.png" alt="Pour deux syst&#232;mes ind&#233;pendants, les configurations se multiplient et les entropies s’additionnent." loading="lazy"><figcaption>Pour deux syst&#232;mes ind&#233;pendants, les configurations se multiplient et les entropies s’additionnent.</figcaption></figure>
 <p>Un contr&#244;le simple permet de v&#233;rifier la coh&#233;rence des deux descriptions. Lorsqu&#39;un gaz se d&#233;tend en doublant son volume, le nombre de configurations de positions est multipli&#233; par $2^N$, donc :</p>
-<p>$$ \Delta S=Nk_B\ln 2 $$</p>
+<div class="math-display">$$ \Delta S=Nk_B\ln 2 $$</div>
 <figure class="topic-figure"><img class="topic-image" src="../photos/Fig2ThermostatEntropie.png" alt="Doubler le volume double le nombre de positions accessibles &#224; chaque particule ; pour (N) particules, le nombre de configurations est multipli&#233; par (2^N)." loading="lazy"><figcaption>Doubler le volume double le nombre de positions accessibles &#224; chaque particule ; pour (N) particules, le nombre de configurations est multipli&#233; par (2^N).</figcaption></figure>
 <p>Le calcul thermodynamique, en suivant un chemin isotherme r&#233;versible entre les m&#234;mes &#233;tats, donne pour un gaz parfait $\Delta S=\int P\,dV/T=Nk_B\ln 2$. Les deux descriptions co&#239;ncident.</p>
 <p>L&#39;entropie mesure ainsi, &#224; une constante fondamentale pr&#232;s, le logarithme du nombre de configurations microscopiques compatibles avec la description macroscopique retenue. Pour un syst&#232;me classique, l&#39;espace des phases est continu : $\Omega$ doit alors &#234;tre d&#233;fini &#224; partir d&#39;une mesure convenablement normalis&#233;e de la r&#233;gion accessible, et ne d&#233;signe pas le d&#233;nombrement litt&#233;ral de points.</p>
 <h4>Le deuxi&#232;me principe retrouve une interpr&#233;tation microscopique</h4>
 <p>Lorsqu&#39;un syst&#232;me isol&#233; &#233;volue spontan&#233;ment vers l&#39;&#233;quilibre, il tend vers les macro-&#233;tats qui correspondent au plus grand nombre de micro-&#233;tats. On retrouve ainsi le deuxi&#232;me principe de la thermodynamique :</p>
-<p>$$ \boxed{\Delta S_{\mathrm{total}}\geq 0} $$</p>
+<div class="math-display">$$\boxed{\Delta S_{\mathrm{total}}\geq 0}$$</div>
 <p>L&#39;entropie d&#39;&#233;quilibre correspond au maximum compatible avec les contraintes impos&#233;es.</p>
 <p>Il ne s&#39;agit pas d&#39;une interdiction absolue des fluctuations vers des &#233;tats moins probables. C&#39;est une propri&#233;t&#233; statistique : pour un syst&#232;me macroscopique, les &#233;carts importants &#224; l&#39;&#233;quilibre sont extraordinairement improbables.</p>
 <p><strong>&#192; retenir :</strong> l&#39;entropie n&#39;est pas simplement une mesure du d&#233;sordre. Elle caract&#233;rise la multiplicit&#233; des configurations microscopiques compatibles avec la description macroscopique retenue.</p>
@@ -85,17 +85,17 @@
 <p>La temp&#233;rature poss&#232;de une interpr&#233;tation particuli&#232;rement int&#233;ressante en physique statistique.</p>
 <p>Imaginons deux syst&#232;mes A et B, isol&#233;s de l&#39;ext&#233;rieur, mais pouvant &#233;changer de l&#39;&#233;nergie. Leurs volumes et leurs nombres de particules sont maintenus fixes.</p>
 <p>Leur &#233;nergie totale est conserv&#233;e :</p>
-<p>$$ U_A+U_B=U_{\mathrm{total}} $$</p>
+<div class="math-display">$$U_A+U_B=U_{\mathrm{total}}$$</div>
 <p>L&#39;entropie totale s&#39;&#233;crit :</p>
-<p>$$ S_{\mathrm{total}}=S_A(U_A)+S_B(U_B) $$</p>
+<div class="math-display">$$S_{\mathrm{total}}=S_A(U_A)+S_B(U_B)$$</div>
 <p>&#192; l&#39;&#233;quilibre, l&#39;entropie totale est maximale par rapport aux &#233;changes d&#39;&#233;nergie. Comme $dU_B=-dU_A$, la condition de stationnarit&#233; donne :</p>
-<p>$$ dS_{\mathrm{total}} =\left[ \left(\frac{\partial S_A}{\partial U_A}\right)_{V_A,N_A} -\left(\frac{\partial S_B}{\partial U_B}\right)_{V_B,N_B} \right]dU_A=0 $$</p>
+<div class="math-display">$$dS_{\mathrm{total}} =\left[ \left(\frac{\partial S_A}{\partial U_A}\right)_{V_A,N_A} -\left(\frac{\partial S_B}{\partial U_B}\right)_{V_B,N_B} \right]dU_A=0$$</div>
 <p>pour toute variation admissible $dU_A$. Par cons&#233;quent :</p>
-<p>$$ \left(\frac{\partial S_A}{\partial U_A}\right)_{V_A,N_A} =\left(\frac{\partial S_B}{\partial U_B}\right)_{V_B,N_B} $$</p>
+<div class="math-display">$$\left(\frac{\partial S_A}{\partial U_A}\right)_{V_A,N_A} =\left(\frac{\partial S_B}{\partial U_B}\right)_{V_B,N_B}$$</div>
 <p>Avec la d&#233;finition thermodynamique</p>
-<p>$$ \frac{1}{T}=\left(\frac{\partial S}{\partial U}\right)_{V,N} $$</p>
+<div class="math-display">$$\frac{1}{T}=\left(\frac{\partial S}{\partial U}\right)_{V,N}$$</div>
 <p>on retrouve bien :</p>
-<p>$$ \boxed{T_A=T_B} $$</p>
+<div class="math-display">$$\boxed{T_A=T_B}$$</div>
 <p>Cette d&#233;monstration montre que la temp&#233;rature n&#39;est pas une grandeur arbitrairement introduite pour d&#233;crire l&#39;agitation thermique. Elle appara&#238;t naturellement lorsqu&#39;on recherche l&#39;&#233;quilibre statistique de deux syst&#232;mes capables d&#39;&#233;changer de l&#39;&#233;nergie.</p>
 <p>Elle permet &#233;galement de comprendre pourquoi la temp&#233;rature caract&#233;rise une propri&#233;t&#233; collective d&#39;un tr&#232;s grand nombre de particules.</p>
 <h3>4. Les ensembles statistiques</h3>
@@ -114,29 +114,29 @@
 <p>Le syst&#232;me est en contact avec un thermostat. Son &#233;nergie peut fluctuer, mais sa temp&#233;rature est impos&#233;e.</p>
 <p>Pourquoi la probabilit&#233; d&#39;un micro-&#233;tat d&#233;pend-elle exponentiellement de son &#233;nergie ? Pour le comprendre, consid&#233;rons ensemble le syst&#232;me et le thermostat. Supposons le couplage faible, de sorte que leurs &#233;nergies s&#39;additionnent, et l&#39;ensemble isol&#233;, d&#39;&#233;nergie totale $E_{\mathrm{tot}}$. Le thermostat joue le r&#244;le d&#39;un r&#233;servoir immense.</p>
 <p>Si le syst&#232;me est dans un micro-&#233;tat $i$ d&#39;&#233;nergie $E_i$, il reste $E_{\mathrm{tot}}-E_i$ pour le r&#233;servoir. Le nombre de configurations du r&#233;servoir compatibles avec cet &#233;tat est proportionnel &#224; $\Omega_R(E_{\mathrm{tot}}-E_i)$, donc :</p>
-<p>$$ p_i \propto \Omega_R(E_{\mathrm{tot}}-E_i)=\exp\left(\frac{S_R(E_{\mathrm{tot}}-E_i)}{k_B}\right) $$</p>
+<div class="math-display">$$ p_i \propto \Omega_R(E_{\mathrm{tot}}-E_i)=\exp\left(\frac{S_R(E_{\mathrm{tot}}-E_i)}{k_B}\right) $$</div>
 <p>Le r&#233;servoir &#233;tant immense, pr&#233;lever l&#39;&#233;nergie $E_i$ modifie tr&#232;s peu sa temp&#233;rature. On peut donc d&#233;velopper son entropie au premier ordre :</p>
-<p>$$ S_R(E_{\mathrm{tot}}-E_i)\simeq S_R(E_{\mathrm{tot}})-\frac{E_i}{T} $$</p>
+<div class="math-display">$$ S_R(E_{\mathrm{tot}}-E_i)\simeq S_R(E_{\mathrm{tot}})-\frac{E_i}{T} $$</div>
 <p>car $\left(\frac{\partial S_R}{\partial E_R}\right)_{V_R,N_R}=\frac{1}{T}$. Le premier terme est le m&#234;me pour tous les &#233;tats $i$ : le facteur correspondant se simplifie lorsqu&#39;on normalise les probabilit&#233;s. Il reste le poids de Boltzmann :</p>
-<p>$$ p_i \propto e^{-\beta E_i} \qquad \beta=\frac{1}{k_BT} $$</p>
+<div class="math-display">$$ p_i \propto e^{-\beta E_i} \qquad \beta=\frac{1}{k_BT} $$</div>
 <p>Il ne reste qu&#39;&#224; imposer $\sum_i p_i=1$. On d&#233;finit donc la fonction de partition :</p>
-<p>$$ Z=\sum_i e^{-\beta E_i} $$</p>
+<div class="math-display">$$ Z=\sum_i e^{-\beta E_i} $$</div>
 <p>et la probabilit&#233; du micro-&#233;tat $i$ s&#39;&#233;crit :</p>
-<p>$$ \boxed{p_i=\frac{1}{Z}e^{-\beta E_i}} $$</p>
+<div class="math-display">$$ \boxed{p_i=\frac{1}{Z}e^{-\beta E_i}} $$</div>
 <p>$Z$ n&#39;est donc pas introduite arbitrairement : c&#39;est le d&#233;nominateur impos&#233; par la normalisation des probabilit&#233;s. Son nom allemand, <em>Zustandssumme</em>, signifie &#171; somme sur les &#233;tats &#187;.</p>
 <p>Les &#233;tats de faible &#233;nergie sont statistiquement favoris&#233;s, mais les &#233;tats de plus haute &#233;nergie restent accessibles avec une probabilit&#233; qui d&#233;pend de la temp&#233;rature.</p>
 <h4>L&#39;ensemble grand canonique</h4>
 <p>Le syst&#232;me peut &#233;changer &#224; la fois de l&#39;&#233;nergie et des particules avec son environnement. La temp&#233;rature et le potentiel chimique sont impos&#233;s.</p>
 <p>Reprenons le raisonnement du r&#233;servoir. Si le syst&#232;me est dans un micro-&#233;tat $i$ d&#39;&#233;nergie $E_i$ et contenant $N_i$ particules, il reste $E_{\mathrm{tot}}-E_i$ et $N_{\mathrm{tot}}-N_i$ pour le r&#233;servoir. Donc :</p>
-<p>$$ p_i \propto \exp\left(\frac{S_R(E_{\mathrm{tot}}-E_i,N_{\mathrm{tot}}-N_i)}{k_B}\right) $$</p>
+<div class="math-display">$$ p_i \propto \exp\left(\frac{S_R(E_{\mathrm{tot}}-E_i,N_{\mathrm{tot}}-N_i)}{k_B}\right) $$</div>
 <p>Le r&#233;servoir &#233;tant immense, on d&#233;veloppe son entropie au premier ordre. Comme $dS=\frac{1}{T}dU+\frac{P}{T}dV-\frac{\mu}{T}dN$, on a $\left(\frac{\partial S_R}{\partial E_R}\right)=\frac{1}{T}$ et $\left(\frac{\partial S_R}{\partial N_R}\right)=-\frac{\mu}{T}$, d&#39;o&#249; :</p>
-<p>$$ S_R(E_{\mathrm{tot}}-E_i,N_{\mathrm{tot}}-N_i)\simeq S_R(E_{\mathrm{tot}},N_{\mathrm{tot}})-\frac{E_i}{T}+\frac{\mu N_i}{T} $$</p>
+<div class="math-display">$$ S_R(E_{\mathrm{tot}}-E_i,N_{\mathrm{tot}}-N_i)\simeq S_R(E_{\mathrm{tot}},N_{\mathrm{tot}})-\frac{E_i}{T}+\frac{\mu N_i}{T} $$</div>
 <p>Le premier terme se simplifie dans la normalisation. Il reste le poids grand canonique :</p>
-<p>$$ p_i \propto e^{-\beta(E_i-\mu N_i)} $$</p>
+<div class="math-display">$$ p_i \propto e^{-\beta(E_i-\mu N_i)} $$</div>
 <p>On d&#233;finit donc la fonction de partition grand canonique, o&#249; la somme porte sur les micro-&#233;tats de tous les nombres de particules possibles :</p>
-<p>$$ \mathcal Z=\sum_i e^{-\beta(E_i-\mu N_i)} $$</p>
+<div class="math-display">$$ \mathcal Z=\sum_i e^{-\beta(E_i-\mu N_i)} $$</div>
 <p>et la probabilit&#233; s&#39;&#233;crit :</p>
-<p>$$ \boxed{ p_i=\frac{1}{\mathcal Z} e^{-\beta(E_i-\mu N_i)} } $$</p>
+<div class="math-display">$$ \boxed{ p_i=\frac{1}{\mathcal Z} e^{-\beta(E_i-\mu N_i)} } $$</div>
 <p>Le potentiel chimique $\mu$ est celui du r&#233;servoir : &#224; &#233;nergie $E_i$ fix&#233;e, plus $\mu$ est &#233;lev&#233;, plus les &#233;tats contenant davantage de particules sont favoris&#233;s.</p>
 <p>De m&#234;me que $F=-k_BT\ln Z$ dans l&#39;ensemble canonique, on a ici $-k_BT\ln\mathcal Z=F-\mu\langle N\rangle$, o&#249; F est l&#39;energie libre introduite &#224; la section suivante.</p>
 <p>Cet ensemble est particuli&#232;rement utile pour &#233;tudier les &#233;changes de mati&#232;re, les m&#233;langes et les syst&#232;mes dont le nombre de particules n&#39;est pas fix&#233;.</p>
@@ -144,35 +144,35 @@
 <p>La fonction de partition n&#39;est pas seulement un facteur de normalisation des probabilit&#233;s. Elle contient une grande partie de l&#39;information thermodynamique du syst&#232;me.</p>
 <h4>Une transform&#233;e de Laplace du comptage microscopique</h4>
 <p>Dans l&#39;ensemble canonique :</p>
-<p>$$ Z=\sum_i e^{-\beta E_i} $$</p>
+<div class="math-display">$$ Z=\sum_i e^{-\beta E_i} $$</div>
 <p>Regroupons les micro-&#233;tats selon leur &#233;nergie. Si $\Omega(E)$ d&#233;signe le nombre de micro-&#233;tats d&#39;&#233;nergie $E$, alors :</p>
-<p>$$ Z=\sum_E \Omega(E)e^{-\beta E} $$</p>
+<div class="math-display">$$ Z=\sum_E \Omega(E)e^{-\beta E} $$</div>
 <p>Or $\Omega(E)=\exp\left(\frac{S(E)}{k_B}\right)$, donc, en rempla&#231;ant la somme par une int&#233;grale, &#224; un facteur lentement variable pr&#232;s :</p>
-<p>$$ Z\simeq \int dE\,\exp\left(\frac{S(E)}{k_B}-\beta E\right) $$</p>
+<div class="math-display">$$ Z\simeq \int dE\,\exp\left(\frac{S(E)}{k_B}-\beta E\right) $$</div>
 <p>Pour un syst&#232;me macroscopique, cette exponentielle est extr&#234;mement piqu&#233;e : l&#39;int&#233;grale est domin&#233;e par l&#39;&#233;nergie $E^*$ qui maximise $\frac{S(E)}{k_B}-\beta E$. La condition de maximum s&#39;&#233;crit :</p>
-<p>$$ \frac{1}{k_B}\left(\frac{dS}{dE}\right)_{E^*}-\beta=0 $$</p>
+<div class="math-display">$$ \frac{1}{k_B}\left(\frac{dS}{dE}\right)_{E^*}-\beta=0 $$</div>
 <p>c&#39;est-&#224;-dire $\left(\frac{dS}{dE}\right)_{E^*}=\frac{1}{T}$. On retrouve la d&#233;finition thermodynamique de la temp&#233;rature.</p>
 <p>La valeur dominante donne alors, &#224; des corrections n&#233;gligeables par particule pr&#232;s :</p>
-<p>$$ k_B\ln Z\simeq S(E^*)-\frac{E^*}{T} $$</p>
+<div class="math-display">$$ k_B\ln Z\simeq S(E^*)-\frac{E^*}{T} $$</div>
 <p>On reconna&#238;t l&#39;&#233;nergie libre $F=E^*-TS(E^*)$, donc $F\simeq -k_BT\ln Z$.</p>
 <p>Au niveau macroscopique, passer de $S(U)$ &#224; $F(T)=U-TS$ est une transform&#233;e de Legendre, qui &#233;change la variable naturelle $U$ contre la temp&#233;rature $T$. La fonction de partition en est la version microscopique, sous la forme d&#39;une transform&#233;e de Laplace.</p>
 <h4>Retrouver les grandeurs macroscopiques</h4>
 <p>&#192; partir de cette seule fonction, nous pouvons retrouver diff&#233;rentes grandeurs macroscopiques.</p>
 <p>D&#233;river $\ln Z$ par rapport &#224; $\beta$ fait descendre un facteur $-E_i$ dans la somme, d&#39;o&#249; l&#39;&#233;nergie interne moyenne :</p>
-<p>$$ \boxed{U=-\left(\frac{\partial\ln Z}{\partial\beta}\right)_{V,N}} $$</p>
+<div class="math-display">$$ \boxed{U=-\left(\frac{\partial\ln Z}{\partial\beta}\right)_{V,N}} $$</div>
 <p>L&#39;&#233;nergie libre de Helmholtz, obtenue ci-dessus, s&#39;&#233;crit :</p>
-<p>$$ \boxed{F=-k_BT\ln Z} $$</p>
+<div class="math-display">$$ \boxed{F=-k_BT\ln Z} $$</div>
 <p>Comme $F=U-TS$, on en d&#233;duit l&#39;entropie :</p>
-<p>$$ \boxed{S=k_B(\ln Z+\beta U)} $$</p>
+<div class="math-display">$$ \boxed{S=k_B(\ln Z+\beta U)} $$</div>
 <p>La physique statistique fournit ainsi une m&#233;thode syst&#233;matique pour reconstruire les propri&#233;t&#233;s thermodynamiques &#224; partir des niveaux d&#39;&#233;nergie microscopiques.</p>
 <p>C&#39;est l&#39;un des r&#233;sultats les plus puissants de cette discipline.</p>
 <h3>6. Fluctuations et comportement macroscopique</h3>
 <p>La description statistique ne signifie pas que les grandeurs macroscopiques sont parfaitement constantes.</p>
 <p>M&#234;me &#224; l&#39;&#233;quilibre, les grandeurs microscopiques fluctuent. Dans un ensemble canonique, l&#39;&#233;nergie moyenne est $\langle E\rangle=U$, mais l&#39;&#233;nergie instantan&#233;e peut prendre diff&#233;rentes valeurs.</p>
 <p>La fonction de partition donne aussi l&#39;ampleur de ces fluctuations. En d&#233;rivant $\ln Z$ une deuxi&#232;me fois par rapport &#224; $\beta$, on obtient la variance de l&#39;&#233;nergie :</p>
-<p>$$ \frac{\partial^2\ln Z}{\partial\beta^2}=\langle E^2\rangle-\langle E\rangle^2 $$</p>
+<div class="math-display">$$ \frac{\partial^2\ln Z}{\partial\beta^2}=\langle E^2\rangle-\langle E\rangle^2 $$</div>
 <p>Or $U=-\frac{\partial\ln Z}{\partial\beta}$, donc cette variance vaut aussi $-\frac{\partial U}{\partial\beta}$. Comme $\beta=\frac{1}{k_BT}$, on a $\frac{\partial}{\partial\beta}=-k_BT^2\frac{\partial}{\partial T}$, et avec $C_V=\left(\frac{\partial U}{\partial T}\right)_{V,N}$ :</p>
-<p>$$ \boxed{ \langle E^2\rangle-\langle E\rangle^2 =k_BT^2C_V } $$</p>
+<div class="math-display">$$ \boxed{ \langle E^2\rangle-\langle E\rangle^2 =k_BT^2C_V } $$</div>
 <p>Pour un gaz, $C_V$ est de l&#39;ordre de $Nk_B$ et $U$ de l&#39;ordre de $Nk_BT$. L&#39;&#233;cart-type de l&#39;&#233;nergie est donc de l&#39;ordre de $\sqrt{N}k_BT$, et la fluctuation relative de l&#39;ordre de $\frac{1}{\sqrt{N}}$. Pour $N\sim 10^{23}$, cela donne environ $3\times 10^{-12}$.</p>
 <p>Les fluctuations relatives deviennent donc tr&#232;s faibles lorsque le nombre de particules augmente, loin des r&#233;gimes critiques o&#249; $C_V$ peut devenir tr&#232;s grande.</p>
 <p>C&#39;est pourquoi un syst&#232;me macroscopique semble pr&#233;senter des grandeurs thermodynamiques parfaitement stables, m&#234;me si sa description microscopique reste probabiliste.</p>
@@ -185,9 +185,9 @@
 <p>Supposons qu&#39;une particule effectue des d&#233;placements successifs, ind&#233;pendants, de m&#234;me longueur, dans des directions al&#233;atoires.</p>
 <p>Apr&#232;s un grand nombre de pas, sa position moyenne peut rester nulle, tandis que son &#233;cart quadratique moyen augmente.</p>
 <p>En une dimension, en prenant l&#39;origine &#224; la position de d&#233;part et pour des pas ind&#233;pendants de longueur $a$ et de sens &#233;quiprobables :</p>
-<p>$$ \langle x\rangle=0 $$</p>
+<div class="math-display">$$\langle x\rangle=0$$</div>
 <p>En &#233;crivant $x$ comme somme des pas, les termes crois&#233;s ont une moyenne nulle par ind&#233;pendance, et il ne reste que la somme des carr&#233;s:</p>
-<p>$$ \boxed{\langle x^2\rangle=na^2} $$</p>
+<div class="math-display">$$\boxed{\langle x^2\rangle=na^2}$$</div>
 <p>o&#249; $n$ est le nombre de pas.</p>
 <p>La distance quadratique moyenne parcourue vaut donc $a\sqrt{n}$. Cette croissance en racine carr&#233;e du nombre de pas constitue une premi&#232;re approche de la diffusion.</p>
 <p>&#192; une &#233;chelle plus grande, ces ph&#233;nom&#232;nes conduisent aux &#233;quations de diffusion et permettent de comprendre le transport de mati&#232;re, de chaleur ou de particules.</p>

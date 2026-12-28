@@ -97,6 +97,13 @@ button:hover, button:focus-visible { background: var(--accent-dark); }
   overflow-x: auto;
   overflow-y: hidden;
 }
+.math-display {
+  max-width: 100%;
+  margin: 1rem 0;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.math-display mjx-container[display="true"] { margin: 0 !important; }
 .topic-image { height: auto; }
 .topic-content a, .resource-list a { overflow-wrap: anywhere; }
 .site-footer { padding: 1.5rem 0; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }

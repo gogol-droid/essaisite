@@ -10,32 +10,32 @@ La liste de l'accueil est construite à partir des fichiers HTML présents dans 
 
 Le générateur récupère le titre de chaque page dans son premier élément `<h1>` et trie les pages par nom de fichier. Le lien « Ajouter un lien » a été retiré, car il ne modifiait que le stockage du navigateur et pas les fichiers du site.
 
-## Ajouter une page à la main
+## Ajouter une page
 
-Exemple : ajouter une page **Statodynamique** avec `textes/stato.md` et `photos/stato.png`.
+Les fichiers HTML de `pages` sont générés : ne les modifiez pas à la main. Pour ajouter un chapitre, créez son Markdown, ajoutez si besoin son illustration, puis déclarez la page dans `$pages` de `build-pages.ps1`.
 
-1. Créez le fichier `textes/stato.md` et écrivez-y le contenu de la page en Markdown.
-2. Copiez l'image dans `photos/stato.png`.
-3. Copiez une page HTML existante, par exemple `pages/optique.html`, vers `pages/statodynamique.html`.
-4. Dans `pages/statodynamique.html`, remplacez :
-   - le titre `<title>` par `Statodynamique — Toute la Physique` ;
-   - le titre `<h1>` par `Statodynamique` ;
-   - le chemin de l'image par `../photos/stato.png` ;
-   - le contenu de `<div class="topic-content">` par le HTML correspondant au fichier `textes/stato.md`.
-5. Ajoutez l'association dans la liste `$pages` de `build-pages.ps1` :
+Exemple pour une page **Statodynamique** avec `textes/stato.md` et `photos/stato.png` :
+
+1. Créez `textes/stato.md`.
+2. Copiez l'illustration dans `photos/stato.png`.
+3. Ajoutez cette entrée à `$pages` dans `build-pages.ps1` :
 
    ```powershell
    @{ Page = "statodynamique.html"; Title = "Statodynamique"; Text = "stato.md"; Photo = "stato.png" }
    ```
 
-6. Régénérez les pages et l'index :
+4. Générez les pages et l'accueil :
 
    ```powershell
    .\build-pages.ps1
    .\build-index.ps1
    ```
 
-L'index trouvera automatiquement `pages/statodynamique.html`, à condition que la page contienne un élément `<h1>`.
+Pour une sous-page, ajoutez `Parent`, `ParentTitle` et `Index = $false`. Exemple :
+
+```powershell
+@{ Page = "statodynamique-exemple.html"; Title = "Un exemple de statodynamique"; Text = "stato-exemple.md"; Parent = "statodynamique.html"; ParentTitle = "Statodynamique"; Index = $false; Eyebrow = "Approfondissement" }
+```
 
 ## Retirer une page
 
@@ -60,10 +60,10 @@ Ce script ne surveille pas les fichiers et ne lance aucune mise à jour automati
 
 ### Formules LaTeX
 
-Les formules doivent être écrites entre `$...$` pour une formule en ligne, ou entre `$$...$$` pour une formule centrée. Utilisez un seul antislash dans le fichier Markdown :
+Les formules doivent être écrites entre `$...$` pour une formule en ligne, ou entre `$$...$$` pour une formule centrée. Pour assurer le rendu dans MarkText comme dans le site, écrivez chaque formule centrée sur une seule ligne et utilisez un seul antislash dans le fichier Markdown :
 
 ```text
-$\vec{F} = m \vec{a}$
+$$\vec{F} = m \vec{a}$$
 ```
 
 Le générateur accepte aussi les fichiers exportés par certains éditeurs qui contiennent `\\vec` et des caractères Markdown échappés comme `\#` ou `\*`. MarkText sert à rédiger les fichiers ; il ne suffit pas à lui seul pour afficher les formules dans le navigateur. Les pages chargent MathJax pour effectuer ce rendu.

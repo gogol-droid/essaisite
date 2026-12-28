@@ -30,30 +30,30 @@
 <h3>1. Les photons sont des bosons en nombre non conserv&#233;</h3>
 <p>Un mode du champ &#233;lectromagn&#233;tique, de fr&#233;quence $\nu$, peut contenir $n=0,1,2,\ldots$ photons, chacun d&#39;&#233;nergie $h\nu$. C&#39;est un &#233;tat quantique occupable sans limite : les photons sont des bosons.</p>
 <p>Particularit&#233; essentielle : leur nombre n&#39;est pas conserv&#233;. Les parois de la cavit&#233; &#233;mettent et absorbent des photons en permanence. &#192; temp&#233;rature et volume fix&#233;s, l&#39;&#233;quilibre minimise l&#39;&#233;nergie libre $F$ par rapport au nombre de photons, donc :</p>
-<p>$$ \mu=\left(\frac{\partial F}{\partial N}\right)_{T,V}=0 $$</p>
+<div class="math-display">$$ \mu=\left(\frac{\partial F}{\partial N}\right)_{T,V}=0 $$</div>
 <p>Le potentiel chimique du gaz de photons est nul. Ce n&#39;est pas parce que les photons sont sans masse, c&#39;est parce que leur nombre s&#39;ajuste librement.</p>
 <p>Pour un mode de fr&#233;quence $\nu$, le poids statistique d&#39;une occupation $n$ est alors $e^{-n h\nu/k_BT}$. La somme sur $n$ est g&#233;om&#233;trique, et l&#39;occupation moyenne vaut :</p>
-<p>$$ \boxed{\langle n\rangle=\frac{1}{e^{h\nu/k_BT}-1}} $$</p>
+<div class="math-display">$$ \boxed{\langle n\rangle=\frac{1}{e^{h\nu/k_BT}-1}} $$</div>
 <p>C&#39;est la distribution de Bose-Einstein avec $\mu=0$. L&#39;&#233;nergie thermique moyenne du mode est donc $h\nu\langle n\rangle$. On omet l&#39;&#233;nergie de point z&#233;ro $\frac12 h\nu$ de l&#39;oscillateur, ind&#233;pendante de la temp&#233;rature et qui ne participe pas au rayonnement &#233;chang&#233;.</p>
 <h3>2. Compter les modes</h3>
 <p>Il reste &#224; compter combien de modes existent par intervalle de fr&#233;quence. Dans une cavit&#233; de volume $V$ assez grande, les vecteurs d&#39;onde permis forment un r&#233;seau de densit&#233; $V/(2\pi)^3$ dans l&#39;espace des $\vec k$, pour chaque polarisation. Le nombre de modes de module $k$ inf&#233;rieur &#224; $K$, avec les deux polarisations transverses, est donc :</p>
-<p>$$ \mathcal N(K)=2\frac{V}{(2\pi)^3}\frac{4\pi K^3}{3}=\frac{VK^3}{3\pi^2} $$</p>
+<div class="math-display">$$ \mathcal N(K)=2\frac{V}{(2\pi)^3}\frac{4\pi K^3}{3}=\frac{VK^3}{3\pi^2} $$</div>
 <p>Avec $K=2\pi\nu/c$, on obtient le nombre de modes par unit&#233; de volume et par unit&#233; de fr&#233;quence :</p>
-<p>$$ g(\nu)=\frac{8\pi\nu^2}{c^3} $$</p>
+<div class="math-display">$$ g(\nu)=\frac{8\pi\nu^2}{c^3} $$</div>
 <p>Le facteur $\nu^2$ est purement g&#233;om&#233;trique : c&#39;est l&#39;aire d&#39;une sph&#232;re dans l&#39;espace des vecteurs d&#39;onde.</p>
 <h3>3. Le spectre de Planck</h3>
 <p>L&#39;&#233;nergie par unit&#233; de volume et par unit&#233; de fr&#233;quence s&#39;obtient en multipliant le nombre de modes par l&#39;&#233;nergie moyenne de chacun :</p>
-<p>$$ \boxed{u_\nu=\frac{8\pi h\nu^3}{c^3}\,\frac{1}{e^{h\nu/k_BT}-1}} $$</p>
+<div class="math-display">$$ \boxed{u_\nu=\frac{8\pi h\nu^3}{c^3}\,\frac{1}{e^{h\nu/k_BT}-1}} $$</div>
 <p>C&#39;est la loi de Planck, obtenue en 1900. Bose l&#39;a retrouv&#233;e en 1924 par le comptage statistique des photons esquiss&#233; ci-dessus.</p>
 <p>Deux limites &#233;clairent la formule.</p>
 <p>&#192; basse fr&#233;quence, $h\nu\ll k_BT$, l&#39;occupation moyenne vaut environ $k_BT/h\nu$, donc chaque mode porte en moyenne l&#39;&#233;nergie $k_BT$ : c&#39;est l&#39;&#233;quipartition classique, et</p>
-<p>$$ u_\nu\simeq\frac{8\pi\nu^2}{c^3}k_BT $$</p>
+<div class="math-display">$$ u_\nu\simeq\frac{8\pi\nu^2}{c^3}k_BT $$</div>
 <p>C&#39;est la loi de Rayleigh-Jeans. Prolong&#233;e &#224; toutes les fr&#233;quences, elle donnerait une &#233;nergie totale infinie, la fameuse catastrophe ultraviolette.</p>
 <p>&#192; haute fr&#233;quence, $h\nu\gg k_BT$, l&#39;occupation est &#233;cras&#233;e par le facteur $e^{-h\nu/k_BT}$ : cr&#233;er un photon co&#251;te trop cher en &#233;nergie thermique. Le spectre retombe exponentiellement, et l&#39;&#233;nergie totale devient finie.</p>
 <p>On exprime aussi le spectre par unit&#233; de longueur d&#39;onde :</p>
-<p>$$ u_\lambda=\frac{8\pi hc}{\lambda^5}\,\frac{1}{e^{hc/(\lambda k_BT)}-1} $$</p>
+<div class="math-display">$$ u_\lambda=\frac{8\pi hc}{\lambda^5}\,\frac{1}{e^{hc/(\lambda k_BT)}-1} $$</div>
 <p>Attention, le maximum de $u_\lambda$ et celui de $u_\nu$ ne se correspondent pas par $\lambda=c/\nu$, car changer de variable d&#233;forme la densit&#233;. Pour $u_\lambda$, le maximum v&#233;rifie la loi de d&#233;placement de Wien :</p>
-<p>$$ \lambda_{\max}T\simeq2{,}898\times10^{-3}\ \mathrm{m\,K} $$</p>
+<div class="math-display">$$ \lambda_{\max}T\simeq2{,}898\times10^{-3}\ \mathrm{m\,K} $$</div>
 <p>Plus la temp&#233;rature augmente, plus $\lambda_{\max}$ se d&#233;place vers les courtes longueurs d’onde. Cela ne veut pas dire que l’&#233;mission rouge diminue : &#224; longueur d’onde fix&#233;e, elle augmente au contraire avec $T$. Mais les courtes longueurs d’onde augmentent encore plus vite, le spectre visible devient plus &#233;quilibr&#233;, et l’œil le traduit par blanc, puis blanc bleut&#233;. Il n’y a pas de longueur d’onde du blanc : c’est la couleur per&#231;ue d’un spectre large. Et lorsque $\lambda_{\max}$ traverse le vert, le corps ne para&#238;t pas vert, car le rouge et le bleu restent pr&#233;sents en quantit&#233;s comparables.</p>
 <figure class="topic-figure"><img class="topic-image" src="../photos/FigSpectreCorpsNoir.png" alt="Spectre de Planck par unit&#233; de longueur d’onde pour quatre temp&#233;ratures, dans une m&#234;me &#233;chelle arbitraire. Quand $T$ augmente, le maximum se d&#233;place vers les courtes longueurs d’onde, tandis que l’aire sous la courbe cro&#238;t comme $T^4$." loading="lazy"><figcaption>Spectre de Planck par unit&#233; de longueur d’onde pour quatre temp&#233;ratures, dans une m&#234;me &#233;chelle arbitraire. Quand $T$ augmente, le maximum se d&#233;place vers les courtes longueurs d’onde, tandis que l’aire sous la courbe cro&#238;t comme $T^4$.</figcaption></figure>
 <h3>4. &#201;nergie, pression et entropie du gaz de photons</h3>
@@ -62,7 +62,7 @@
 <p>Le flux &#233;mis par une surface, ou sortant par le petit trou de la cavit&#233;, vaut $cu/4$ : l&#39;int&#233;gration sur l&#39;h&#233;misph&#232;re sortant, pond&#233;r&#233;e par le cosinus de l&#39;angle avec la normale, donne le facteur g&#233;om&#233;trique $1/4$. On obtient la loi de Stefan-Boltzmann :</p>
 <p>$$ \boxed{F=\sigma T^4}, \qquad \sigma=\frac{2\pi^5k_B^4}{15h^3c^2} \simeq5{,}670\times10^{-8}\ \mathrm{W\,m^{-2}\,K^{-4}} $$</p>
 <p>Le gaz de photons a aussi une pression. Chaque photon porte une quantit&#233; de mouvement $E/c$, et l&#39;isotropie des directions donne, par le m&#234;me genre de moyenne qu&#39;en th&#233;orie cin&#233;tique des gaz :</p>
-<p>$$ P=\frac{u}{3}=\frac{aT^4}{3} $$</p>
+<div class="math-display">$$ P=\frac{u}{3}=\frac{aT^4}{3} $$</div>
 <p>C&#39;est la pression de radiation, importante dans les &#233;toiles massives et dans l&#39;Univers primordial.</p>
 <p>On en d&#233;duit l&#39;entropie $S=\frac43 aVT^3$ et la capacit&#233; thermique &#224; volume constant $C_V=4aVT^3$. Le nombre de photons, lui, cro&#238;t comme $VT^3$ : chauffer la cavit&#233; cr&#233;e des photons, la refroidir les fait dispara&#238;tre dans les parois. L&#39;&#233;nergie moyenne par photon vaut environ $2{,}70\,k_BT$.</p>
 <p>Lors d&#39;une d&#233;tente adiabatique, $S$ reste constante, donc $VT^3$ aussi : le gaz de photons se refroidit en se d&#233;tendant, tout en gardant un spectre de Planck. C&#39;est ce qui est arriv&#233; au rayonnement fossile cosmologique pendant l&#39;expansion de l&#39;Univers.</p>
@@ -75,11 +75,11 @@
 <li>l&#39;&#233;mission stimul&#233;e, au taux $B_{21}u_\nu N_2$, o&#249; un photon incident provoque l&#39;&#233;mission d&#39;un second photon dans le m&#234;me mode : m&#234;me fr&#233;quence, m&#234;me direction, m&#234;me phase.</li>
 </ul>
 <p>&#192; l&#39;&#233;quilibre thermique, les populations suivent le facteur de Boltzmann, $N_2/N_1=e^{-h\nu/k_BT}$ pour des niveaux non d&#233;g&#233;n&#233;r&#233;s, et les taux montants et descendants se compensent :</p>
-<p>$$ B_{12}u_\nu N_1=A_{21}N_2+B_{21}u_\nu N_2 $$</p>
+<div class="math-display">$$ B_{12}u_\nu N_1=A_{21}N_2+B_{21}u_\nu N_2 $$</div>
 <p>En exigeant que $u_\nu$ soit le spectre de Planck, on obtient n&#233;cessairement $B_{12}=B_{21}$ et :</p>
-<p>$$ \frac{A_{21}}{B_{21}}=\frac{8\pi h\nu^3}{c^3} $$</p>
+<div class="math-display">$$ \frac{A_{21}}{B_{21}}=\frac{8\pi h\nu^3}{c^3} $$</div>
 <p>Le rapport entre &#233;mission stimul&#233;e et &#233;mission spontan&#233;e, pour un atome excit&#233;, vaut alors :</p>
-<p>$$ \frac{B_{21}u_\nu}{A_{21}}=\frac{1}{e^{h\nu/k_BT}-1}=\langle n\rangle $$</p>
+<div class="math-display">$$ \frac{B_{21}u_\nu}{A_{21}}=\frac{1}{e^{h\nu/k_BT}-1}=\langle n\rangle $$</div>
 <p>C&#39;est exactement l&#39;occupation moyenne du mode. Dans le visible, &#224; temp&#233;rature ordinaire, $h\nu/k_BT$ est de l&#39;ordre de 80 : l&#39;occupation thermique est ridiculement faible, et l&#39;&#233;mission spontan&#233;e domine compl&#232;tement.</p>
 <p>Un laser fait l&#39;inverse du corps noir. Au lieu de r&#233;partir l&#39;&#233;nergie sur tous les modes selon Planck, il concentre un tr&#232;s grand nombre de photons dans un seul mode, o&#249; $\langle n\rangle\gg1$ et o&#249; l&#39;&#233;mission stimul&#233;e domine. Cela exige une inversion de population, $N_2&gt;N_1$, impossible &#224; l&#39;&#233;quilibre thermique, donc un pompage ext&#233;rieur, et une cavit&#233; qui s&#233;lectionne le mode. Le corps noir est le d&#233;sordre thermique maximal du champ ; le laser en est l&#39;organisation extr&#234;me.</p>
 <h3>&#192; retenir</h3>

@@ -116,7 +116,7 @@ C'est là qu'intervient Maxwell.
 
 ## 1.4 Maxwell : unifier les phénomènes électriques et magnétiques
 
-![Le condensateur en charge met en évidence la contribution d'un champ électrique variable au courant électrique.](../photos/ShemaElectro3.png)
+![Le condensateur en charge met en évidence le terme de courant de déplacement : la contribution d'un champ électrique variable au champ magnétique.](../photos/ShemaElectro3.png)
 
 James Clerk Maxwell est profondément influencé par les travaux de Faraday.
 
@@ -196,7 +196,7 @@ La théorie de Maxwell décrit les relations entre ces deux champs, leurs source
 
 Nous allons utiliser la formulation différentielle, particulièrement adaptée pour comprendre les propriétés locales des champs.
 
-Dans cette première présentation, les équations sont écrites en unités SI, pour des charges et des courants placés dans le vide. Nous conservons les champs $\vec E$ et $\vec B$ : les effets de la matière seront décrits directement dans la sous-page qui leur sera consacrée, sans introduire $\vec D$ ni $\vec H$.
+Dans cette première présentation, les équations sont écrites en unités SI, pour des charges et des courants placés dans le vide. Nous conservons les champs $\vec E$ et $\vec B$ comme champs de calcul. Les notations macroscopiques $\vec D$ et $\vec H$ seront définies dans la sous-page consacrée à la matière, sans devenir l'outil principal du raisonnement.
 
 On utilise les constantes :
 $$\varepsilon_0 \qquad \mu_0$$

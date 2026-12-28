@@ -59,7 +59,7 @@ $$\ln T+\frac{R}{C_V}\ln V=\text{constante}$$
 Avec $\gamma=1+\frac{R}{C_V}$, on obtient :
 $$TV^{\gamma-1}=\text{constante}$$
 
-Puis, en utilisant \(PV=nRT\) :
+Puis, en utilisant $PV=nRT$ :
 $$PV^\gamma=\text{constante}$$
 
 Pour les deux compartiments :

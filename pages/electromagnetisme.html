@@ -92,7 +92,7 @@
 <p>Faraday a une intuition physique remarquable, mais ne dispose pas de l&#39;outil math&#233;matique suffisamment puissant pour formaliser compl&#232;tement cette vision.</p>
 <p>C&#39;est l&#224; qu&#39;intervient Maxwell.</p>
 <h3>1.4 Maxwell : unifier les ph&#233;nom&#232;nes &#233;lectriques et magn&#233;tiques</h3>
-<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaElectro3.png" alt="Le condensateur en charge met en &#233;vidence la contribution d&#39;un champ &#233;lectrique variable au courant &#233;lectrique." loading="lazy"><figcaption>Le condensateur en charge met en &#233;vidence la contribution d&#39;un champ &#233;lectrique variable au courant &#233;lectrique.</figcaption></figure>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaElectro3.png" alt="Le condensateur en charge met en &#233;vidence le terme de courant de d&#233;placement : la contribution d&#39;un champ &#233;lectrique variable au champ magn&#233;tique." loading="lazy"><figcaption>Le condensateur en charge met en &#233;vidence le terme de courant de d&#233;placement : la contribution d&#39;un champ &#233;lectrique variable au champ magn&#233;tique.</figcaption></figure>
 <p>James Clerk Maxwell est profond&#233;ment influenc&#233; par les travaux de Faraday.</p>
 <p>Son id&#233;e n&#39;est pas de d&#233;couvrir s&#233;par&#233;ment une nouvelle loi pour l&#39;&#233;lectricit&#233; et une nouvelle loi pour le magn&#233;tisme. Il cherche plut&#244;t &#224; construire un cadre math&#233;matique coh&#233;rent permettant de r&#233;unir les ph&#233;nom&#232;nes d&#233;j&#224; connus.</p>
 <p>Il est notamment inspir&#233; par trois id&#233;es :</p>
@@ -119,21 +119,31 @@
 <p>Le champ &#233;lectrique est un champ vectoriel.</p>
 <p>&#192; chaque point de l&#39;espace et &#224; chaque instant, il associe un vecteur $\vec E$.</p>
 <p>Il caract&#233;rise notamment l&#39;action &#233;lectrique que peut subir une charge plac&#233;e en ce point.</p>
-<p>Son unit&#233; est : $$[\vec E]=\mathrm{V/m}$$ ou, de mani&#232;re &#233;quivalente : $$[\vec E]=\mathrm{N/C}$$ Le champ &#233;lectrique peut exister m&#234;me en l&#39;absence de charges mobiles. Une charge &#233;lectrique peut produire un champ &#233;lectrostatique, mais un champ &#233;lectrique peut &#233;galement &#234;tre produit par un champ magn&#233;tique variable.</p>
+<p>Son unit&#233; est :</p>
+<div class="math-display">$$[\vec E]=\mathrm{V/m}$$</div>
+<p>ou, de mani&#232;re &#233;quivalente :</p>
+<div class="math-display">$$[\vec E]=\mathrm{N/C}$$</div>
+<p>Le champ &#233;lectrique peut exister m&#234;me en l&#39;absence de charges mobiles. Une charge &#233;lectrique peut produire un champ &#233;lectrostatique, mais un champ &#233;lectrique peut &#233;galement &#234;tre produit par un champ magn&#233;tique variable.</p>
 <h3>2.2 Le champ magn&#233;tique $\vec B$</h3>
-<p>Le champ magn&#233;tique est lui aussi un champ vectoriel. $$[\vec B]=\mathrm{T}$$ o&#249; T d&#233;signe le tesla.</p>
+<p>Le champ magn&#233;tique est lui aussi un champ vectoriel.</p>
+<div class="math-display">$$[\vec B]=\mathrm{T}$$</div>
+<p>o&#249; T d&#233;signe le tesla.</p>
 <p>Il intervient notamment dans les ph&#233;nom&#232;nes li&#233;s aux courants &#233;lectriques, aux aimants et aux champs &#233;lectromagn&#233;tiques variables.</p>
 <p>Contrairement au champ &#233;lectrique, le champ magn&#233;tique ne se manifeste pas de la m&#234;me fa&#231;on sur une charge immobile : son action sur une charge d&#233;pend du mouvement de celle-ci.</p>
 <p>Nous d&#233;velopperons cela dans la sous-page consacr&#233;e &#224; l&#39;action des champs sur la mati&#232;re.</p>
 <h3>2.3 Le champ &#233;lectromagn&#233;tique</h3>
-<p>Nous pouvons d&#233;sormais consid&#233;rer que l&#39;&#233;tat &#233;lectromagn&#233;tique de l&#39;espace est d&#233;crit par deux champs : $$\boxed{\vec E(\vec r,t)\quad\text{et}\quad \vec B(\vec r,t)}$$ Ils sont g&#233;n&#233;ralement d&#233;pendants de la position et du temps.</p>
+<p>Nous pouvons d&#233;sormais consid&#233;rer que l&#39;&#233;tat &#233;lectromagn&#233;tique de l&#39;espace est d&#233;crit par deux champs :</p>
+<div class="math-display">$$\boxed{\vec E(\vec r,t)\quad\text{et}\quad \vec B(\vec r,t)}$$</div>
+<p>Ils sont g&#233;n&#233;ralement d&#233;pendants de la position et du temps.</p>
 <p>La th&#233;orie de Maxwell d&#233;crit les relations entre ces deux champs, leurs sources et leur &#233;volution.</p>
 <h3>3. Les quatre &#233;quations de Maxwell</h3>
 <p>Nous allons utiliser la formulation diff&#233;rentielle, particuli&#232;rement adapt&#233;e pour comprendre les propri&#233;t&#233;s locales des champs.</p>
-<p>Dans cette premi&#232;re pr&#233;sentation, les &#233;quations sont &#233;crites en unit&#233;s SI, pour des charges et des courants plac&#233;s dans le vide. Nous conservons les champs $\vec E$ et $\vec B$ : les effets de la mati&#232;re seront d&#233;crits directement dans la sous-page qui leur sera consacr&#233;e, sans introduire $\vec D$ ni $\vec H$.</p>
-<p>On utilise les constantes : $$\varepsilon_0 \qquad \mu_0$$ qui sont respectivement la permittivit&#233; &#233;lectrique et la perm&#233;abilit&#233; magn&#233;tique du vide.</p>
+<p>Dans cette premi&#232;re pr&#233;sentation, les &#233;quations sont &#233;crites en unit&#233;s SI, pour des charges et des courants plac&#233;s dans le vide. Nous conservons les champs $\vec E$ et $\vec B$ comme champs de calcul. Les notations macroscopiques $\vec D$ et $\vec H$ seront d&#233;finies dans la sous-page consacr&#233;e &#224; la mati&#232;re, sans devenir l&#39;outil principal du raisonnement.</p>
+<p>On utilise les constantes :</p>
+<div class="math-display">$$\varepsilon_0 \qquad \mu_0$$</div>
+<p>qui sont respectivement la permittivit&#233; &#233;lectrique et la perm&#233;abilit&#233; magn&#233;tique du vide.</p>
 <h3>Premi&#232;re &#233;quation — Loi de Gauss &#233;lectrique</h3>
-<p>$$\boxed{\vec\nabla\cdot\vec E=\frac{\rho}{\varepsilon_0}}$$</p>
+<div class="math-display">$$\boxed{\vec\nabla\cdot\vec E=\frac{\rho}{\varepsilon_0}}$$</div>
 <figure class="topic-figure"><img class="topic-image" src="../photos/ShemaElectro4.png" alt="Les lignes du champ &#233;lectrique divergent d&#39;une charge positive et convergent vers une charge n&#233;gative." loading="lazy"><figcaption>Les lignes du champ &#233;lectrique divergent d&#39;une charge positive et convergent vers une charge n&#233;gative.</figcaption></figure>
 <p>Cette &#233;quation relie la divergence du champ &#233;lectrique &#224; la densit&#233; volumique de charge $\rho$.</p>
 <p>La divergence traduit localement le caract&#232;re de source ou de puits d&#39;un champ.</p>
@@ -141,10 +151,12 @@
 <li>Une charge positive est une source de champ &#233;lectrique.</li>
 <li>Une charge n&#233;gative est un puits de champ &#233;lectrique.</li>
 </ul>
-<p>En l&#39;absence de charge dans une r&#233;gion : $$\boxed{\vec\nabla\cdot\vec E=0}$$ Cela ne signifie pas que le champ &#233;lectrique y est nul ! Il signifie que le champ n&#39;y poss&#232;de pas de source locale de charge.</p>
+<p>En l&#39;absence de charge dans une r&#233;gion :</p>
+<div class="math-display">$$\boxed{\vec\nabla\cdot\vec E=0}$$</div>
+<p>Cela ne signifie pas que le champ &#233;lectrique y est nul ! Il signifie que le champ n&#39;y poss&#232;de pas de source locale de charge.</p>
 <p>Par exemple, un champ &#233;lectrique uniforme peut parfaitement exister dans une r&#233;gion vide.</p>
 <h3>Deuxi&#232;me &#233;quation — Loi de Gauss pour le magn&#233;tisme</h3>
-<p>$$\boxed{\vec\nabla\cdot\vec B=0}$$</p>
+<div class="math-display">$$\boxed{\vec\nabla\cdot\vec B=0}$$</div>
 <figure class="topic-figure"><img class="topic-image" src="../photos/ShemaElectro5.png" alt="Les lignes de champ magn&#233;tique forment des boucles sans source ni puits isol&#233;." loading="lazy"><figcaption>Les lignes de champ magn&#233;tique forment des boucles sans source ni puits isol&#233;.</figcaption></figure>
 <p>Cette &#233;quation indique qu&#39;il n&#39;existe pas de source ou de puits isol&#233; de champ magn&#233;tique dans la th&#233;orie classique de Maxwell.</p>
 <p>Les lignes de champ magn&#233;tique ne commencent ni ne terminent en un point. Elles sont ferm&#233;es, ou se prolongent &#224; l&#39;infini.</p>
@@ -153,81 +165,185 @@
 <p>Cette &#233;quation est donc tr&#232;s diff&#233;rente de la premi&#232;re.</p>
 <p>Le champ &#233;lectrique peut avoir une divergence non nulle, li&#233;e aux charges &#233;lectriques, tandis que le champ magn&#233;tique est toujours de divergence nulle dans la th&#233;orie classique.</p>
 <h3>Troisi&#232;me &#233;quation — Loi de Faraday</h3>
-<p>$$\boxed{\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t} }$$</p>
+<div class="math-display">$$\boxed{\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t} }$$</div>
 <figure class="topic-figure"><img class="topic-image" src="../photos/ShemaElectro6.png" alt="Un champ magn&#233;tique variable produit un champ &#233;lectrique rotationnel : c&#39;est l&#39;induction de Faraday." loading="lazy"><figcaption>Un champ magn&#233;tique variable produit un champ &#233;lectrique rotationnel : c&#39;est l&#39;induction de Faraday.</figcaption></figure>
 <p>C&#39;est une &#233;quation fondamentale.</p>
 <p>Elle nous dit qu&#39;un champ magn&#233;tique variable dans le temps produit un champ &#233;lectrique dont les lignes de champ peuvent former des boucles.</p>
 <p>Contrairement au champ &#233;lectrostatique, ce champ &#233;lectrique n&#39;est pas n&#233;cessairement associ&#233; &#224; des charges situ&#233;es &#224; ses extr&#233;mit&#233;s.</p>
-<p>Si le champ magn&#233;tique est constant : $$\frac{\partial\vec B}{\partial t}=0$$ alors : $$\vec\nabla\times\vec E=0$$ Le champ &#233;lectrique est alors irrotationnel.</p>
+<p>Si le champ magn&#233;tique est constant :</p>
+<div class="math-display">$$\frac{\partial\vec B}{\partial t}=0$$</div>
+<p>alors :</p>
+<div class="math-display">$$\vec\nabla\times\vec E=0$$</div>
+<p>Le champ &#233;lectrique est alors irrotationnel.</p>
 <p>Mais si le champ magn&#233;tique varie dans le temps, le champ &#233;lectrique peut poss&#233;der une circulation non nulle.</p>
 <p>C&#39;est le principe fondamental de l&#39;induction &#233;lectromagn&#233;tique.</p>
 <h3>Quatri&#232;me &#233;quation — Amp&#232;re-Maxwell</h3>
-<p>$$\boxed{ \vec\nabla\times\vec B =\mu_0\vec j+ \mu_0\varepsilon_0\frac{\partial\vec E}{\partial t} }$$</p>
+<div class="math-display">$$\boxed{ \vec\nabla\times\vec B =\mu_0\vec j+ \mu_0\varepsilon_0\frac{\partial\vec E}{\partial t} }$$</div>
 <figure class="topic-figure"><img class="topic-image" src="../photos/ShemaElectro7.png" alt="La loi d&#39;Amp&#232;re-Maxwell relie le champ magn&#233;tique aux courants et aux variations du champ &#233;lectrique." loading="lazy"><figcaption>La loi d&#39;Amp&#232;re-Maxwell relie le champ magn&#233;tique aux courants et aux variations du champ &#233;lectrique.</figcaption></figure>
 <p>Cette &#233;quation contient deux contributions &#224; la circulation du champ magn&#233;tique.</p>
 <h4>Premi&#232;re contribution : les courants &#233;lectriques</h4>
-<p>$$\mu_0\vec j$$ Les charges en mouvement constituent un courant &#233;lectrique et produisent un champ magn&#233;tique.</p>
+<div class="math-display">$$\mu_0\vec j$$</div>
+<p>Les charges en mouvement constituent un courant &#233;lectrique et produisent un champ magn&#233;tique.</p>
 <h4>Deuxi&#232;me contribution : les champs &#233;lectriques variables</h4>
-<p>$$\mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$ M&#234;me en l&#39;absence de courant &#233;lectrique, un champ &#233;lectrique variable peut produire un champ magn&#233;tique.</p>
+<div class="math-display">$$\mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$</div>
+<p>M&#234;me en l&#39;absence de courant &#233;lectrique, un champ &#233;lectrique variable peut produire un champ magn&#233;tique.</p>
 <p>C&#39;est la modification essentielle apport&#233;e par Maxwell &#224; la loi d&#39;Amp&#232;re.</p>
 <p>Elle permet notamment de comprendre pourquoi un champ &#233;lectrique variable entre les armatures d&#39;un condensateur contribue au champ magn&#233;tique, alors qu&#39;aucune charge ne traverse directement le di&#233;lectrique.</p>
 <h3>3.5 R&#233;sum&#233; des quatre &#233;quations</h3>
 <h3>Les &#233;quations de Maxwell</h3>
-<p>$$\boxed{\vec\nabla\cdot\vec E=\frac{\rho}{\varepsilon_0}}$$ $$\boxed{\vec\nabla\cdot\vec B=0}$$ $$\boxed{\vec\nabla\times\vec E=-\frac{\partial\vec B}{\partial t}}$$ $$\boxed{\vec\nabla\times\vec B=\mu_0\vec j+\mu_0\varepsilon_0\frac{\partial\vec E}{\partial t}}$$ Ces quatre &#233;quations constituent le cœur de l&#39;&#233;lectromagn&#233;tisme classique. Avec la loi de force de Lorentz, elles permettent de d&#233;crire les champs et leur action sur les charges.</p>
+<div class="math-display">$$\boxed{\vec\nabla\cdot\vec E=\frac{\rho}{\varepsilon_0}}$$</div>
+<div class="math-display">$$\boxed{\vec\nabla\cdot\vec B=0}$$</div>
+<div class="math-display">$$\boxed{\vec\nabla\times\vec E=-\frac{\partial\vec B}{\partial t}}$$</div>
+<div class="math-display">$$\boxed{\vec\nabla\times\vec B=\mu_0\vec j+\mu_0\varepsilon_0\frac{\partial\vec E}{\partial t}}$$</div>
+<p>Ces quatre &#233;quations constituent le cœur de l&#39;&#233;lectromagn&#233;tisme classique. Avec la loi de force de Lorentz, elles permettent de d&#233;crire les champs et leur action sur les charges.</p>
 <h3>4. Les cons&#233;quences fondamentales des &#233;quations de Maxwell</h3>
 <p>Ces &#233;quations ne sont pas seulement des lois qui relient des champs. Elles imposent &#224; ces champs des propri&#233;t&#233;s g&#233;om&#233;triques et dynamiques tr&#232;s profondes.</p>
 <p>Nous allons en tirer trois cons&#233;quences essentielles.</p>
 <h3>4.1 Le champ magn&#233;tique poss&#232;de un potentiel vectoriel</h3>
-<p>Nous avons : $$\vec\nabla\cdot\vec B=0$$ Or, une propri&#233;t&#233; math&#233;matique importante nous dit que, dans un domaine suffisamment r&#233;gulier et topologiquement simple, tout champ de divergence nulle peut &#234;tre &#233;crit comme le rotationnel d&#39;un autre champ.</p>
-<p>Il existe donc un champ vectoriel $\vec A$, appel&#233; <strong>potentiel vecteur</strong>, tel que : $$\boxed{\vec B=\vec\nabla\times\vec A}$$ Le potentiel vectoriel n&#39;est pas unique. Plusieurs champs $\vec A$ peuvent produire le m&#234;me champ magn&#233;tique $\vec B$.</p>
-<p>En effet, si nous ajoutons &#224; $\vec A$ le gradient d&#39;une fonction quelconque $\chi$ : $$\vec A'=\vec A+\vec\nabla\chi$$ alors : $$\vec\nabla\times\vec A' = \vec\nabla\times\vec A+ \vec\nabla\times\vec\nabla\chi$$ Or : $$\vec\nabla\times\vec\nabla\chi=0$$ donc : $$\boxed{\vec\nabla\times\vec A'=\vec B}$$ Le potentiel vectoriel poss&#232;de ainsi une libert&#233; math&#233;matique : il n&#39;est pas enti&#232;rement d&#233;termin&#233; par le champ magn&#233;tique.</p>
+<p>Nous avons :</p>
+<div class="math-display">$$\vec\nabla\cdot\vec B=0$$</div>
+<p>Or, une propri&#233;t&#233; math&#233;matique importante nous dit que, dans un domaine suffisamment r&#233;gulier et topologiquement simple, tout champ de divergence nulle peut &#234;tre &#233;crit comme le rotationnel d&#39;un autre champ.</p>
+<p>Il existe donc un champ vectoriel $\vec A$, appel&#233; <strong>potentiel vecteur</strong>, tel que :</p>
+<div class="math-display">$$\boxed{\vec B=\vec\nabla\times\vec A}$$</div>
+<p>Le potentiel vectoriel n&#39;est pas unique. Plusieurs champs $\vec A$ peuvent produire le m&#234;me champ magn&#233;tique $\vec B$.</p>
+<p>En effet, si nous ajoutons &#224; $\vec A$ le gradient d&#39;une fonction quelconque $\chi$ :</p>
+<div class="math-display">$$\vec A'=\vec A+\vec\nabla\chi$$</div>
+<p>alors :</p>
+<div class="math-display">$$\vec\nabla\times\vec A' = \vec\nabla\times\vec A+ \vec\nabla\times\vec\nabla\chi$$</div>
+<p>Or :</p>
+<div class="math-display">$$\vec\nabla\times\vec\nabla\chi=0$$</div>
+<p>donc :</p>
+<div class="math-display">$$\boxed{\vec\nabla\times\vec A'=\vec B}$$</div>
+<p>Le potentiel vectoriel poss&#232;de ainsi une libert&#233; math&#233;matique : il n&#39;est pas enti&#232;rement d&#233;termin&#233; par le champ magn&#233;tique.</p>
 <p>Cette libert&#233; sera appel&#233;e <strong>invariance de jauge</strong>.</p>
 <p>Nous retrouverons cette notion plus tard, notamment en m&#233;canique quantique, o&#249; le potentiel vectoriel poss&#232;de une importance particuli&#232;rement fascinante.</p>
 <h3>4.2 Le potentiel &#233;lectrique</h3>
-<p>Consid&#233;rons maintenant la loi de Faraday : $$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$ Rempla&#231;ons le champ magn&#233;tique par son expression en fonction du potentiel vectoriel : $$\vec B=\vec\nabla\times\vec A$$ Nous obtenons : $$\vec\nabla\times\vec E = -\frac{\partial}{\partial t} \left(\vec\nabla\times\vec A\right)$$ Comme les d&#233;rivations spatiales et temporelles commutent : $$\vec\nabla\times\vec E = -\vec\nabla\times \frac{\partial\vec A}{\partial t}$$ soit : $$\vec\nabla\times \left( \vec E+\frac{\partial\vec A}{\partial t} \right)=0$$ Le champ entre parenth&#232;ses est donc irrotationnel.</p>
-<p>Il peut s&#39;&#233;crire comme le gradient d&#39;un potentiel scalaire. Nous introduisons alors le potentiel &#233;lectrique $\varphi$ : $$\vec E+\frac{\partial\vec A}{\partial t} =-\vec\nabla\varphi$$ Finalement : $$\boxed{ \vec E=-\vec\nabla\varphi-\frac{\partial\vec A}{\partial t} }$$ Nous pouvons donc d&#233;crire les champs &#233;lectromagn&#233;tiques &#224; partir de deux potentiels :</p>
+<p>Consid&#233;rons maintenant la loi de Faraday :</p>
+<div class="math-display">$$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$</div>
+<p>Rempla&#231;ons le champ magn&#233;tique par son expression en fonction du potentiel vectoriel :</p>
+<div class="math-display">$$\vec B=\vec\nabla\times\vec A$$</div>
+<p>Nous obtenons :</p>
+<div class="math-display">$$\vec\nabla\times\vec E = -\frac{\partial}{\partial t} \left(\vec\nabla\times\vec A\right)$$</div>
+<p>Comme les d&#233;rivations spatiales et temporelles commutent :</p>
+<div class="math-display">$$\vec\nabla\times\vec E = -\vec\nabla\times \frac{\partial\vec A}{\partial t}$$</div>
+<p>soit :</p>
+<div class="math-display">$$\vec\nabla\times \left( \vec E+\frac{\partial\vec A}{\partial t} \right)=0$$</div>
+<p>Le champ entre parenth&#232;ses est donc irrotationnel.</p>
+<p>Il peut s&#39;&#233;crire comme le gradient d&#39;un potentiel scalaire. Nous introduisons alors le potentiel &#233;lectrique $\varphi$ :</p>
+<div class="math-display">$$\vec E+\frac{\partial\vec A}{\partial t} =-\vec\nabla\varphi$$</div>
+<p>Finalement :</p>
+<div class="math-display">$$\boxed{ \vec E=-\vec\nabla\varphi-\frac{\partial\vec A}{\partial t} }$$</div>
+<p>Nous pouvons donc d&#233;crire les champs &#233;lectromagn&#233;tiques &#224; partir de deux potentiels :</p>
 <h3>Les potentiels &#233;lectromagn&#233;tiques</h3>
-<p>$$\boxed{\vec B=\vec\nabla\times\vec A}$$ $$\boxed{\vec E=-\vec\nabla\varphi-\frac{\partial\vec A}{\partial t}}$$ Le champ &#233;lectrique comporte ainsi deux contributions :</p>
+<div class="math-display">$$\boxed{\vec B=\vec\nabla\times\vec A}$$</div>
+<div class="math-display">$$\boxed{\vec E=-\vec\nabla\varphi-\frac{\partial\vec A}{\partial t}}$$</div>
+<p>Le champ &#233;lectrique comporte ainsi deux contributions :</p>
 <ul>
 <li>une contribution associ&#233;e &#224; la variation spatiale du potentiel scalaire ;</li>
 <li>une contribution associ&#233;e &#224; la variation temporelle du potentiel vectoriel.</li>
 </ul>
-<p>Dans le cas &#233;lectrostatique, lorsque les champs ne d&#233;pendent pas du temps, nous retrouvons simplement : $$\boxed{\vec E=-\vec\nabla\varphi}$$ Mais dans le cas g&#233;n&#233;ral, le potentiel vectoriel intervient aussi dans le champ &#233;lectrique.</p>
+<p>Dans le cas &#233;lectrostatique, lorsque les champs ne d&#233;pendent pas du temps, nous retrouvons simplement :</p>
+<div class="math-display">$$\boxed{\vec E=-\vec\nabla\varphi}$$</div>
+<p>Mais dans le cas g&#233;n&#233;ral, le potentiel vectoriel intervient aussi dans le champ &#233;lectrique.</p>
 <p>C&#39;est une &#233;tape conceptuelle majeure : les deux champs E et B peuvent &#234;tre d&#233;crits &#224; partir de deux potentiels, un scalaire et un vectoriel.</p>
 <h3>4.3 La libert&#233; de jauge</h3>
-<p>Nous avons vu que : $$\vec B=\vec\nabla\times\vec A$$ et : $$\vec E=-\vec\nabla\varphi- \frac{\partial\vec A}{\partial t}$$ Consid&#233;rons la transformation : $$\boxed{\vec A'=\vec A+\vec\nabla\chi}$$ Pour que le champ &#233;lectrique reste &#233;galement inchang&#233;, il suffit de transformer le potentiel scalaire selon : $$\boxed{\varphi'=\varphi-\frac{\partial\chi}{\partial t}}$$ V&#233;rifions : $$\begin{aligned} \vec{E}' &= -\vec{\nabla}\varphi' - \frac{\partial \vec{A}'}{\partial t}\\ &= -\vec{\nabla}\left(\varphi - \frac{\partial\chi}{\partial t}\right) -\frac{\partial}{\partial t}\left(\vec{A} + \vec{\nabla}\chi\right) \end{aligned}$$ Les termes en $\chi$ s&#39;annulent et nous retrouvons : $$\boxed{\vec E'=\vec E}$$ De m&#234;me : $$\boxed{\vec B'=\vec B}$$ Les potentiels peuvent donc &#234;tre modifi&#233;s sans modifier les champs &#233;lectromagn&#233;tiques.</p>
+<p>Nous avons vu que :</p>
+<div class="math-display">$$\vec B=\vec\nabla\times\vec A$$</div>
+<p>et :</p>
+<div class="math-display">$$\vec E=-\vec\nabla\varphi- \frac{\partial\vec A}{\partial t}$$</div>
+<p>Consid&#233;rons la transformation :</p>
+<div class="math-display">$$\boxed{\vec A'=\vec A+\vec\nabla\chi}$$</div>
+<p>Pour que le champ &#233;lectrique reste &#233;galement inchang&#233;, il suffit de transformer le potentiel scalaire selon :</p>
+<div class="math-display">$$\boxed{\varphi'=\varphi-\frac{\partial\chi}{\partial t}}$$</div>
+<p>V&#233;rifions : $$\begin{aligned} \vec{E}' &= -\vec{\nabla}\varphi' - \frac{\partial \vec{A}'}{\partial t}\\ &= -\vec{\nabla}\left(\varphi - \frac{\partial\chi}{\partial t}\right) -\frac{\partial}{\partial t}\left(\vec{A} + \vec{\nabla}\chi\right) \end{aligned}$$ Les termes en $\chi$ s&#39;annulent et nous retrouvons :</p>
+<div class="math-display">$$\boxed{\vec E'=\vec E}$$</div>
+<p>De m&#234;me :</p>
+<div class="math-display">$$\boxed{\vec B'=\vec B}$$</div>
+<p>Les potentiels peuvent donc &#234;tre modifi&#233;s sans modifier les champs &#233;lectromagn&#233;tiques.</p>
 <p>Ce n&#39;est pas simplement une commodit&#233; math&#233;matique. La libert&#233; de jauge deviendra une notion centrale dans les formulations modernes de la physique, notamment dans la th&#233;orie quantique des champs.</p>
 <h3>5. Maxwell pr&#233;dit la propagation des champs &#233;lectromagn&#233;tiques</h3>
 <p>C&#39;est probablement la cons&#233;quence la plus spectaculaire de ses &#233;quations.</p>
 <p>Nous allons nous placer dans une r&#233;gion de l&#39;espace d&#233;pourvue de charges et de courants.</p>
-<p>Nous avons donc : $$\rho=0,\qquad \vec j=\vec 0$$ Les &#233;quations de Maxwell deviennent : $$\vec\nabla\cdot\vec E=0$$ $$\vec\nabla\cdot\vec B=0$$ $$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$ $$\vec\nabla\times\vec B =\mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$ Regardons ce que cela implique.</p>
+<p>Nous avons donc :</p>
+<div class="math-display">$$\rho=0,\qquad \vec j=\vec 0$$</div>
+<p>Les &#233;quations de Maxwell deviennent :</p>
+<div class="math-display">$$\vec\nabla\cdot\vec E=0$$</div>
+<div class="math-display">$$\vec\nabla\cdot\vec B=0$$</div>
+<div class="math-display">$$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$</div>
+<div class="math-display">$$\vec\nabla\times\vec B =\mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$</div>
+<p>Regardons ce que cela implique.</p>
 <h3>5.1 Une variation de B produit une variation de E</h3>
-<p>La loi de Faraday nous dit : $$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$ Un champ magn&#233;tique variable implique donc un champ &#233;lectrique pr&#233;sentant un rotationnel non nul.</p>
-<p>Mais la quatri&#232;me &#233;quation nous dit aussi : $$\vec\nabla\times\vec B =\mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$ Un champ &#233;lectrique variable implique donc un champ magn&#233;tique pr&#233;sentant un rotationnel non nul.</p>
-<p>Nous avons ainsi un m&#233;canisme de couplage : $$\boxed{ \frac{\partial\vec B}{\partial t} \longrightarrow \vec E \longrightarrow \frac{\partial\vec E}{\partial t} \longrightarrow \vec B }$$ Attention : cette &#233;criture repr&#233;sente un couplage entre les variations des champs, pas une succession temporelle stricte de cr&#233;ation d&#39;un champ puis de l&#39;autre. Les deux champs &#233;voluent simultan&#233;ment.</p>
+<p>La loi de Faraday nous dit :</p>
+<div class="math-display">$$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$</div>
+<p>Un champ magn&#233;tique variable implique donc un champ &#233;lectrique pr&#233;sentant un rotationnel non nul.</p>
+<p>Mais la quatri&#232;me &#233;quation nous dit aussi :</p>
+<div class="math-display">$$\vec\nabla\times\vec B =\mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$</div>
+<p>Un champ &#233;lectrique variable implique donc un champ magn&#233;tique pr&#233;sentant un rotationnel non nul.</p>
+<p>Nous avons ainsi un m&#233;canisme de couplage :</p>
+<div class="math-display">$$\boxed{ \frac{\partial\vec B}{\partial t} \longrightarrow \vec E \longrightarrow \frac{\partial\vec E}{\partial t} \longrightarrow \vec B }$$</div>
+<p>Attention : cette &#233;criture repr&#233;sente un couplage entre les variations des champs, pas une succession temporelle stricte de cr&#233;ation d&#39;un champ puis de l&#39;autre. Les deux champs &#233;voluent simultan&#233;ment.</p>
 <figure class="topic-figure"><img class="topic-image" src="../photos/ShemaElectro8.png" alt="Les variations coupl&#233;es des champs &#233;lectrique et magn&#233;tique permettent la propagation d&#39;une onde &#233;lectromagn&#233;tique." loading="lazy"><figcaption>Les variations coupl&#233;es des champs &#233;lectrique et magn&#233;tique permettent la propagation d&#39;une onde &#233;lectromagn&#233;tique.</figcaption></figure>
 <p>Cette structure permet &#224; une perturbation &#233;lectromagn&#233;tique de se propager dans l&#39;espace sans avoir besoin de charges ou de courants pr&#233;sents localement tout au long de sa trajectoire.</p>
 <h3>5.2 D&#233;monstration de l&#39;&#233;quation de propagation</h3>
-<p>Partons de la loi de Faraday : $$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$ Prenons le rotationnel des deux membres : $$\vec\nabla\times (\vec\nabla\times\vec E) =-\frac{\partial}{\partial t} (\vec\nabla\times\vec B)$$ Nous utilisons l&#39;identit&#233; vectorielle : $$\vec\nabla\times(\vec\nabla\times\vec E) = \vec\nabla(\vec\nabla\cdot\vec E) -\vec\nabla^2\vec E$$ Or, dans le vide : $$\vec\nabla\cdot\vec E=0$$ Donc : $$-\vec\nabla^2\vec E =-\frac{\partial}{\partial t} (\vec\nabla\times\vec B)$$ Utilisons maintenant la loi d&#39;Amp&#232;re-Maxwell : $$\vec\nabla\times\vec B = \mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$ Nous obtenons : $$-\vec\nabla^2\vec E =-\mu_0\varepsilon_0 \frac{\partial^2\vec E}{\partial t^2}$$ et donc : $$\boxed{ \vec\nabla^2\vec E -\mu_0\varepsilon_0 \frac{\partial^2\vec E}{\partial t^2} =0 }$$ C&#39;est l&#39;&#233;quation d&#39;onde.</p>
-<p>De la m&#234;me mani&#232;re, nous obtenons pour le champ magn&#233;tique : $$\boxed{ \vec\nabla^2\vec B -\mu_0\varepsilon_0 \frac{\partial^2\vec B}{\partial t^2} =0 }$$</p>
+<p>Partons de la loi de Faraday :</p>
+<div class="math-display">$$\vec\nabla\times\vec E =-\frac{\partial\vec B}{\partial t}$$</div>
+<p>Prenons le rotationnel des deux membres :</p>
+<div class="math-display">$$\vec\nabla\times (\vec\nabla\times\vec E) =-\frac{\partial}{\partial t} (\vec\nabla\times\vec B)$$</div>
+<p>Nous utilisons l&#39;identit&#233; vectorielle :</p>
+<div class="math-display">$$\vec\nabla\times(\vec\nabla\times\vec E) = \vec\nabla(\vec\nabla\cdot\vec E) -\vec\nabla^2\vec E$$</div>
+<p>Or, dans le vide :</p>
+<div class="math-display">$$\vec\nabla\cdot\vec E=0$$</div>
+<p>Donc :</p>
+<div class="math-display">$$-\vec\nabla^2\vec E =-\frac{\partial}{\partial t} (\vec\nabla\times\vec B)$$</div>
+<p>Utilisons maintenant la loi d&#39;Amp&#232;re-Maxwell :</p>
+<div class="math-display">$$\vec\nabla\times\vec B = \mu_0\varepsilon_0 \frac{\partial\vec E}{\partial t}$$</div>
+<p>Nous obtenons :</p>
+<div class="math-display">$$-\vec\nabla^2\vec E =-\mu_0\varepsilon_0 \frac{\partial^2\vec E}{\partial t^2}$$</div>
+<p>et donc :</p>
+<div class="math-display">$$\boxed{ \vec\nabla^2\vec E -\mu_0\varepsilon_0 \frac{\partial^2\vec E}{\partial t^2} =0 }$$</div>
+<p>C&#39;est l&#39;&#233;quation d&#39;onde.</p>
+<p>De la m&#234;me mani&#232;re, nous obtenons pour le champ magn&#233;tique :</p>
+<div class="math-display">$$\boxed{ \vec\nabla^2\vec B -\mu_0\varepsilon_0 \frac{\partial^2\vec B}{\partial t^2} =0 }$$</div>
 <h3>5.3 La vitesse de propagation</h3>
-<p>L&#39;&#233;quation g&#233;n&#233;rale d&#39;une onde se propageant &#224; la vitesse $v$ s&#39;&#233;crit : $$\vec\nabla^2\vec F -\frac{1}{v^2} \frac{\partial^2\vec F}{\partial t^2} =0$$ En comparant avec l&#39;&#233;quation obtenue pour les champs &#233;lectromagn&#233;tiques : $$\frac{1}{v^2}=\mu_0\varepsilon_0$$ Nous trouvons donc : $$\boxed{c=\frac{1}{\sqrt{\mu_0\varepsilon_0}}}$$ La vitesse de propagation des ondes &#233;lectromagn&#233;tiques dans le vide.</p>
-<p>En utilisant les valeurs des constantes du vide, on trouve : $$c\simeq3,00\times10^8\ \mathrm{m/s}$$ Maxwell constate que cette vitesse est celle de la lumi&#232;re.</p>
+<p>L&#39;&#233;quation g&#233;n&#233;rale d&#39;une onde se propageant &#224; la vitesse $v$ s&#39;&#233;crit :</p>
+<div class="math-display">$$\vec\nabla^2\vec F -\frac{1}{v^2} \frac{\partial^2\vec F}{\partial t^2} =0$$</div>
+<p>En comparant avec l&#39;&#233;quation obtenue pour les champs &#233;lectromagn&#233;tiques :</p>
+<div class="math-display">$$\frac{1}{v^2}=\mu_0\varepsilon_0$$</div>
+<p>Nous trouvons donc :</p>
+<div class="math-display">$$\boxed{c=\frac{1}{\sqrt{\mu_0\varepsilon_0}}}$$</div>
+<p>La vitesse de propagation des ondes &#233;lectromagn&#233;tiques dans le vide.</p>
+<p>En utilisant les valeurs des constantes du vide, on trouve :</p>
+<div class="math-display">$$c\simeq3,00\times10^8\ \mathrm{m/s}$$</div>
+<p>Maxwell constate que cette vitesse est celle de la lumi&#232;re.</p>
 <p>Il en d&#233;duit que la lumi&#232;re est un ph&#233;nom&#232;ne &#233;lectromagn&#233;tique.</p>
 <p>Cette conclusion est l&#39;un des grands moments de l&#39;histoire de la physique : les &#233;quations, &#233;tablies &#224; partir de ph&#233;nom&#232;nes &#233;lectriques et magn&#233;tiques, font appara&#238;tre naturellement un ph&#233;nom&#232;ne optique.</p>
 <h3>5.4 Structure d&#39;une onde &#233;lectromagn&#233;tique</h3>
 <p>Prenons une onde plane se propageant suivant l&#39;axe $x$.</p>
-<p>On peut par exemple avoir : $$\vec E(x,t)=E_0\cos(kx-\omega t)\,\vec e_y$$ et : $$\vec B(x,t)=B_0\cos(kx-\omega t)\,\vec e_z$$ Le champ &#233;lectrique oscille selon $y$, le champ magn&#233;tique selon $z$, tandis que l&#39;onde se propage selon $x$.</p>
+<p>On peut par exemple avoir :</p>
+<div class="math-display">$$\vec E(x,t)=E_0\cos(kx-\omega t)\,\vec e_y$$</div>
+<p>et :</p>
+<div class="math-display">$$\vec B(x,t)=B_0\cos(kx-\omega t)\,\vec e_z$$</div>
+<p>Le champ &#233;lectrique oscille selon $y$, le champ magn&#233;tique selon $z$, tandis que l&#39;onde se propage selon $x$.</p>
 <figure class="topic-figure"><img class="topic-image" src="../photos/ShemaElectro9.png" alt="Onde &#233;lectromagn&#233;tique plane : les champs &#233;lectrique et magn&#233;tique sont perpendiculaires &#224; la direction de propagation." loading="lazy"><figcaption>Onde &#233;lectromagn&#233;tique plane : les champs &#233;lectrique et magn&#233;tique sont perpendiculaires &#224; la direction de propagation.</figcaption></figure>
-<p>Les trois directions sont perpendiculaires : $$\boxed{\vec E\perp\vec B\perp\vec k}$$ o&#249; $\vec k$ repr&#233;sente le vecteur d&#39;onde, donc la direction de propagation.</p>
-<p>Les amplitudes des deux champs sont li&#233;es par : $$\boxed{B_0=\frac{E_0}{c}}$$ Une onde &#233;lectromagn&#233;tique dans le vide est donc une perturbation transverse associant un champ &#233;lectrique et un champ magn&#233;tique oscillant, li&#233;s entre eux et se propageant &#224; la vitesse $c$.</p>
+<p>Les trois directions sont perpendiculaires :</p>
+<div class="math-display">$$\boxed{\vec E\perp\vec B\perp\vec k}$$</div>
+<p>o&#249; $\vec k$ repr&#233;sente le vecteur d&#39;onde, donc la direction de propagation.</p>
+<p>Les amplitudes des deux champs sont li&#233;es par :</p>
+<div class="math-display">$$\boxed{B_0=\frac{E_0}{c}}$$</div>
+<p>Une onde &#233;lectromagn&#233;tique dans le vide est donc une perturbation transverse associant un champ &#233;lectrique et un champ magn&#233;tique oscillant, li&#233;s entre eux et se propageant &#224; la vitesse $c$.</p>
 <p>Cette description est celle d&#39;une onde &#233;lectromagn&#233;tique plane dans le vide. Dans les situations g&#233;n&#233;rales, les champs peuvent avoir des g&#233;om&#233;tries et des structures plus complexes.</p>
 <h3>6. Les champs &#233;lectromagn&#233;tiques transportent de l&#39;&#233;nergie</h3>
 <p>Les champs &#233;lectromagn&#233;tiques ne sont pas simplement un moyen de d&#233;crire les forces.</p>
 <p>Ils peuvent transporter de l&#39;&#233;nergie d&#39;une r&#233;gion de l&#39;espace vers une autre.</p>
-<p>Dans le vide, la densit&#233; d&#39;&#233;nergie &#233;lectromagn&#233;tique est : $$\boxed{ u=\frac{\varepsilon_0 E^2}{2} +\frac{B^2}{2\mu_0} }$$ Le premier terme correspond &#224; l&#39;&#233;nergie &#233;lectrique, le second &#224; l&#39;&#233;nergie magn&#233;tique.</p>
-<p>Le transport de cette &#233;nergie est d&#233;crit par le vecteur de Poynting : $$\boxed{ \vec S=\frac{1}{\mu_0}\vec E\times\vec B }$$ Le vecteur $\vec S$ donne la direction du transport de l&#39;&#233;nergie &#233;lectromagn&#233;tique.</p>
-<p>Pour une onde plane dans le vide : $$\vec S\parallel\vec k$$ L&#39;&#233;nergie transport&#233;e par une onde &#233;lectromagn&#233;tique peut ainsi traverser l&#39;espace, m&#234;me en l&#39;absence de mati&#232;re.</p>
+<p>Dans le vide, la densit&#233; d&#39;&#233;nergie &#233;lectromagn&#233;tique est :</p>
+<div class="math-display">$$\boxed{ u=\frac{\varepsilon_0 E^2}{2} +\frac{B^2}{2\mu_0} }$$</div>
+<p>Le premier terme correspond &#224; l&#39;&#233;nergie &#233;lectrique, le second &#224; l&#39;&#233;nergie magn&#233;tique.</p>
+<p>Le transport de cette &#233;nergie est d&#233;crit par le vecteur de Poynting :</p>
+<div class="math-display">$$\boxed{ \vec S=\frac{1}{\mu_0}\vec E\times\vec B }$$</div>
+<p>Le vecteur $\vec S$ donne la direction du transport de l&#39;&#233;nergie &#233;lectromagn&#233;tique.</p>
+<p>Pour une onde plane dans le vide :</p>
+<div class="math-display">$$\vec S\parallel\vec k$$</div>
+<p>L&#39;&#233;nergie transport&#233;e par une onde &#233;lectromagn&#233;tique peut ainsi traverser l&#39;espace, m&#234;me en l&#39;absence de mati&#232;re.</p>
 <p>C&#39;est ce qui permet notamment :</p>
 <ul>
 <li>&#224; la lumi&#232;re du Soleil de nous parvenir ;</li>

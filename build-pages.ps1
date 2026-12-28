@@ -162,57 +162,64 @@ function Convert-Markdown([string]$content) {
       continue
     }
 
-    $imageMatch = [Regex]::Match($line.Trim(), '^!\[(?<alt>[^\]]+)\]\((?<path>\.\./photos/(?<file>[A-Za-z0-9._-]+\.png))\)$')
-    if ($imageMatch.Success) {
+    $displayMathMatch = [Regex]::Match($line.Trim(), '^\$\$(?<formula>.+?)\$\$$')
+    if ($displayMathMatch.Success) {
       Write-List
       Write-Paragraph
-      $imagePath = Join-Path $root "photos\$($imageMatch.Groups["file"].Value)"
-      if (-not (Test-Path -LiteralPath $imagePath -PathType Leaf)) {
-        throw "Image mentionnée mais introuvable : $imagePath"
-      }
-      $alt = [System.Net.WebUtility]::HtmlEncode($imageMatch.Groups["alt"].Value)
-      $path = $imageMatch.Groups["path"].Value
-      $result.Add("<figure class=`"topic-figure`"><img class=`"topic-image`" src=`"$path`" alt=`"$alt`" loading=`"lazy`"><figcaption>$alt</figcaption></figure>")
-    } elseif ($line -match '^\s*>\s?(?<text>.*)$') {
-      Write-List
-      Write-Paragraph
-      $quoteParagraphs = [Collections.Generic.List[string]]::new()
-      $quoteLines = [Collections.Generic.List[string]]::new()
-      while ($lineIndex -lt $lines.Count -and $lines[$lineIndex] -match '^\s*>\s?(?<text>.*)$') {
-        $quoteText = $Matches["text"]
-        if ([string]::IsNullOrWhiteSpace($quoteText)) {
-          if ($quoteLines.Count -gt 0) {
-            $quoteParagraphs.Add((Convert-Paragraph ($quoteLines -join " ")))
-            $quoteLines.Clear()
-          }
-        } else {
-          $quoteLines.Add($quoteText.Trim())
-        }
-        $lineIndex++
-      }
-      if ($quoteLines.Count -gt 0) {
-        $quoteParagraphs.Add((Convert-Paragraph ($quoteLines -join " ")))
-      }
-      $lineIndex--
-      $result.Add("<blockquote>$($quoteParagraphs -join "`n")</blockquote>")
-    } elseif ($line -match "^\s*-\s+(.+?)\s*$") {
-      Write-Paragraph
-      $listItems.Add($Matches[1])
-    } elseif ($line -match "^\s*#{1,5}\s*$") {
-      Write-List
-      Write-Paragraph
-    } elseif ($line -match "^\s*(#{1,5})\s+(.+?)\s*$") {
-      Write-List
-      Write-Paragraph
-      $level = [Math]::Min($Matches[1].Length + 1, 4)
-      $heading = [System.Net.WebUtility]::HtmlEncode($Matches[2].Trim("* ").Trim())
-      # On ne doit pas encoder le LaTeX dans les titres non plus
-      $result.Add("<h$level>$heading</h$level>")
-    } elseif ([string]::IsNullOrWhiteSpace($line)) {
-      Write-Paragraph
+      $formula = $displayMathMatch.Groups["formula"].Value.Replace("<", "&lt;").Replace(">", "&gt;")
+      $result.Add('<div class="math-display">$$' + $formula + '$$</div>')
     } else {
-      Write-List
-      $paragraph.Add($line.Trim())
+      $imageMatch = [Regex]::Match($line.Trim(), '^!\[(?<alt>[^\]]+)\]\((?<path>\.\./photos/(?<file>[A-Za-z0-9._-]+\.png))\)$')
+      if ($imageMatch.Success) {
+        Write-List
+        Write-Paragraph
+        $imagePath = Join-Path $root "photos\$($imageMatch.Groups["file"].Value)"
+        if (-not (Test-Path -LiteralPath $imagePath -PathType Leaf)) {
+          throw "Image mentionnée mais introuvable : $imagePath"
+        }
+        $alt = [System.Net.WebUtility]::HtmlEncode($imageMatch.Groups["alt"].Value)
+        $path = $imageMatch.Groups["path"].Value
+        $result.Add("<figure class=`"topic-figure`"><img class=`"topic-image`" src=`"$path`" alt=`"$alt`" loading=`"lazy`"><figcaption>$alt</figcaption></figure>")
+      } elseif ($line -match '^\s*>\s?(?<text>.*)$') {
+        Write-List
+        Write-Paragraph
+        $quoteParagraphs = [Collections.Generic.List[string]]::new()
+        $quoteLines = [Collections.Generic.List[string]]::new()
+        while ($lineIndex -lt $lines.Count -and $lines[$lineIndex] -match '^\s*>\s?(?<text>.*)$') {
+          $quoteText = $Matches["text"]
+          if ([string]::IsNullOrWhiteSpace($quoteText)) {
+            if ($quoteLines.Count -gt 0) {
+              $quoteParagraphs.Add((Convert-Paragraph ($quoteLines -join " ")))
+              $quoteLines.Clear()
+            }
+          } else {
+            $quoteLines.Add($quoteText.Trim())
+          }
+        }
+        if ($quoteLines.Count -gt 0) {
+          $quoteParagraphs.Add((Convert-Paragraph ($quoteLines -join " ")))
+        }
+        $lineIndex--
+        $result.Add("<blockquote>$($quoteParagraphs -join "`n")</blockquote>")
+      } elseif ($line -match "^\s*-\s+(.+?)\s*$") {
+        Write-Paragraph
+        $listItems.Add($Matches[1])
+      } elseif ($line -match "^\s*#{1,5}\s*$") {
+        Write-List
+        Write-Paragraph
+      } elseif ($line -match "^\s*(#{1,5})\s+(.+?)\s*$") {
+        Write-List
+        Write-Paragraph
+        $level = [Math]::Min($Matches[1].Length + 1, 4)
+        $heading = [System.Net.WebUtility]::HtmlEncode($Matches[2].Trim("* ").Trim())
+        # On ne doit pas encoder le LaTeX dans les titres non plus
+        $result.Add("<h$level>$heading</h$level>")
+      } elseif ([string]::IsNullOrWhiteSpace($line)) {
+        Write-Paragraph
+      } else {
+        Write-List
+        $paragraph.Add($line.Trim())
+      }
     }
   }
   Write-List

@@ -32,7 +32,12 @@ function Convert-Markdown([string]$content) {
   }
 
   foreach ($line in ($content -split "`r?`n")) {
-    if ($line -match "^\s*#{1,5}\s*$") {
+    $displayMathMatch = [Regex]::Match($line.Trim(), '^\$\$(?<formula>.+?)\$\$$')
+    if ($displayMathMatch.Success) {
+      Write-Paragraph
+      $formula = $displayMathMatch.Groups["formula"].Value.Replace("<", "&lt;").Replace(">", "&gt;")
+      $result.Add('<div class="math-display">$$' + $formula + '$$</div>')
+    } elseif ($line -match "^\s*#{1,5}\s*$") {
       Write-Paragraph
     } elseif ($line -match "^\s*(#{1,5})\s+(.+?)\s*$") {
       Write-Paragraph

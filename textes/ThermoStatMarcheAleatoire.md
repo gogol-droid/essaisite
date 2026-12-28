@@ -59,7 +59,7 @@ On peut aller plus loin que la seule valeur moyenne. Par le théorème central l
 
 $$ \sigma=a\sqrt{\frac{n}{2}} $$
 
-La densité de probabilité de la position $(x,y)$ s'écrit alors :
+La densité de probabilité de la position $x,y$ s'écrit alors :
 
 $$ p(x,y)=\frac{1}{2\pi\sigma^2}\exp\left(-\frac{x^2+y^2}{2\sigma^2}\right) $$
 
@@ -104,7 +104,7 @@ $$ \boxed{\langle R^2\rangle=4Dt} $$
 
 où $D$ est le **coefficient de diffusion**. Pour cette marche dans le plan, $D=a^2/(4\tau)$. En une dimension, on a $\langle x^2\rangle=2Dt$, et en trois dimensions $\langle R^2\rangle=6Dt$.
 
-La densité de probabilité de trouver la particule en $(x,y)$ au temps $t$ devient :
+La densité de probabilité de trouver la particule en $x,y$ au temps $t$ devient :
 
 $$ p(x,y,t)=\frac{1}{4\pi Dt}\exp\left(-\frac{x^2+y^2}{4Dt}\right) $$
 

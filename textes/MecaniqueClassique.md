@@ -114,9 +114,7 @@ C'est un concept profond, dont le champ d'application s'étend au-delà de la m�
 
 On définit l'**action** entre deux instants $t_1$ et $t_2$ :
 
-$$
-S=\int_{t_1}^{t_2} L\,dt=\int_{t_1}^{t_2}(T-V)\,dt
-$$
+$$S=\int_{t_1}^{t_2} L\,dt=\int_{t_1}^{t_2}(T-V)\,dt$$
 
 Le principe de moindre action, plus exactement principe d'action stationnaire, dit :
 
@@ -210,9 +208,7 @@ Le raisonnement intuitif est le suivant : si le crochet était positif quelque p
 
 Pour les systèmes mécaniques usuels, on définit :
 
-$$
-L = T - V
-$$
+$$L = T - V$$
 
 où :
 
@@ -223,17 +219,13 @@ Attention au signe : c'est bien $T-V$, pas $T+V$. L'énergie mécanique totale, 
 
 Toute la mécanique du système est contenue dans une seule fonction :
 
-$$
-L(q_1,\dots,q_n,\dot q_1,\dots,\dot q_n,t)
-$$
+$$L(q_1,\dots,q_n,\dot q_1,\dots,\dot q_n,t)$$
 
 ### Les équations de Lagrange
 
 Pour chaque coordonnée généralisée $q_i$, on écrit :
 
-$$
-\frac{d}{dt}\left(\frac{\partial L}{\partial \dot q_i}\right)-\frac{\partial L}{\partial q_i}=0
-$$
+$$\frac{d}{dt}\left(\frac{\partial L}{\partial \dot q_i}\right)-\frac{\partial L}{\partial q_i}=0$$
 
 Il y a donc une équation par degré de liberté.
 
@@ -328,49 +320,35 @@ Masse $m$, longueur $\ell$, angle $\theta$ par rapport à la verticale.
 
 La vitesse vaut $\ell\dot\theta$, donc :
 
-$$
-T=\frac12 m\ell^2\dot\theta^2
-$$
+$$T=\frac12 m\ell^2\dot\theta^2$$
 
 Si on prend l'origine des potentiels au point le plus bas :
 
-$$
-V=mg\ell(1-\cos\theta)
-$$
+$$V=mg\ell(1-\cos\theta)$$
 
 À une constante près, on peut aussi écrire $V=-mg\ell\cos\theta$. Une constante dans $V$ ne change pas les équations, car elle disparaît quand on dérive.
 
 Donc :
 
-$$
-L=\frac12 m\ell^2\dot\theta^2+mg\ell\cos\theta
-$$
+$$L=\frac12 m\ell^2\dot\theta^2+mg\ell\cos\theta$$
 
 Lagrange pour $q=\theta$ :
 
-$$
-\frac{\partial L}{\partial \dot\theta}=m\ell^2\dot\theta, \qquad \frac{d}{dt}\left(\frac{\partial L}{\partial \dot\theta}\right)=m\ell^2\ddot\theta, \qquad \frac{\partial L}{\partial\theta}=-mg\ell\sin\theta
-$$
+$$\frac{\partial L}{\partial \dot\theta}=m\ell^2\dot\theta, \qquad \frac{d}{dt}\left(\frac{\partial L}{\partial \dot\theta}\right)=m\ell^2\ddot\theta, \qquad \frac{\partial L}{\partial\theta}=-mg\ell\sin\theta$$
 
 Donc :
 
-$$
-m\ell^2\ddot\theta+mg\ell\sin\theta=0
-$$
+$$m\ell^2\ddot\theta+mg\ell\sin\theta=0$$
 
 soit :
 
-$$
-\ddot\theta+\frac{g}{\ell}\sin\theta=0
-$$
+$$\ddot\theta+\frac{g}{\ell}\sin\theta=0$$
 
 C'est l'équation exacte du pendule, sans approximation des petits angles, et sans jamais avoir calculé la tension du fil.
 
 Si $\theta$ est petit, $\sin\theta\simeq\theta$, et on retrouve l'oscillateur harmonique :
 
-$$
-\ddot\theta+\frac{g}{\ell}\theta\simeq 0
-$$
+$$\ddot\theta+\frac{g}{\ell}\theta\simeq 0$$
 
 Remarquez le point essentiel : la non-linéarité du pendule tient dans ce $\sin\theta$. C'est elle qui, dans le double pendule, finira par produire le chaos.
 
@@ -378,27 +356,19 @@ Remarquez le point essentiel : la non-linéarité du pendule tient dans ce $\sin
 
 Masse $m$, ressort de raideur $k$, position $x$ comptée depuis l'équilibre.
 
-$$
-T=\frac12 m\dot x^2, \qquad V=\frac12 kx^2
-$$
+$$T=\frac12 m\dot x^2, \qquad V=\frac12 kx^2$$
 
 Donc :
 
-$$
-L=\frac12 m\dot x^2-\frac12 kx^2
-$$
+$$L=\frac12 m\dot x^2-\frac12 kx^2$$
 
 On applique Lagrange pour $q=x$ :
 
-$$
-\frac{\partial L}{\partial \dot x}=m\dot x, \qquad \frac{d}{dt}\left(\frac{\partial L}{\partial \dot x}\right)=m\ddot x, \qquad \frac{\partial L}{\partial x}=-kx
-$$
+$$\frac{\partial L}{\partial \dot x}=m\dot x, \qquad \frac{d}{dt}\left(\frac{\partial L}{\partial \dot x}\right)=m\ddot x, \qquad \frac{\partial L}{\partial x}=-kx$$
 
 Donc :
 
-$$
-m\ddot x+kx=0
-$$
+$$m\ddot x+kx=0$$
 
 On retrouve l'équation connue. Rien de nouveau ici, sinon la méthode.
 

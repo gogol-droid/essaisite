@@ -74,7 +74,7 @@ Pour décrire un système, nous utilisons des grandeurs macroscopiques.
 
 Prenons un gaz simple.
 
-Son état peut être décrit par $(P,V,T,n)$,
+Son état peut être décrit par $P,V,T,n$,
 
 où $n$ représente la quantité de matière, exprimée en moles.
 
@@ -82,9 +82,7 @@ Ces grandeurs ne sont cependant pas indépendantes.
 
 Pour un gaz parfait :
 
-$$
-PV=nRT
-$$
+$$PV=nRT$$
 
 C'est une équation d'état, où $R$ est la constante des gaz parfaits.
 
@@ -144,9 +142,7 @@ Elle exclut généralement l'énergie cinétique et l'énergie potentielle macro
 
 Pour un système constitué de particules :
 
-$$
-U=E_{\mathrm{micro}}
-$$
+$$U=E_{\mathrm{micro}}$$
 
 Plus précisément, en mécanique statistique, on identifiera cette énergie interne à la moyenne statistique de l'énergie microscopique.
 
@@ -158,9 +154,7 @@ Le premier principe est une expression du principe de conservation de l'énergie
 
 Pour un système fermé, en négligeant les variations d'énergie cinétique et potentielle macroscopiques :
 
-$$
-\boxed{\Delta U=Q+W}
-$$
+$$\boxed{\Delta U=Q+W}$$
 
 Avec la convention suivante :
 
@@ -182,9 +176,7 @@ L'entropie $S$ est une fonction d'état extensive qui intervient dans le deuxiè
 
 Pour une transformation réversible :
 
-$$
-\boxed{dS=\frac{\delta Q_{\mathrm{rev}}}{T}}
-$$
+$$\boxed{dS=\frac{\delta Q_{\mathrm{rev}}}{T}}$$
 
 Cette relation donne la variation infinitésimale d'entropie le long d'un chemin réversible.
 
@@ -200,10 +192,7 @@ La température est une grandeur intensive qui caractérise l'état thermique d'
 
 Mais il existe une définition beaucoup plus profonde, directement liée aux fonctions thermodynamiques :
 
-$$
-\boxed{\frac{1}{T}=
-\left(\frac{\partial S}{\partial U}\right)_{V,N}}
-$$
+$$\boxed{\frac{1}{T}= \left(\frac{\partial S}{\partial U}\right)_{V,N}}$$
 
 Cette expression est remarquable.
 
@@ -223,15 +212,11 @@ On pourrait essayer de décrire tous les échanges microscopiques. Mais la therm
 
 Le système étant isolé :
 
-$$
-U_{\mathrm{total}}=\mathrm{constante}
-$$
+$$U_{\mathrm{total}}=\mathrm{constante}$$
 
 Et le deuxième principe impose :
 
-$$
-\boxed{\Delta S_{\mathrm{total}}\geq 0}
-$$
+$$\boxed{\Delta S_{\mathrm{total}}\geq 0}$$
 
 L'équilibre correspond à un maximum d'entropie compatible avec les contraintes imposées.
 
@@ -239,9 +224,7 @@ L'équilibre correspond à un maximum d'entropie compatible avec les contraintes
 
 Pour un système isolé, l'état d'équilibre stable maximise l'entropie sous les contraintes imposées.
 
-$$
-\boxed{S=S_{\max}}
-$$
+$$\boxed{S=S_{\max}}$$
 
 Pour d'autres conditions expérimentales, on utilisera d'autres potentiels thermodynamiques, dont l'énergie libre de Helmholtz et l'énergie libre de Gibbs.
 

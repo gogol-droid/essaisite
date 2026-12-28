@@ -63,11 +63,11 @@
 <h3>Les variables d&#39;&#233;tat</h3>
 <p>Pour d&#233;crire un syst&#232;me, nous utilisons des grandeurs macroscopiques.</p>
 <p>Prenons un gaz simple.</p>
-<p>Son &#233;tat peut &#234;tre d&#233;crit par $(P,V,T,n)$,</p>
+<p>Son &#233;tat peut &#234;tre d&#233;crit par $P,V,T,n$,</p>
 <p>o&#249; $n$ repr&#233;sente la quantit&#233; de mati&#232;re, exprim&#233;e en moles.</p>
 <p>Ces grandeurs ne sont cependant pas ind&#233;pendantes.</p>
 <p>Pour un gaz parfait :</p>
-<p>$$ PV=nRT $$</p>
+<div class="math-display">$$PV=nRT$$</div>
 <p>C&#39;est une &#233;quation d&#39;&#233;tat, o&#249; $R$ est la constante des gaz parfaits.</p>
 <p>Elle impose une relation entre les variables thermodynamiques.</p>
 <p>Par exemple, si nous connaissons $P$, $V$ et $n$, nous pouvons d&#233;terminer $T$.</p>
@@ -101,13 +101,13 @@
 </ul>
 <p>Elle exclut g&#233;n&#233;ralement l&#39;&#233;nergie cin&#233;tique et l&#39;&#233;nergie potentielle macroscopiques du syst&#232;me consid&#233;r&#233; dans son ensemble.</p>
 <p>Pour un syst&#232;me constitu&#233; de particules :</p>
-<p>$$ U=E_{\mathrm{micro}} $$</p>
+<div class="math-display">$$U=E_{\mathrm{micro}}$$</div>
 <p>Plus pr&#233;cis&#233;ment, en m&#233;canique statistique, on identifiera cette &#233;nergie interne &#224; la moyenne statistique de l&#39;&#233;nergie microscopique.</p>
 <p>Il est important de comprendre que $U$ est une fonction d&#39;&#233;tat : sa variation ne d&#233;pend que de l&#39;&#233;tat initial et de l&#39;&#233;tat final.</p>
 <h3>Le premier principe</h3>
 <p>Le premier principe est une expression du principe de conservation de l&#39;&#233;nergie.</p>
 <p>Pour un syst&#232;me ferm&#233;, en n&#233;gligeant les variations d&#39;&#233;nergie cin&#233;tique et potentielle macroscopiques :</p>
-<p>$$ \boxed{\Delta U=Q+W} $$</p>
+<div class="math-display">$$\boxed{\Delta U=Q+W}$$</div>
 <p>Avec la convention suivante :</p>
 <ul>
 <li>$Q&gt;0$ si le syst&#232;me re&#231;oit de la chaleur.</li>
@@ -120,7 +120,7 @@
 <h3>L&#39;entropie</h3>
 <p>L&#39;entropie $S$ est une fonction d&#39;&#233;tat extensive qui intervient dans le deuxi&#232;me principe.</p>
 <p>Pour une transformation r&#233;versible :</p>
-<p>$$ \boxed{dS=\frac{\delta Q_{\mathrm{rev}}}{T}} $$</p>
+<div class="math-display">$$\boxed{dS=\frac{\delta Q_{\mathrm{rev}}}{T}}$$</div>
 <p>Cette relation donne la variation infinit&#233;simale d&#39;entropie le long d&#39;un chemin r&#233;versible.</p>
 <p>Attention : $\delta Q_{\mathrm{rev}}$ d&#233;signe ici la chaleur infinit&#233;simale &#233;chang&#233;e au cours d&#39;un chemin r&#233;versible reliant deux &#233;tats. La chaleur d&#233;pend du chemin suivi et n&#39;est pas une fonction d&#39;&#233;tat.</p>
 <p>L&#39;entropie permet notamment de quantifier la dispersion de l&#39;&#233;nergie et de caract&#233;riser les possibilit&#233;s d&#39;&#233;volution spontan&#233;e d&#39;un syst&#232;me.</p>
@@ -128,7 +128,7 @@
 <h3>La temp&#233;rature absolue</h3>
 <p>La temp&#233;rature est une grandeur intensive qui caract&#233;rise l&#39;&#233;tat thermique d&#39;un syst&#232;me.</p>
 <p>Mais il existe une d&#233;finition beaucoup plus profonde, directement li&#233;e aux fonctions thermodynamiques :</p>
-<p>$$ \boxed{\frac{1}{T}= \left(\frac{\partial S}{\partial U}\right)_{V,N}} $$</p>
+<div class="math-display">$$\boxed{\frac{1}{T}= \left(\frac{\partial S}{\partial U}\right)_{V,N}}$$</div>
 <p>Cette expression est remarquable.</p>
 <p>Elle signifie que la temp&#233;rature est d&#233;finie par la mani&#232;re dont l&#39;entropie varie lorsque l&#39;on modifie l&#39;&#233;nergie interne, &#224; volume et nombre de particules constants.</p>
 <p>Cette d&#233;finition conduit naturellement &#224; l&#39;&#233;chelle Kelvin et &#224; la notion de z&#233;ro absolu.</p>
@@ -138,13 +138,13 @@
 <p>Comment d&#233;terminer cette temp&#233;rature finale ?</p>
 <p>On pourrait essayer de d&#233;crire tous les &#233;changes microscopiques. Mais la thermodynamique nous donne une m&#233;thode beaucoup plus simple.</p>
 <p>Le syst&#232;me &#233;tant isol&#233; :</p>
-<p>$$ U_{\mathrm{total}}=\mathrm{constante} $$</p>
+<div class="math-display">$$U_{\mathrm{total}}=\mathrm{constante}$$</div>
 <p>Et le deuxi&#232;me principe impose :</p>
-<p>$$ \boxed{\Delta S_{\mathrm{total}}\geq 0} $$</p>
+<div class="math-display">$$\boxed{\Delta S_{\mathrm{total}}\geq 0}$$</div>
 <p>L&#39;&#233;quilibre correspond &#224; un maximum d&#39;entropie compatible avec les contraintes impos&#233;es.</p>
 <h4>Le principe fondamental de recherche de l&#39;&#233;quilibre</h4>
 <p>Pour un syst&#232;me isol&#233;, l&#39;&#233;tat d&#39;&#233;quilibre stable maximise l&#39;entropie sous les contraintes impos&#233;es.</p>
-<p>$$ \boxed{S=S_{\max}} $$</p>
+<div class="math-display">$$\boxed{S=S_{\max}}$$</div>
 <p>Pour d&#39;autres conditions exp&#233;rimentales, on utilisera d&#39;autres potentiels thermodynamiques, dont l&#39;&#233;nergie libre de Helmholtz et l&#39;&#233;nergie libre de Gibbs.</p>
 <p>Nous pourrons ainsi traiter :</p>
 <ul>

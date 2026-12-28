@@ -35,7 +35,7 @@
 <li>&#233;tat occup&#233;, $n=1$ : poids $e^{-(\varepsilon-\mu)/k_BT}$.</li>
 </ul>
 <p>L&#39;occupation moyenne est donc :</p>
-<p>$$ \boxed{f(\varepsilon)=\frac{1}{e^{(\varepsilon-\mu)/k_BT}+1}} $$</p>
+<div class="math-display">$$ \boxed{f(\varepsilon)=\frac{1}{e^{(\varepsilon-\mu)/k_BT}+1}} $$</div>
 <p>C&#39;est la distribution de Fermi-Dirac. Le signe $+$ au d&#233;nominateur est la signature de l&#39;exclusion. Pour un boson, l&#39;occupation peut valoir $n=0,1,2,\ldots$, la somme g&#233;om&#233;trique donne un signe $-$, et l&#39;on retrouve Bose-Einstein.</p>
 <p>Quelques lectures imm&#233;diates :</p>
 <ul>
@@ -51,22 +51,22 @@
 <p>Il va falloir compter le nombre de modes accessibles &#224; un gaz de fermions de spin $1/2$ dans un volume $V$.</p>
 <h4>Comptons les &#233;tats.</h4>
 <p>Pla&#231;ons les fermions dans un cube de c&#244;t&#233; $L$, de volume $V=L^3$. Comme une corde fix&#233;e &#224; ses deux extr&#233;mit&#233;s, une onde stationnaire doit loger un nombre entier de demi-longueurs d&#39;onde dans la bo&#238;te :</p>
-<p>$$ L=n\frac{\lambda}{2}, \qquad n=1,2,3,\ldots $$</p>
+<div class="math-display">$$ L=n\frac{\lambda}{2}, \qquad n=1,2,3,\ldots $$</div>
 <p>En trois dimensions, chaque composante du vecteur d&#39;onde est donc quantifi&#233;e :</p>
 <p>$$ k_x=\frac{\pi n_x}{L}, \qquad k_y=\frac{\pi n_y}{L}, \qquad k_z=\frac{\pi n_z}{L} $$</p>
 <p>avec $n_x$, $n_y$, $n_z$ entiers positifs. L&#39;impulsion vaut $\vec p=\hbar\vec k$, et l&#39;&#233;nergie :</p>
 <p>$$ \varepsilon=\frac{p^2}{2m} =\frac{\pi^2\hbar^2}{2mL^2} \left(n_x^2+n_y^2+n_z^2\right) $$</p>
-<p>&#192; temp&#233;rature nulle, on remplit les &#233;tats d&#39;&#233;nergie croissante, donc les points $(n_x,n_y,n_z)$ de plus petit rayon. Les &#233;tats occup&#233;s forment une sph&#232;re dans l&#39;espace des impulsions, de rayon $p_F$ : c&#39;est la mer de Fermi, et sa surface $p=p_F$ est la surface de Fermi.</p>
+<p>&#192; temp&#233;rature nulle, on remplit les &#233;tats d&#39;&#233;nergie croissante, donc les points $n_x,n_y,n_z$ de plus petit rayon. Les &#233;tats occup&#233;s forment une sph&#232;re dans l&#39;espace des impulsions, de rayon $p_F$ : c&#39;est la mer de Fermi, et sa surface $p=p_F$ est la surface de Fermi.</p>
 <figure class="topic-figure"><img class="topic-image" src="../photos/Fig1Fermi_Dirac.png" alt="Comptage des &#233;tats orbitaux dans l&#39;espace des impulsions : les &#233;tats &#224; l&#39;int&#233;rieur de la sph&#232;re de rayon pF sont occup&#233;s &#224; temp&#233;rature nulle, avec deux orientations de spin possibles par &#233;tat orbital." loading="lazy"><figcaption>Comptage des &#233;tats orbitaux dans l&#39;espace des impulsions : les &#233;tats &#224; l&#39;int&#233;rieur de la sph&#232;re de rayon pF sont occup&#233;s &#224; temp&#233;rature nulle, avec deux orientations de spin possibles par &#233;tat orbital.</figcaption></figure>
 <p>Il reste &#224; compter les points. Dans l&#39;espace des impulsions, deux valeurs voisines de $p_x$ sont s&#233;par&#233;es de $\pi\hbar/L$ : chaque &#233;tat orbital occupe donc un volume &#233;l&#233;mentaire $(\pi\hbar/L)^3$, mais seulement dans l&#39;octant positif, puisque $n_x$, $n_y$, $n_z$ sont positifs. Changer les signes de $k_x$, $k_y$, $k_z$ ne cr&#233;e pas de nouveaux modes stationnaires. En d&#233;pliant les huit octants, on peut compter dans la sph&#232;re enti&#232;re avec un volume &#233;l&#233;mentaire effectif huit fois plus grand :</p>
-<p>$$ \left(\frac{2\pi\hbar}{L}\right)^3=\frac{(2\pi\hbar)^3}{V} $$</p>
+<div class="math-display">$$ \left(\frac{2\pi\hbar}{L}\right)^3=\frac{(2\pi\hbar)^3}{V} $$</div>
 <p>Le nombre d&#39;&#233;tats orbitaux dans la sph&#232;re est le rapport de son volume &#224; ce volume &#233;l&#233;mentaire. En multipliant par $2$ pour les deux orientations du spin, on obtient le nombre de fermions :</p>
 <p>$$ N=2\,\frac{V}{(2\pi\hbar)^3}\,\frac{4\pi p_F^3}{3} =\frac{Vp_F^3}{3\pi^2\hbar^3} $$</p>
 <p>Compter des points par un volume n&#39;est l&#233;gitime que si la sph&#232;re contient un tr&#232;s grand nombre de points, ce qui est le cas pour un &#233;chantillon macroscopique. Les d&#233;tails des conditions aux limites, parois ou conditions p&#233;riodiques, ne changent pas ce comptage en volume.</p>
 <p>Avec la densit&#233; $n=N/V$, on inverse la relation pour obtenir l&#39;impulsion de Fermi :</p>
-<p>$$ p_F=\hbar(3\pi^2n)^{1/3} $$</p>
+<div class="math-display">$$ p_F=\hbar(3\pi^2n)^{1/3} $$</div>
 <p>puis l&#39;&#233;nergie de Fermi, pour des fermions non relativistes de masse $m$ :</p>
-<p>$$ \boxed{\varepsilon_F=\frac{\hbar^2}{2m}(3\pi^2n)^{2/3}} $$</p>
+<div class="math-display">$$ \boxed{\varepsilon_F=\frac{\hbar^2}{2m}(3\pi^2n)^{2/3}} $$</div>
 <p>Plus le gaz est dense, plus il faut monter haut en &#233;nergie pour loger tout le monde.</p>
 <p>On aura aussi besoin du nombre d&#39;&#233;tats par unit&#233; d&#39;&#233;nergie, la densit&#233; d&#39;&#233;tats $g(\varepsilon)$. Le nombre d&#39;&#233;tats d&#39;&#233;nergie inf&#233;rieure &#224; $\varepsilon$ s&#39;obtient en rempla&#231;ant $p_F$ par $p=\sqrt{2m\varepsilon}$ dans le comptage pr&#233;c&#233;dent :</p>
 <p>$$ N(\varepsilon)=\frac{V}{3\pi^2} \left(\frac{2m\varepsilon}{\hbar^2}\right)^{3/2} $$</p>
@@ -74,20 +74,18 @@
 <p>$$ g(\varepsilon)=\frac{dN}{d\varepsilon} =\frac{V}{2\pi^2} \left(\frac{2m}{\hbar^2}\right)^{3/2}\sqrt{\varepsilon} $$</p>
 <p>La densit&#233; d&#39;&#233;tats cro&#238;t comme $\sqrt{\varepsilon}$ : il y a davantage de places disponibles quand on monte en &#233;nergie. Ce d&#233;tail aura son importance d&#232;s que la temp&#233;rature ne sera plus nulle.</p>
 <p>&#192; temp&#233;rature nulle, l&#39;&#233;nergie totale s&#39;obtient en sommant $\varepsilon$ sur les &#233;tats occup&#233;s :</p>
-<p>$$ U=\int_0^{\varepsilon_F}\varepsilon g(\varepsilon)\,d\varepsilon $$</p>
+<div class="math-display">$$ U=\int_0^{\varepsilon_F}\varepsilon g(\varepsilon)\,d\varepsilon $$</div>
 <p>Comme $g(\varepsilon)\propto\sqrt{\varepsilon}$, l&#39;&#233;nergie moyenne par fermion est le rapport de deux int&#233;grales en puissances de $\varepsilon$, ce qui donne $\frac{3}{5}\varepsilon_F$, donc $U=\frac35N\varepsilon_F$. &#192; $N$ fix&#233;, $\varepsilon_F\propto n^{2/3}\propto V^{-2/3}$, donc $U\propto V^{-2/3}$. La pression suit par $P=-(\partial U/\partial V)_N$ :</p>
-<p>$$ P=\frac{2U}{3V}=\frac25n\varepsilon_F $$</p>
-<p>cette <strong>pression de d&#233;g&#233;n&#233;rescence</strong> ne vient pas de l&#39;agitation thermique, mais de l&#39;impossibilit&#233; de comprimer les fermions dans les m&#234;mes &#233;tats.</p>
+<div class="math-display">$$ P=\frac{2U}{3V}=\frac25n\varepsilon_F $$</div>
+<p>Cette <strong>pression de d&#233;g&#233;n&#233;rescence</strong> ne vient pas de l&#39;agitation thermique, mais de l&#39;impossibilit&#233; de comprimer les fermions dans les m&#234;mes &#233;tats.</p>
 <p>On d&#233;finit enfin la temp&#233;rature de Fermi :</p>
-<p>$$ T_F=\frac{\varepsilon_F}{k_B} $$</p>
+<div class="math-display">$$ T_F=\frac{\varepsilon_F}{k_B} $$</div>
 <p>Ce n&#39;est pas une temp&#233;rature r&#233;elle du syst&#232;me, mais l&#39;&#233;chelle &#224; comparer &#224; $T$. Si $T\ll T_F$, le gaz est dit d&#233;g&#233;n&#233;r&#233; : il ressemble encore &#224; sa mer de Fermi de temp&#233;rature nulle.</p>
 <h4>3. Temp&#233;rature finie : seule la surface bouge</h4>
 <p>&#192; temp&#233;rature finie, l&#39;escalier s&#39;adoucit sur une largeur d&#39;&#233;nergie de l&#39;ordre de $k_BT$ autour de $\mu$. Les &#233;tats profonds, tr&#232;s au-dessous de $\varepsilon_F$, restent occup&#233;s. Les &#233;tats tr&#232;s au-dessus restent vides. Seuls les fermions proches de la surface de Fermi peuvent changer d&#39;&#233;tat, parce qu&#39;il y a des places libres &#224; proximit&#233;.</p>
 <p>C&#39;est le point essentiel. Chauffer un gaz de Fermi d&#233;g&#233;n&#233;r&#233; ne met pas tous les fermions en mouvement thermique. Cela ne remue qu&#39;une couche mince &#224; la surface de la mer.</p>
-<p>La fraction de fermions thermiquement actifs est de l&#39;ordre de $T/T_F$. Le potentiel chimique ne s&#39;&#233;carte que tr&#232;s peu de $\varepsilon_F$ :</p>
-<p>$$ \mu(T)\simeq\varepsilon_F \left[1-\frac{\pi^2}{12}\left(\frac{T}{T_F}\right)^2\right] $$</p>
-<p>tant que $T\ll T_F$.</p>
-<figure class="topic-figure"><img class="topic-image" src="../photos/Fig2Fermi_Dirac.png" alt="Le saut &#224; temp&#233;rature nulle s&#39;adoucit autour du potentiel chimique mu quand la temp&#233;rature augmente sur une largeur de l&#39;ordre de $k_BT$ autour de $\mu$." loading="lazy"><figcaption>Le saut &#224; temp&#233;rature nulle s&#39;adoucit autour du potentiel chimique mu quand la temp&#233;rature augmente sur une largeur de l&#39;ordre de $k_BT$ autour de $\mu$.</figcaption></figure>
+<p>La fraction de fermions thermiquement actifs est de l&#39;ordre de $T/T_F$. Le potentiel chimique ne s&#39;&#233;carte que tr&#232;s peu de $\varepsilon_F$ tant que $T\ll T_F$.</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/Fig2Fermi_Dirac.png" alt="Le saut &#224; temp&#233;rature nulle s&#39;adoucit autour du potentiel chimique $\mu$ quand la temp&#233;rature augmente, sur une largeur de l&#39;ordre de $k_BT$." loading="lazy"><figcaption>Le saut &#224; temp&#233;rature nulle s&#39;adoucit autour du potentiel chimique $\mu$ quand la temp&#233;rature augmente, sur une largeur de l&#39;ordre de $k_BT$.</figcaption></figure>
 <p>Le potentiel chimique est fix&#233; par la conservation du nombre de particules, $N=\int_0^\infty g(\varepsilon)f(\varepsilon)\,d\varepsilon$. &#192; basse temp&#233;rature, le d&#233;veloppement de Sommerfeld donne :</p>
 <p>$$ N\simeq\int_0^\mu g(\varepsilon)\,d\varepsilon +\frac{\pi^2}{6}(k_BT)^2g'(\mu) $$</p>
 <p>Le terme thermique est positif parce que $g(\varepsilon)$ cro&#238;t avec $\varepsilon$ : l&#39;adoucissement de l&#39;escalier fait gagner plus d&#39;&#233;tats au-dessus de $\mu$ qu&#39;il n&#39;en vide au-dessous. Pour garder $N$ constant, $\mu$ doit donc reculer. Avec $g(\varepsilon)\propto\sqrt{\varepsilon}$, on obtient :</p>
@@ -98,20 +96,20 @@
 <p>Autrement dit, m&#234;me &#224; temp&#233;rature ordinaire, les &#233;lectrons les plus rapides du cuivre se d&#233;placent d&#233;j&#224; &#224; plus de mille kilom&#232;tres par seconde. La temp&#233;rature ambiante, $300\,\mathrm{K}$, est minuscule devant $T_F$ : le gaz d&#39;&#233;lectrons est profond&#233;ment d&#233;g&#233;n&#233;r&#233;.</p>
 <p>Cela r&#233;sout un vieux paradoxe. Si les &#233;lectrons de conduction formaient un gaz classique, leur capacit&#233; thermique vaudrait $\frac32Nk_B$, comparable &#224; celle du r&#233;seau cristallin. On ne l&#39;observe pas. La raison est l&#39;exclusion : seuls les &#233;lectrons proches de la surface de Fermi, une fraction de l&#39;ordre de $T/T_F$, peuvent absorber de l&#39;&#233;nergie thermique.</p>
 <p>L&#39;estimation donne une &#233;nergie thermique suppl&#233;mentaire de l&#39;ordre de $Nk_BT^2/T_F$, donc une capacit&#233; thermique proportionnelle &#224; $T$. Le calcul pr&#233;cis, d&#251; &#224; Sommerfeld, donne :</p>
-<p>$$ \boxed{C_{\mathrm{el}}=\frac{\pi^2}{2}Nk_B\frac{T}{T_F}=\gamma T} $$</p>
+<div class="math-display">$$ \boxed{C_{\mathrm{el}}=\frac{\pi^2}{2}Nk_B\frac{T}{T_F}=\gamma T} $$</div>
 <p>Pour le cuivre &#224; $300\,\mathrm{K}$, c&#39;est environ cent fois plus petit que la pr&#233;diction classique. &#192; basse temp&#233;rature, la capacit&#233; thermique totale d&#39;un m&#233;tal s&#39;&#233;crit souvent :</p>
-<p>$$ C=\gamma T+\beta T^3 $$</p>
+<div class="math-display">$$ C=\gamma T+\beta T^3 $$</div>
 <p>Le terme en $T$ vient des &#233;lectrons, le terme en $T^3$ des vibrations du r&#233;seau. Mesurer $C/T$ en fonction de $T^2$ permet de les s&#233;parer exp&#233;rimentalement.</p>
 <p>Le mod&#232;le des &#233;lectrons libres ignore les interactions et le d&#233;tail des bandes d&#39;&#233;nergie du cristal. Il donne pourtant les bons ordres de grandeur, parce que le fait dominant est statistique : presque tous les &#233;tats sont bloqu&#233;s par l&#39;exclusion.</p>
 <h4>5. Pression de d&#233;g&#233;n&#233;rescence et naine blanche</h4>
 <p>Comprimons maintenant le gaz de Fermi. Quand $n$ augmente, $\varepsilon_F$ cro&#238;t comme $n^{2/3}$, et la pression de d&#233;g&#233;n&#233;rescence comme :</p>
-<p>$$ P=\frac{\hbar^2}{5m}(3\pi^2)^{2/3}n^{5/3} $$</p>
+<div class="math-display">$$ P=\frac{\hbar^2}{5m}(3\pi^2)^{2/3}n^{5/3} $$</div>
 <p>Cette pression subsiste &#224; temp&#233;rature nulle. Elle peut donc soutenir un objet contre sa propre gravitation, sans fusion nucl&#233;aire.</p>
 <p>C&#39;est ce qui se passe dans une <strong>naine blanche</strong>, le cœur mort d&#39;une &#233;toile semblable au Soleil. Les noyaux de carbone et d&#39;oxyg&#232;ne fournissent presque toute la masse. Les &#233;lectrons, beaucoup plus l&#233;gers, fournissent l&#39;essentiel de la pression. L&#39;&#233;quilibre entre gravitation et pression de d&#233;g&#233;n&#233;rescence donne un objet de masse comparable &#224; celle du Soleil, mais de taille comparable &#224; celle de la Terre.</p>
 <p>Plus la naine blanche est massive, plus la gravitation la comprime, et plus elle est petite. Dans le r&#233;gime non relativiste, le rayon d&#233;cro&#238;t comme $M^{-1/3}$ : ajouter de la masse fait r&#233;tr&#233;cir l&#39;&#233;toile.</p>
 <p>Mais cette issue a une limite. Quand la compression devient extr&#234;me, les &#233;lectrons proches de la surface de Fermi deviennent relativistes. Leur &#233;nergie cro&#238;t alors comme $pc$ plut&#244;t que $p^2/2m$, et la pression ne cro&#238;t plus que comme $n^{4/3}$. Elle devient trop molle pour suivre la gravitation.</p>
 <p>Il existe donc une masse maximale, la <strong>masse de Chandrasekhar</strong>, environ :</p>
-<p>$$ M_{\mathrm{Ch}}\simeq1{,}44\,M_\odot $$</p>
+<div class="math-display">$$ M_{\mathrm{Ch}}\simeq1{,}44\,M_\odot $$</div>
 <p>pour une composition typique en carbone et oxyg&#232;ne. Au-del&#224;, une naine blanche ne peut pas exister en &#233;quilibre. L&#39;effondrement reprend, vers une &#233;toile &#224; neutrons ou, si la masse est encore plus grande, vers un trou noir.</p>
 <p>La statistique de Fermi-Dirac fut d&#39;ailleurs appliqu&#233;e aux naines blanches d&#232;s 1926 par Ralph Fowler, l&#39;ann&#233;e m&#234;me de sa publication.</p>
 <h4>6. Bosons, fermions et limite classique</h4>
