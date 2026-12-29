@@ -214,7 +214,65 @@ La perméabilité magnétique $\mu$ caractérise alors la réponse du matériau 
 
 ---
 
-## 7. Ce qu'il faut retenir
+## 7. Charges liées, courants liés, et le statut de $\vec D$ et $\vec H$
+
+Revenons au point de vue microscopique. Dans la matière, il n'y a pas
+d'autres sources que des charges et des courants. Simplement, une partie
+de ces charges est liée aux atomes et aux molécules.
+
+La polarisation $\vec P$ résume leurs déplacements. Là où $\vec P$ varie
+dans l'espace, les extrémités des dipôles ne se compensent plus, et il
+apparaît une densité de charge liée :
+
+$$\boxed{\rho_{\mathrm{liée}}=-\vec\nabla\cdot\vec P}$$
+
+À la surface du matériau, cette charge liée devient surfacique :
+$\sigma_{\mathrm{liée}}=\vec P\cdot\vec n$, où $\vec n$ est la normale
+sortante. Si $\vec P$ varie dans le temps, les charges liées se déplacent,
+ce qui constitue un courant de polarisation $\partial\vec P/\partial t$.
+
+De même, l'aimantation $\vec M$ résume des courants microscopiques liés.
+Leur densité volumique est :
+
+$$\boxed{\vec j_{\mathrm{liée}}=\vec\nabla\times\vec M+\frac{\partial\vec P}{\partial t}}$$
+
+Les équations de Maxwell gardent alors exactement la forme écrite dans la
+page principale, à condition de compter toutes les charges et tous les
+courants, libres et liés :
+
+$$\vec\nabla\cdot\vec E=\frac{\rho_{\mathrm{libre}}-\vec\nabla\cdot\vec P}{\varepsilon_0}$$
+
+$$\vec\nabla\times\vec B=\mu_0\left(\vec j_{\mathrm{libre}}
++\vec\nabla\times\vec M+\frac{\partial\vec P}{\partial t}\right)
++\mu_0\varepsilon_0\frac{\partial\vec E}{\partial t}$$
+
+### Pourquoi les ouvrages introduisent $\vec D$ et $\vec H$
+
+Historiquement, on a défini ces champs avant de connaître la structure
+microscopique de la matière. En posant
+
+$$\vec D=\varepsilon_0\vec E+\vec P,
+\qquad \vec H=\frac{\vec B}{\mu_0}-\vec M,$$
+
+les deux équations ci-dessus se réécrivent :
+
+$$\vec\nabla\cdot\vec D=\rho_{\mathrm{libre}},
+\qquad \vec\nabla\times\vec H=\vec j_{\mathrm{libre}}+\frac{\partial\vec D}{\partial t}.$$
+
+C'est un réarrangement, pas une loi nouvelle : les charges liées ont
+simplement changé de membre. Il peut être commode lorsque ce sont les
+charges et courants libres que l'on impose, par exemple sur les armatures
+d'un condensateur ou dans les spires d'une bobine, et c'est pour cela que
+beaucoup d'ouvrages l'utilisent.
+
+Mais il ne faut pas lui accorder plus qu'il ne contient. Il reste à savoir
+comment $\vec P$ et $\vec M$ répondent aux champs, c'est-à-dire à écrire
+les relations constitutives du matériau. Et les champs qui agissent sur
+les charges, dans la force de Lorentz, sont $\vec E$ et $\vec B$. Dans
+cette page, $\vec D$ et $\vec H$ sont donc mentionnés pour référence, sans
+devenir l'outil principal du raisonnement.
+
+## 8. Ce qu'il faut retenir
 
 - La force de Lorentz décrit l'action des champs électriques et magnétiques sur une charge.
 - Un champ électrique peut modifier l'énergie d'une particule ; un champ magnétique seul modifie sa direction de mouvement sans changer son énergie cinétique.
