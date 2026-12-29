@@ -133,7 +133,24 @@
 <div class="math-display">$$\vec B=\mu_0(1+\chi_m)\vec H=\mu\vec H$$</div>
 <p>La perm&#233;abilit&#233; magn&#233;tique $\mu$ caract&#233;rise alors la r&#233;ponse du mat&#233;riau au champ magn&#233;tique.</p>
 <hr>
-<h3>7. Ce qu&#39;il faut retenir</h3>
+<h3>7. Charges li&#233;es, courants li&#233;s, et le statut de $\vec D$ et $\vec H$</h3>
+<p>Revenons au point de vue microscopique. Dans la mati&#232;re, il n&#39;y a pas d&#39;autres sources que des charges et des courants. Simplement, une partie de ces charges est li&#233;e aux atomes et aux mol&#233;cules.</p>
+<p>La polarisation $\vec P$ r&#233;sume leurs d&#233;placements. L&#224; o&#249; $\vec P$ varie dans l&#39;espace, les extr&#233;mit&#233;s des dip&#244;les ne se compensent plus, et il appara&#238;t une densit&#233; de charge li&#233;e :</p>
+<div class="math-display">$$\boxed{\rho_{\mathrm{liée}}=-\vec\nabla\cdot\vec P}$$</div>
+<p>&#192; la surface du mat&#233;riau, cette charge li&#233;e devient surfacique : $\sigma_{\mathrm{liée}}=\vec P\cdot\vec n$, o&#249; $\vec n$ est la normale sortante. Si $\vec P$ varie dans le temps, les charges li&#233;es se d&#233;placent, ce qui constitue un courant de polarisation $\partial\vec P/\partial t$.</p>
+<p>De m&#234;me, l&#39;aimantation $\vec M$ r&#233;sume des courants microscopiques li&#233;s. Leur densit&#233; volumique est :</p>
+<div class="math-display">$$\boxed{\vec j_{\mathrm{liée}}=\vec\nabla\times\vec M+\frac{\partial\vec P}{\partial t}}$$</div>
+<p>Les &#233;quations de Maxwell gardent alors exactement la forme &#233;crite dans la page principale, &#224; condition de compter toutes les charges et tous les courants, libres et li&#233;s :</p>
+<div class="math-display">$$\vec\nabla\cdot\vec E=\frac{\rho_{\mathrm{libre}}-\vec\nabla\cdot\vec P}{\varepsilon_0}$$</div>
+<p>$$\vec\nabla\times\vec B=\mu_0\left(\vec j_{\mathrm{libre}} +\vec\nabla\times\vec M+\frac{\partial\vec P}{\partial t}\right) +\mu_0\varepsilon_0\frac{\partial\vec E}{\partial t}$$</p>
+<h4>Pourquoi les ouvrages introduisent $\vec D$ et $\vec H$</h4>
+<p>Historiquement, on a d&#233;fini ces champs avant de conna&#238;tre la structure microscopique de la mati&#232;re. En posant</p>
+<p>$$\vec D=\varepsilon_0\vec E+\vec P, \qquad \vec H=\frac{\vec B}{\mu_0}-\vec M,$$</p>
+<p>les deux &#233;quations ci-dessus se r&#233;&#233;crivent :</p>
+<p>$$\vec\nabla\cdot\vec D=\rho_{\mathrm{libre}}, \qquad \vec\nabla\times\vec H=\vec j_{\mathrm{libre}}+\frac{\partial\vec D}{\partial t}.$$</p>
+<p>C&#39;est un r&#233;arrangement, pas une loi nouvelle : les charges li&#233;es ont simplement chang&#233; de membre. Il peut &#234;tre commode lorsque ce sont les charges et courants libres que l&#39;on impose, par exemple sur les armatures d&#39;un condensateur ou dans les spires d&#39;une bobine, et c&#39;est pour cela que beaucoup d&#39;ouvrages l&#39;utilisent.</p>
+<p>Mais il ne faut pas lui accorder plus qu&#39;il ne contient. Il reste &#224; savoir comment $\vec P$ et $\vec M$ r&#233;pondent aux champs, c&#39;est-&#224;-dire &#224; &#233;crire les relations constitutives du mat&#233;riau. Et les champs qui agissent sur les charges, dans la force de Lorentz, sont $\vec E$ et $\vec B$. Dans cette page, $\vec D$ et $\vec H$ sont donc mentionn&#233;s pour r&#233;f&#233;rence, sans devenir l&#39;outil principal du raisonnement.</p>
+<h3>8. Ce qu&#39;il faut retenir</h3>
 <ul>
 <li>La force de Lorentz d&#233;crit l&#39;action des champs &#233;lectriques et magn&#233;tiques sur une charge.</li>
 <li>Un champ &#233;lectrique peut modifier l&#39;&#233;nergie d&#39;une particule ; un champ magn&#233;tique seul modifie sa direction de mouvement sans changer son &#233;nergie cin&#233;tique.</li>
