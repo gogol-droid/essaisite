@@ -173,20 +173,20 @@ Reportée dans l'équation de continuité, elle donne :
 
 $$\boxed{\frac{\partial\rho}{\partial t}+\frac{\sigma}{\varepsilon_0}\rho=0}
 \qquad\Longrightarrow\qquad
-\rho(t)=\rho(0)\,e^{-t/\tau},
-\quad \tau=\frac{\varepsilon_0}{\sigma}.$$
+\rho(t)=\rho(0)\,e^{-t/\tau_r},
+\quad \tau_r=\frac{\varepsilon_0}{\sigma}.$$
 
 La charge volumique disparaît donc exponentiellement, avec le temps
-caractéristique $\tau=\varepsilon_0/\sigma$. Elle n'est pas détruite :
+caractéristique $\tau_r=\varepsilon_0/\sigma$. Elle n'est pas détruite :
 elle est expulsée vers la surface, où elle s'accumule. C'est ainsi que
 s'établit l'équilibre électrostatique décrit plus haut.
 
 Quelques ordres de grandeur : pour le verre, $\sigma\sim10^{-12}\,
-\mathrm{S\,m^{-1}}$ donne $\tau$ de l'ordre de la dizaine de secondes.
+\mathrm{S\,m^{-1}}$ donne $\tau_r$ de l'ordre de la dizaine de secondes.
 Pour un semi-conducteur, $\sigma\sim10^{3}\,\mathrm{S\,m^{-1}}$ donne
-$\tau\sim10^{-14}\,\mathrm{s}$. Pour le cuivre,
+$\tau_r\sim10^{-14}\,\mathrm{s}$. Pour le cuivre,
 $\sigma\simeq6\times10^{7}\,\mathrm{S\,m^{-1}}$ donne formellement
-$\tau\sim10^{-19}\,\mathrm{s}$.
+$\tau_r\sim10^{-19}\,\mathrm{s}$.
 
 Ce dernier nombre est trop petit pour être pris au pied de la lettre :
 il est inférieur au temps entre deux collisions d'un électron dans le
@@ -195,7 +195,7 @@ $\vec j=\sigma\vec E$ cesse alors d'être valable, car les électrons ont
 une inertie et le courant ne s'établit pas instantanément. La vraie
 redistribution dans un métal relève des oscillations de plasma, que nous
 rencontrerons avec le modèle de Drude. Pour les mauvais conducteurs, en
-revanche, $\tau=\varepsilon_0/\sigma$ est un temps bien réel : on l'appelle
+revanche, $\tau_r=\varepsilon_0/\sigma$ est un temps bien réel : on l'appelle
 temps de relaxation diélectrique.
 
 ---
@@ -246,7 +246,7 @@ $$\vec M=\chi_m\vec H$$
 
 où $\chi_m$ est la susceptibilité magnétique. Cette relation est une approximation : les matériaux réels peuvent avoir des réponses plus complexes, notamment les ferromagnétiques, dont la réponse peut être non linéaire et dépendre de l'histoire du matériau.
 
-On introduit le champ magnétique $\vec H$ afin de distinguer la contribution du champ liée aux courants libres de celle associée à la magnétisation de la matière :
+On introduit le champ auxiliaire $\vec H$ afin de distinguer la contribution du champ liée aux courants libres de celle associée à la magnétisation de la matière :
 
 $$\boxed{\vec B=\mu_0(\vec H+\vec M)}$$
 
@@ -329,7 +329,7 @@ Nous étudions donc un champ harmonique de pulsation $\omega$, écrit
 sous la forme $\vec E(t)=\mathrm{Re}\left[\vec{\mathcal E}\,
 e^{-i\omega t}\right]$. Avec cette convention, une réponse en retard
 se traduit par une susceptibilité complexe.
-Ecrire les champs harmoniques en $e^{-i\omega t}$ est un parti pris, avec l’autre convention, $e^{+i\omega t}$, tous les signes des parties imaginaires se renversent. Beaucoup de confusion dans les ouvrages vient de là.
+Choisir les champs harmoniques en $e^{-i\omega t}$ est un parti pris. Avec l’autre convention, $e^{+i\omega t}$, tous les signes des parties imaginaires se renversent. Beaucoup de confusion dans les ouvrages vient de là.
 
 ### 8.1 L'électron lié : oscillateur de Lorentz
 
@@ -349,8 +349,7 @@ champ appliqué, l'amplitude décroît comme $e^{-\gamma t/2}$ et
 l'énergie comme $e^{-\gamma t}$. Sur la figure de la susceptibilité,
 $\gamma$ fixe la largeur de la résonance : plus l'amortissement est
 fort, plus le pic d'absorption est large et bas. Pour un électron lié,
-cet amortissement a plusieurs origines possibles, collisions,
-couplage aux vibrations du réseau, rayonnement. Nous le traitons ici
+cet amortissement a plusieurs origines possibles, nous le traitons ici
 comme un paramètre phénoménologique.
 
 En régime harmonique établi, $\vec x$ oscille à la même pulsation que
@@ -378,6 +377,9 @@ $\chi_e$ tend vers zéro par valeurs négatives. Au voisinage de
 $\omega_0$, c'est la résonance : la partie imaginaire passe par un
 maximum, le champ cède efficacement son énergie à l'oscillateur.
 
+![parties réélles et imaginaires de la susceptibilité.](../photos/ShemaSousPageElectro24.png)
+![Im(Xe/Xo) pour différentes valeurs de a, l'amortissement élargit et écrase le pic d'absorption.](../photos/ShemaSousPageElectro25.png)
+
 La puissance moyenne absorbée par unité de volume s'écrit, si
 $\vec{\mathcal E}$ est l'amplitude complexe du champ :
 
@@ -396,38 +398,38 @@ force d'oscillateur, mais la structure de la formule survit.
 
 Dans un métal, les électrons de conduction ne sont pas liés : c'est le
 cas limite $\omega_0=0$ de l'oscillateur précédent. Il ne reste que
-l'inertie et les collisions. On les décrit par un temps $\tau$,
+l'inertie et les collisions. On les décrit par un temps $\tau_c$,
 temps moyen entre deux collisions, pendant lequel un électron accélère
 librement avant que sa vitesse de dérive ne soit effacée par un choc.
 En moyenne, tout se passe comme si une force de frottement
-$-m\vec v/\tau$ s'opposait au mouvement :
+$-m\vec v/\tau_c$ s'opposait au mouvement :
 
-$$m\frac{d\vec v}{dt}+\frac{m}{\tau}\vec v=-e\vec E.$$
+$$m\frac{d\vec v}{dt}+\frac{m}{\tau_c}\vec v=-e\vec E.$$
 
 C'est l'équation de l'oscillateur de Lorentz avec $\omega_0=0$ et
-$\gamma=1/\tau$ : dans le modèle de Drude, l'amortissement n'est rien
+$\gamma=1/\tau_c$ : dans le modèle de Drude, l'amortissement n'est rien
 d'autre que l'inverse du temps entre collisions. Sans champ, la vitesse
-de dérive décroît comme $e^{-t/\tau}$.
+de dérive décroît comme $e^{-t/\tau_c}$.
 
 En régime harmonique, $\vec v$ et $\vec E$ oscillent à la pulsation
 $\omega$, et l'équation devient
-$\left(-i\omega+1/\tau\right)m\vec v=-e\vec E$, soit :
+$\left(-i\omega+1/\tau_c\right)m\vec v=-e\vec E$, soit :
 
-$$\vec v=-\frac{e\tau/m}{1-i\omega\tau}\,\vec E.$$
+$$\vec v=-\frac{e\tau_c/m}{1-i\omega\tau_c}\,\vec E.$$
 
 Le courant $\vec j=-Ne\vec v$, où $N$ est le nombre d'électrons de
 conduction par unité de volume, donne alors une conductivité dépendant
 de la fréquence :
 
-$$\boxed{\sigma(\omega)=\frac{\sigma_0}{1-i\omega\tau}},
-\qquad \sigma_0=\frac{Ne^2\tau}{m}.$$
+$$\boxed{\sigma(\omega)=\frac{\sigma_0}{1-i\omega\tau_c}},
+\qquad \sigma_0=\frac{Ne^2\tau_c}{m}.$$
 
 Sa partie réelle,
-$\mathrm{Re}\,\sigma=\sigma_0/\left(1+\omega^2\tau^2\right)$,
+$\mathrm{Re}\,\sigma=\sigma_0/\left(1+\omega^2\tau_c^2\right)$,
 décrit le courant en phase avec le champ, donc la dissipation par effet
 Joule. Sa partie imaginaire décrit le courant en quadrature, en retard
 sur le champ à cause de l'inertie des électrons. À basse fréquence,
-$\omega\tau\ll1$, on retrouve la loi d'Ohm $\vec j=\sigma_0\vec E$.
+$\omega\tau_c\ll1$, on retrouve la loi d'Ohm $\vec j=\sigma_0\vec E$.
 C'est cette inertie qui manquait au calcul du temps de relaxation
 $\varepsilon_0/\sigma$ : le courant ne s'établit pas instantanément.
 
@@ -466,7 +468,7 @@ dit à quelle fréquence elle résonne.
 Revenons aux équations de Maxwell, écrites avec $\vec E$, $\vec B$ et
 les charges liées, comme à la section précédente. Pour une onde plane
 harmonique dans un milieu homogène, isotrope et non magnétique aux
-fréquences considérées, la polarisation $\vec P=\varepsilon_0\chi_e
+fréquences considérées ( $\mu_r\simeq1$ car aux fréquences optiques vers $10^{15}\,\mathrm{Hz}$, les moments magnétiques ne 'suivent pas' ), la polarisation $\vec P=\varepsilon_0\chi_e
 \vec E$ conduit à une équation de propagation de la forme :
 
 $$\nabla^2\vec E+\frac{\omega^2}{c^2}\,
@@ -481,7 +483,7 @@ $\varepsilon_r=1+i\sigma(\omega)/(\omega\varepsilon_0)$, soit pour le
 modèle de Drude :
 
 $$\boxed{\varepsilon_r(\omega)
-=1-\frac{\omega_p^2}{\omega^2+i\omega/\tau}}$$
+=1-\frac{\omega_p^2}{\omega^2+i\omega/\tau_c}}$$
 
 On définit alors l'indice complexe $\tilde n$ par :
 
@@ -500,9 +502,6 @@ usuel, mais il dépend de la fréquence, c'est la dispersion. La partie
 imaginaire $\kappa$ produit une atténuation exponentielle : c'est
 l'absorption. L'intensité décroît comme $e^{-\alpha z}$ avec
 $\alpha=2\omega\kappa/c$.
-
-![parties réélles et imaginaires de la susceptibilité.](../photos/ShemaSousPageElectro24.png)
-![Im(Xe) pour différentes valeurs de $\gamma=1/\tau$.](../photos/ShemaSousPageElectro25.png)
 
 Les exemples suivent immédiatement. Dans le verre, les résonances
 électroniques sont dans l'ultraviolet : dans le visible, on est sous la
@@ -532,6 +531,9 @@ pas une constante du matériau, mais sa réponse dynamique aux champs.
 - Dans un conducteur, les charges mobiles permettent la circulation d'un courant ; la loi d'Ohm décrit une réponse courante dans de nombreux cas.
 - Dans un diélectrique, le champ électrique déplace ou oriente légèrement les charges liées : le matériau se polarise.
 - Les matériaux magnétiques réagissent au champ par l'organisation ou la modification de leurs moments magnétiques : ils se magnétisent.
-- Les champs macroscopiques $\vec D$ et $\vec H$ permettent de décrire plus commodément la réponse collective de la matière, tandis que $\vec E$ et $\vec B$ restent les champs électromagnétiques fondamentaux.
+- $\vec D$ et $\vec H$ sont des variables de comptabilité qui séparent charges libres et charges liées ; les champs fondamentaux restent $\vec E$ et $\vec B$.
+- La réponse de la matière dépend de la fréquence : $\chi_e(\omega)$ et $\sigma(\omega)$ sont complexes, leur partie imaginaire mesure l’absorption.
+- L’électron lié est un oscillateur de Lorentz de pulsation $\omega_0$, l’électron libre relève du modèle de Drude, de pulsation plasma $\omega_p$.
+- L’indice $\tilde n=n+i\kappa$ condense réfraction, dispersion et absorption.
 
 Cette sous-page fait le lien entre l'électromagnétisme et les propriétés de la matière : mouvement des particules, circuits électriques, induction, capacités, matériaux isolants et matériaux magnétiques.
