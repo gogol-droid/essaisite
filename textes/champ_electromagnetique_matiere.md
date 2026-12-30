@@ -343,6 +343,16 @@ $$m\frac{d^2\vec x}{dt^2}+m\gamma\frac{d\vec x}{dt}
 où $q=-e$ pour un électron. Le terme en $\gamma$ résume les pertes :
 collisions, rayonnement, transfert d'énergie aux autres degrés de liberté.
 
+Le coefficient $\gamma$ a la dimension de l'inverse d'un temps. Il
+mesure la rapidité avec laquelle l'oscillation perd son énergie : sans
+champ appliqué, l'amplitude décroît comme $e^{-\gamma t/2}$ et
+l'énergie comme $e^{-\gamma t}$. Sur la figure de la susceptibilité,
+$\gamma$ fixe la largeur de la résonance : plus l'amortissement est
+fort, plus le pic d'absorption est large et bas. Pour un électron lié,
+cet amortissement a plusieurs origines possibles, collisions,
+couplage aux vibrations du réseau, rayonnement. Nous le traitons ici
+comme un paramètre phénoménologique.
+
 En régime harmonique établi, $\vec x$ oscille à la même pulsation que
 $\vec E$, et l'on obtient le moment dipolaire $\vec p=q\vec x$ :
 
@@ -386,28 +396,72 @@ force d'oscillateur, mais la structure de la formule survit.
 
 Dans un métal, les électrons de conduction ne sont pas liés : c'est le
 cas limite $\omega_0=0$ de l'oscillateur précédent. Il ne reste que
-l'inertie et les collisions, caractérisées par un temps moyen $\tau$
-entre deux collisions, soit $\gamma=1/\tau$. Le calcul donne une
-conductivité dépendant de la fréquence :
+l'inertie et les collisions. On les décrit par un temps $\tau$,
+temps moyen entre deux collisions, pendant lequel un électron accélère
+librement avant que sa vitesse de dérive ne soit effacée par un choc.
+En moyenne, tout se passe comme si une force de frottement
+$-m\vec v/\tau$ s'opposait au mouvement :
+
+$$m\frac{d\vec v}{dt}+\frac{m}{\tau}\vec v=-e\vec E.$$
+
+C'est l'équation de l'oscillateur de Lorentz avec $\omega_0=0$ et
+$\gamma=1/\tau$ : dans le modèle de Drude, l'amortissement n'est rien
+d'autre que l'inverse du temps entre collisions. Sans champ, la vitesse
+de dérive décroît comme $e^{-t/\tau}$.
+
+En régime harmonique, $\vec v$ et $\vec E$ oscillent à la pulsation
+$\omega$, et l'équation devient
+$\left(-i\omega+1/\tau\right)m\vec v=-e\vec E$, soit :
+
+$$\vec v=-\frac{e\tau/m}{1-i\omega\tau}\,\vec E.$$
+
+Le courant $\vec j=-Ne\vec v$, où $N$ est le nombre d'électrons de
+conduction par unité de volume, donne alors une conductivité dépendant
+de la fréquence :
 
 $$\boxed{\sigma(\omega)=\frac{\sigma_0}{1-i\omega\tau}},
 \qquad \sigma_0=\frac{Ne^2\tau}{m}.$$
 
-À basse fréquence, $\omega\tau\ll1$, on retrouve la loi d'Ohm
-$\vec j=\sigma_0\vec E$. À haute fréquence, le courant prend du retard
-sur le champ, parce que les électrons ont une inertie. C'est cette
-inertie qui manquait au calcul du temps de relaxation
+Sa partie réelle,
+$\mathrm{Re}\,\sigma=\sigma_0/\left(1+\omega^2\tau^2\right)$,
+décrit le courant en phase avec le champ, donc la dissipation par effet
+Joule. Sa partie imaginaire décrit le courant en quadrature, en retard
+sur le champ à cause de l'inertie des électrons. À basse fréquence,
+$\omega\tau\ll1$, on retrouve la loi d'Ohm $\vec j=\sigma_0\vec E$.
+C'est cette inertie qui manquait au calcul du temps de relaxation
 $\varepsilon_0/\sigma$ : le courant ne s'établit pas instantanément.
 
-On condense souvent la réponse du métal dans la pulsation plasma :
+Il reste une pulsation caractéristique du gaz d'électrons libres, la
+pulsation plasma. Pour la voir apparaître, déplaçons en bloc le nuage
+électronique d'une distance $\xi$ par rapport aux ions positifs, supposés
+fixes. Il apparaît sur les faces une charge surfacique de densité
+$Ne\xi$, qui crée dans le matériau un champ de rappel
+$E=Ne\xi/\varepsilon_0$, opposé au déplacement. Chaque électron obéit
+alors à :
 
-$$\omega_p^2=\frac{Ne^2}{\varepsilon_0 m}.$$
+$$m\frac{d^2\xi}{dt^2}=-eE=-\frac{Ne^2}{\varepsilon_0}\xi,$$
 
-Pour le cuivre, $\omega_p\simeq1{,}6\times10^{16}\,\mathrm{rad\,s^{-1}}$,
-ce qui correspond à une longueur d'onde dans l'ultraviolet,
-$\lambda_p=2\pi c/\omega_p\simeq115\,\mathrm{nm}$.
+c'est-à-dire à une oscillation collective de pulsation
 
-#### 8.3 De la réponse du matériau à l'indice complexe
+$$\boxed{\omega_p^2=\frac{Ne^2}{\varepsilon_0 m}}.$$
+
+Pour le cuivre, $N\simeq8{,}5\times10^{28}\,\mathrm{m^{-3}}$ donne
+$\omega_p\simeq1{,}6\times10^{16}\,\mathrm{rad\,s^{-1}}$, soit une
+longueur d'onde $\lambda_p=2\pi c/\omega_p\simeq115\,\mathrm{nm}$,
+dans l'ultraviolet.
+
+Il ne faut pas confondre $\omega_p$ et $\omega_0$. La pulsation
+$\omega_0$ est celle d'un électron lié individuel, rappelé par le
+potentiel de son atome : c'est une résonance d'absorption. La pulsation
+$\omega_p$ est celle du gaz d'électrons libres tout entier, rappelé par
+le champ électrique que son propre déplacement crée : elle ne dépend
+que de la densité $N$. Les deux sont reliées par la susceptibilité de
+la section précédente, que l'on peut réécrire
+$\chi_e(\omega)=\omega_p^2/(\omega_0^2-\omega^2-i\gamma\omega)$ :
+le numérateur mesure la force collective de la réponse, le dénominateur
+dit à quelle fréquence elle résonne.
+
+### 8.3 De la réponse du matériau à l'indice complexe
 
 Revenons aux équations de Maxwell, écrites avec $\vec E$, $\vec B$ et
 les charges liées, comme à la section précédente. Pour une onde plane
@@ -446,6 +500,9 @@ usuel, mais il dépend de la fréquence, c'est la dispersion. La partie
 imaginaire $\kappa$ produit une atténuation exponentielle : c'est
 l'absorption. L'intensité décroît comme $e^{-\alpha z}$ avec
 $\alpha=2\omega\kappa/c$.
+
+![parties réélles et imaginaires de la susceptibilité.](../photos/ShemaSousPageElectro24.png)
+![Im(Xe) pour différentes valeurs de $\gamma=1/\tau$.](../photos/ShemaSousPageElectro25.png)
 
 Les exemples suivent immédiatement. Dans le verre, les résonances
 électroniques sont dans l'ultraviolet : dans le visible, on est sous la
