@@ -41,7 +41,7 @@
 <p>Cette force est toujours perpendiculaire &#224; la vitesse instantan&#233;e. Elle ne travaille donc pas sur la particule :</p>
 <div class="math-display">$$\vec F_B\cdot\vec v=0$$</div>
 <p>Un champ magn&#233;tique seul peut modifier la direction du mouvement, mais pas la valeur de la vitesse ni l&#39;&#233;nergie cin&#233;tique d&#39;une particule.</p>
-<p>[action du champ magn&#233;tique sur une charge.](../photos/ShemaSousPageElectro22.png)</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro22.png" alt="action du champ magn&#233;tique sur une charge." loading="lazy"><figcaption>action du champ magn&#233;tique sur une charge.</figcaption></figure>
 <hr>
 <h3>2. Le mouvement des charges dans les champs</h3>
 <h4>2.1 Une charge dans un champ &#233;lectrique uniforme</h4>
@@ -51,7 +51,7 @@
 <div class="math-display">$$\vec a=\frac{q}{m}\vec E$$</div>
 <p>Une particule positive acc&#233;l&#232;re dans le sens de $\vec E$ ; une particule n&#233;gative acc&#233;l&#232;re dans le sens oppos&#233;.</p>
 <p>Le champ &#233;lectrique peut ainsi acc&#233;l&#233;rer des particules, comme dans les tubes &#233;lectroniques, les acc&#233;l&#233;rateurs ou certains dispositifs de spectrom&#233;trie.</p>
-<p>[Action du champ &#233;lectrique sur une charge.](../photos/ShemaSousPageElectro21.png)</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro21.png" alt="Action du champ &#233;lectrique sur une charge." loading="lazy"><figcaption>Action du champ &#233;lectrique sur une charge.</figcaption></figure>
 <h4>2.2 Une charge dans un champ magn&#233;tique uniforme</h4>
 <p>Dans un champ magn&#233;tique uniforme, avec $\vec E=\vec 0$, le mouvement v&#233;rifie :</p>
 <div class="math-display">$$m\frac{d\vec v}{dt}=q\vec v\times\vec B$$</div>
@@ -89,7 +89,7 @@
 <p>Dans un conducteur &#224; l&#39;&#233;quilibre &#233;lectrostatique, les charges libres se redistribuent jusqu&#39;&#224; ce que le champ &#233;lectrique &#224; l&#39;int&#233;rieur du mat&#233;riau soit nul :</p>
 <div class="math-display">$$\boxed{\vec E_{\mathrm{int}}=\vec 0}$$</div>
 <p>Le potentiel &#233;lectrique est alors uniforme dans le conducteur. Un exc&#232;s ou un d&#233;faut de charge se place sur sa surface, dans le cas id&#233;al de l&#39;&#233;quilibre &#233;lectrostatique.</p>
-<p>[distribution des charges en surface d&#39;un conducteur.](../photos/ShemaSousPageElectro23.png)</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro23.png" alt="distribution des charges en surface d&#39;un conducteur." loading="lazy"><figcaption>distribution des charges en surface d&#39;un conducteur.</figcaption></figure>
 <h4>4.2 Un conducteur parcouru par un courant</h4>
 <p>Lorsqu&#39;un champ &#233;lectrique est appliqu&#233; &#224; un conducteur, les charges mobiles acqui&#232;rent une vitesse moyenne de d&#233;rive. Les collisions avec le r&#233;seau et les d&#233;fauts du mat&#233;riau limitent cette vitesse : le courant n&#39;augmente donc pas ind&#233;finiment.</p>
 <p>Dans de nombreux conducteurs et pour des conditions usuelles, on peut d&#233;crire cette r&#233;ponse par la loi d&#39;Ohm locale :</p>
@@ -160,7 +160,42 @@
 <p>$$\vec\nabla\cdot\vec D=\rho_{\mathrm{libre}}, \qquad \vec\nabla\times\vec H=\vec j_{\mathrm{libre}}+\frac{\partial\vec D}{\partial t}.$$</p>
 <p>C&#39;est un r&#233;arrangement, pas une loi nouvelle : les charges li&#233;es ont simplement chang&#233; de membre. Il peut &#234;tre commode lorsque ce sont les charges et courants libres que l&#39;on impose, par exemple sur les armatures d&#39;un condensateur ou dans les spires d&#39;une bobine, et c&#39;est pour cela que beaucoup d&#39;ouvrages l&#39;utilisent.</p>
 <p>Mais il ne faut pas lui accorder plus qu&#39;il ne contient. Il reste &#224; savoir comment $\vec P$ et $\vec M$ r&#233;pondent aux champs, c&#39;est-&#224;-dire &#224; &#233;crire les relations constitutives du mat&#233;riau. Et les champs qui agissent sur les charges, dans la force de Lorentz, sont $\vec E$ et $\vec B$. Dans cette page, $\vec D$ et $\vec H$ sont donc mentionn&#233;s pour r&#233;f&#233;rence, sans devenir l&#39;outil principal du raisonnement.</p>
-<h3>8. Ce qu&#39;il faut retenir</h3>
+<h3>8. R&#233;ponse en fr&#233;quence : oscillateurs de Lorentz et mod&#232;le de Drude</h3>
+<p>Jusqu&#39;ici, nous avons &#233;crit $\vec P=\varepsilon_0\chi_e\vec E$ et $\vec j=\sigma\vec E$ comme si la mati&#232;re r&#233;pondait instantan&#233;ment. Ce n&#39;est vrai qu&#39;en r&#233;gime statique ou lentement variable. Si le champ oscille, les charges li&#233;es ont une inertie, elles ne suivent pas exactement, et la r&#233;ponse prend du retard. C&#39;est ce retard qui produit la dispersion et l&#39;absorption de la lumi&#232;re.</p>
+<p>Nous &#233;tudions donc un champ harmonique de pulsation $\omega$, &#233;crit sous la forme $\vec E(t)=\mathrm{Re}\left[\vec{\mathcal E}\, e^{-i\omega t}\right]$. Avec cette convention, une r&#233;ponse en retard se traduit par une susceptibilit&#233; complexe. Ecrire les champs harmoniques en $e^{-i\omega t}$ est un parti pris, avec l’autre convention, $e^{+i\omega t}$, tous les signes des parties imaginaires se renversent. Beaucoup de confusion dans les ouvrages vient de l&#224;.</p>
+<h4>8.1 L&#39;&#233;lectron li&#233; : oscillateur de Lorentz</h4>
+<p>Mod&#233;lisons un &#233;lectron li&#233; &#224; son atome comme un oscillateur harmonique amorti, de pulsation propre $\omega_0$ et de coefficient d&#39;amortissement $\gamma$. Sa position $\vec x$ ob&#233;it &#224; :</p>
+<p>$$m\frac{d^2\vec x}{dt^2}+m\gamma\frac{d\vec x}{dt} +m\omega_0^2\vec x=q\vec E,$$</p>
+<p>o&#249; $q=-e$ pour un &#233;lectron. Le terme en $\gamma$ r&#233;sume les pertes : collisions, rayonnement, transfert d&#39;&#233;nergie aux autres degr&#233;s de libert&#233;.</p>
+<p>En r&#233;gime harmonique &#233;tabli, $\vec x$ oscille &#224; la m&#234;me pulsation que $\vec E$, et l&#39;on obtient le moment dipolaire $\vec p=q\vec x$ :</p>
+<div class="math-display">$$\vec p=\frac{q^2/m}{\omega_0^2-\omega^2-i\gamma\omega}\,\vec E.$$</div>
+<p>Le signe de $q$ a disparu : c&#39;est $q^2$ qui compte. Pour $N$ tels oscillateurs par unit&#233; de volume, en supposant que chacun voit le champ macroscopique $\vec E$, la polarisation $\vec P=N\vec p$ donne la susceptibilit&#233; :</p>
+<p>$$\boxed{\chi_e(\omega)= \frac{Ne^2/(\varepsilon_0 m)} {\omega_0^2-\omega^2-i\gamma\omega}}$$</p>
+<p>Elle est complexe. Sa partie r&#233;elle d&#233;crit la r&#233;ponse en phase avec le champ, sa partie imaginaire la r&#233;ponse en quadrature, donc le retard.</p>
+<p>Trois r&#233;gimes se lisent sur cette formule. &#192; basse fr&#233;quence, $\omega\ll\omega_0$, on retrouve une susceptibilit&#233; r&#233;elle positive, celle des di&#233;lectriques statiques. &#192; haute fr&#233;quence, $\omega\gg\omega_0$, l&#39;&#233;lectron n&#39;a plus le temps de suivre, $\chi_e$ tend vers z&#233;ro par valeurs n&#233;gatives. Au voisinage de $\omega_0$, c&#39;est la r&#233;sonance : la partie imaginaire passe par un maximum, le champ c&#232;de efficacement son &#233;nergie &#224; l&#39;oscillateur.</p>
+<p>La puissance moyenne absorb&#233;e par unit&#233; de volume s&#39;&#233;crit, si $\vec{\mathcal E}$ est l&#39;amplitude complexe du champ :</p>
+<p>$$\langle p_{\mathrm{abs}}\rangle =\frac12\,\omega\varepsilon_0\,\mathrm{Im}\,\chi_e(\omega)\, |\vec{\mathcal E}|^2.$$</p>
+<p>L&#39;absorption est donc directement mesur&#233;e par la partie imaginaire de la susceptibilit&#233;. En pratique, un mat&#233;riau poss&#232;de plusieurs r&#233;sonances, et $\chi_e$ est une somme de termes de cette forme. La m&#233;canique quantique remplacera les $\omega_0$ par les fr&#233;quences des transitions entre niveaux d&#39;&#233;nergie, et pond&#233;rera chaque terme par une force d&#39;oscillateur, mais la structure de la formule survit.</p>
+<h4>8.2 L&#39;&#233;lectron libre : mod&#232;le de Drude</h4>
+<p>Dans un m&#233;tal, les &#233;lectrons de conduction ne sont pas li&#233;s : c&#39;est le cas limite $\omega_0=0$ de l&#39;oscillateur pr&#233;c&#233;dent. Il ne reste que l&#39;inertie et les collisions, caract&#233;ris&#233;es par un temps moyen $\tau$ entre deux collisions, soit $\gamma=1/\tau$. Le calcul donne une conductivit&#233; d&#233;pendant de la fr&#233;quence :</p>
+<p>$$\boxed{\sigma(\omega)=\frac{\sigma_0}{1-i\omega\tau}}, \qquad \sigma_0=\frac{Ne^2\tau}{m}.$$</p>
+<p>&#192; basse fr&#233;quence, $\omega\tau\ll1$, on retrouve la loi d&#39;Ohm $\vec j=\sigma_0\vec E$. &#192; haute fr&#233;quence, le courant prend du retard sur le champ, parce que les &#233;lectrons ont une inertie. C&#39;est cette inertie qui manquait au calcul du temps de relaxation $\varepsilon_0/\sigma$ : le courant ne s&#39;&#233;tablit pas instantan&#233;ment.</p>
+<p>On condense souvent la r&#233;ponse du m&#233;tal dans la pulsation plasma :</p>
+<div class="math-display">$$\omega_p^2=\frac{Ne^2}{\varepsilon_0 m}.$$</div>
+<p>Pour le cuivre, $\omega_p\simeq1{,}6\times10^{16}\,\mathrm{rad\,s^{-1}}$, ce qui correspond &#224; une longueur d&#39;onde dans l&#39;ultraviolet, $\lambda_p=2\pi c/\omega_p\simeq115\,\mathrm{nm}$.</p>
+<h4>8.3 De la r&#233;ponse du mat&#233;riau &#224; l&#39;indice complexe</h4>
+<p>Revenons aux &#233;quations de Maxwell, &#233;crites avec $\vec E$, $\vec B$ et les charges li&#233;es, comme &#224; la section pr&#233;c&#233;dente. Pour une onde plane harmonique dans un milieu homog&#232;ne, isotrope et non magn&#233;tique aux fr&#233;quences consid&#233;r&#233;es, la polarisation $\vec P=\varepsilon_0\chi_e \vec E$ conduit &#224; une &#233;quation de propagation de la forme :</p>
+<p>$$\nabla^2\vec E+\frac{\omega^2}{c^2}\, \varepsilon_r(\omega)\,\vec E=0, \qquad \varepsilon_r(\omega)=1+\chi_e(\omega).$$</p>
+<p>Tout se passe donc comme dans le vide, mais avec une permittivit&#233; relative $\varepsilon_r$ complexe et d&#233;pendant de la fr&#233;quence. Pour un conducteur, le courant $\vec j=\sigma(\omega)\vec E$ joue le m&#234;me r&#244;le que le courant de polarisation, et l&#39;on peut &#233;crire de fa&#231;on &#233;quivalente $\varepsilon_r=1+i\sigma(\omega)/(\omega\varepsilon_0)$, soit pour le mod&#232;le de Drude :</p>
+<p>$$\boxed{\varepsilon_r(\omega) =1-\frac{\omega_p^2}{\omega^2+i\omega/\tau}}$$</p>
+<p>On d&#233;finit alors l&#39;indice complexe $\tilde n$ par :</p>
+<p>$$\boxed{\tilde n^{\,2}=\varepsilon_r(\omega)}, \qquad \tilde n=n+i\kappa.$$</p>
+<p>Une onde se propageant selon $z$ varie comme $\exp\left[i(\omega/c)\tilde n z-i\omega t\right]$, c&#39;est-&#224;-dire :</p>
+<p>$$\exp\left[i\frac{\omega}{c}nz-i\omega t\right]\, \exp\left[-\frac{\omega}{c}\kappa z\right].$$</p>
+<p>Les deux parties de l&#39;indice ont donc des r&#244;les distincts. La partie r&#233;elle $n$ fixe la vitesse de phase, $c/n$ : c&#39;est l&#39;indice de r&#233;fraction usuel, mais il d&#233;pend de la fr&#233;quence, c&#39;est la dispersion. La partie imaginaire $\kappa$ produit une att&#233;nuation exponentielle : c&#39;est l&#39;absorption. L&#39;intensit&#233; d&#233;cro&#238;t comme $e^{-\alpha z}$ avec $\alpha=2\omega\kappa/c$.</p>
+<p>Les exemples suivent imm&#233;diatement. Dans le verre, les r&#233;sonances &#233;lectroniques sont dans l&#39;ultraviolet : dans le visible, on est sous la r&#233;sonance, $\kappa$ est n&#233;gligeable, $n&gt;1$ et d&#233;cro&#238;t quand la longueur d&#39;onde augmente, c&#39;est la dispersion normale, celle qui &#233;tale le spectre dans un prisme. Dans un m&#233;tal, sous la pulsation plasma, $\varepsilon_r$ a une partie r&#233;elle n&#233;gative : l&#39;onde ne se propage pas, elle est r&#233;fl&#233;chie et absorb&#233;e sur une faible &#233;paisseur, c&#39;est l&#39;&#233;clat m&#233;tallique. Au-dessus de $\omega_p$, le m&#233;tal redevient en principe transparent. La couleur du cuivre et de l&#39;or vient de transitions &#233;lectroniques suppl&#233;mentaires qui absorbent une partie du visible, l&#224; o&#249; l&#39;argent, dont les transitions sont plus hautes en fr&#233;quence, r&#233;fl&#233;chit tout le visible et para&#238;t blanc.</p>
+<p>Ces mod&#232;les sont classiques, lin&#233;aires et locaux : ils supposent une r&#233;ponse proportionnelle au champ, identique dans toutes les directions, et ne d&#233;pendant que du champ au m&#234;me point. Ils ne d&#233;crivent ni l&#39;anisotropie des cristaux, ni les effets non lin&#233;aires des lasers intenses. Mais ils contiennent d&#233;j&#224; l&#39;essentiel : un indice qui n&#39;est pas une constante du mat&#233;riau, mais sa r&#233;ponse dynamique aux champs.</p>
+<h3>9. Ce qu&#39;il faut retenir</h3>
 <ul>
 <li>La force de Lorentz d&#233;crit l&#39;action des champs &#233;lectriques et magn&#233;tiques sur une charge.</li>
 <li>Un champ &#233;lectrique peut modifier l&#39;&#233;nergie d&#39;une particule ; un champ magn&#233;tique seul modifie sa direction de mouvement sans changer son &#233;nergie cin&#233;tique.</li>
