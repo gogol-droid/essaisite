@@ -24,17 +24,205 @@
           <figcaption>Illustration de M&#233;canique quantique.</figcaption>
         </figure>
         <div class="topic-content"><h2>M&#233;canique quantique</h2>
-<p>La m&#233;canique quantique d&#233;crit la mati&#232;re et la lumi&#232;re &#224; l&#39;&#233;chelle atomique. Elle ne remplace pas la m&#233;canique classique dans son domaine habituel : elle en pr&#233;cise les limites lorsque les dimensions, les &#233;nergies ou les mesures deviennent microscopiques.</p>
-<h3>&#201;tat quantique et probabilit&#233;</h3>
-<p>Un syst&#232;me est d&#233;crit par un &#233;tat, souvent repr&#233;sent&#233; par une fonction d&#39;onde $\psi$. Son carr&#233; de module donne une probabilit&#233; de pr&#233;sence ou de r&#233;sultat de mesure. Cette description conduit &#224; la dualit&#233; onde-particule : un &#233;lectron peut produire des interf&#233;rences tout en &#233;tant d&#233;tect&#233; par impacts localis&#233;s.</p>
-<p>La superposition signifie qu&#39;un &#233;tat peut combiner plusieurs possibilit&#233;s. La mesure ne r&#233;v&#232;le pas simplement une valeur d&#233;j&#224; d&#233;finie dans tous les d&#233;tails : elle donne un r&#233;sultat parmi ceux permis par l&#39;&#233;tat, avec des probabilit&#233;s calculables.</p>
-<h3>Dynamique et incertitude</h3>
-<p>L&#39;&#233;quation de Schr&#246;dinger gouverne l&#39;&#233;volution de l&#39;&#233;tat quantique non relativiste. Dans de nombreux syst&#232;mes li&#233;s, elle conduit &#224; des niveaux d&#39;&#233;nergie discrets : les atomes n&#39;absorbent et n&#39;&#233;mettent donc pas n&#39;importe quelle &#233;nergie.</p>
-<p>Le principe d&#39;incertitude d&#39;Heisenberg exprime que position et quantit&#233; de mouvement ne peuvent pas &#234;tre simultan&#233;ment arbitrairement pr&#233;cises. Ce n&#39;est pas un d&#233;faut d&#39;appareil : c&#39;est une propri&#233;t&#233; de la structure quantique des &#233;tats.</p>
-<h3>Spin, relativit&#233; et champs</h3>
-<p>Le spin est un moment cin&#233;tique intrins&#232;que, sans &#233;quivalent classique direct. &#192; grande vitesse ou pour d&#233;crire cr&#233;ation et annihilation de particules, il faut combiner quantique et relativit&#233; avec l&#39;&#233;quation de Dirac et, plus g&#233;n&#233;ralement, la th&#233;orie quantique des champs.</p>
-<p>Le tableau p&#233;riodique traduit l&#39;organisation des &#233;lectrons dans les atomes et constitue une excellente porte d&#39;entr&#233;e exp&#233;rimentale vers ces id&#233;es.</p>
-<p>Pour explorer cette organisation, voir : <a href="../progjava/tableau_periodique.html">tableau_periodique.html</a></p></div>
+<h3>Introduction</h3>
+<p>La m&#233;canique quantique est la th&#233;orie physique qui d&#233;crit la mati&#232;re et le rayonnement &#224; l&#39;&#233;chelle microscopique. Elle permet de comprendre la structure des atomes, les propri&#233;t&#233;s des mol&#233;cules, le comportement des &#233;lectrons dans les solides et les interactions entre lumi&#232;re et mati&#232;re.</p>
+<p>Elle est n&#233;e au d&#233;but du XXe si&#232;cle, lorsque plusieurs ph&#233;nom&#232;nes exp&#233;rimentaux ont mis en &#233;vidence les limites de la physique classique : rayonnement du corps noir, effet photo&#233;lectrique, spectres atomiques et stabilit&#233; des atomes.</p>
+<p>La m&#233;canique quantique ne consiste pas simplement &#224; introduire des valeurs discr&#232;tes dans les &#233;quations classiques. Elle repose sur une structure math&#233;matique diff&#233;rente, dans laquelle les &#233;tats physiques sont repr&#233;sent&#233;s par des vecteurs ou des op&#233;rateurs, les grandeurs observables par des op&#233;rateurs et les r&#233;sultats des mesures par des probabilit&#233;s.</p>
+<p>Cette th&#233;orie a profond&#233;ment modifi&#233; notre conception de la r&#233;alit&#233; physique. Elle d&#233;crit des ph&#233;nom&#232;nes sans &#233;quivalent classique direct, comme la superposition d&#39;&#233;tats, l&#39;intrication et le caract&#232;re probabiliste des r&#233;sultats de mesure.</p>
+<hr>
+<h3>1. Les fondements exp&#233;rimentaux</h3>
+<p>Plusieurs exp&#233;riences historiques ont conduit &#224; la naissance de la th&#233;orie quantique.</p>
+<h4>Le rayonnement du corps noir</h4>
+<p>La physique classique ne permettait pas de rendre compte correctement du spectre du rayonnement thermique. Planck introduisit en 1900 l&#39;hypoth&#232;se selon laquelle les &#233;changes d&#39;&#233;nergie entre mati&#232;re et rayonnement pouvaient se faire par quanta :</p>
+<div class="math-display">$$E=h\nu$$</div>
+<p>o&#249; $h$ est la constante de Planck et $\nu$ la fr&#233;quence du rayonnement.</p>
+<h4>L&#39;effet photo&#233;lectrique</h4>
+<p>Einstein proposa en 1905 que la lumi&#232;re puisse &#234;tre consid&#233;r&#233;e comme constitu&#233;e de quanta d&#39;&#233;nergie, les photons.</p>
+<p>L&#39;&#233;nergie d&#39;un photon est :</p>
+<div class="math-display">$$E=h\nu$$</div>
+<p>L&#39;&#233;mission d&#39;un &#233;lectron par un mat&#233;riau d&#233;pend ainsi de la fr&#233;quence de la lumi&#232;re incidente et non simplement de son intensit&#233;.</p>
+<h4>Les spectres atomiques</h4>
+<p>Les atomes absorbent et &#233;mettent de la lumi&#232;re &#224; des fr&#233;quences bien d&#233;termin&#233;es. Ces spectres discrets t&#233;moignent de l&#39;existence de niveaux d&#39;&#233;nergie quantifi&#233;s.</p>
+<h4>La dualit&#233; onde-particule</h4>
+<p>Les exp&#233;riences d&#39;interf&#233;rences montrent que la mati&#232;re et la lumi&#232;re peuvent manifester des propri&#233;t&#233;s ondulatoires, tandis que leur d&#233;tection se fait sous forme d&#39;&#233;v&#233;nements localis&#233;s.</p>
+<p>La dualit&#233; onde-particule ne signifie pas qu&#39;une particule classique serait alternativement une petite bille et une onde mat&#233;rielle. Elle r&#233;v&#232;le plut&#244;t les limites de nos repr&#233;sentations classiques.</p>
+<p><em>Sous-page &#224; d&#233;velopper :</em> [<em>Les exp&#233;riences fondatrices de la physique quantique</em>]</p>
+<hr>
+<h3>2. L&#39;&#233;tat quantique et les probabilit&#233;s</h3>
+<p>En m&#233;canique classique, l&#39;&#233;tat d&#39;un syst&#232;me de particules peut &#234;tre d&#233;crit par les positions et les quantit&#233;s de mouvement de ses constituants.</p>
+<p>En m&#233;canique quantique, l&#39;&#233;tat est repr&#233;sent&#233; par un vecteur $|\psi\rangle$ appartenant &#224; un espace de Hilbert.</p>
+<p>Dans une repr&#233;sentation en position, cet &#233;tat est d&#233;crit par une fonction d&#39;onde :</p>
+<div class="math-display">$$\psi(\mathbf r,t)=\langle\mathbf r|\psi(t)\rangle$$</div>
+<p>La fonction d&#39;onde est g&#233;n&#233;ralement complexe. Son carr&#233; de module repr&#233;sente une densit&#233; de probabilit&#233; :</p>
+<div class="math-display">$$P(\mathbf r,t)=|\psi(\mathbf r,t)|^2$$</div>
+<p>La probabilit&#233; de trouver une particule dans un volume $d^3r$ autour de la position $\mathbf r$ est :</p>
+<div class="math-display">$$dP=|\psi(\mathbf r,t)|^2d^3r$$</div>
+<p>Pour une particule dont la position est d&#233;finie dans tout l&#39;espace :</p>
+<div class="math-display">$$\int_{\mathbb R^3}|\psi(\mathbf r,t)|^2d^3r=1$$</div>
+<p>Cette condition exprime la normalisation de la fonction d&#39;onde.</p>
+<h4>La superposition des &#233;tats</h4>
+<p>Un &#233;tat quantique peut &#234;tre une combinaison lin&#233;aire de plusieurs &#233;tats possibles.</p>
+<p>Si $|1\rangle$ et $|2\rangle$ sont deux &#233;tats ind&#233;pendants, un &#233;tat g&#233;n&#233;ral peut s&#39;&#233;crire :</p>
+<div class="math-display">$$|\psi\rangle=a|1\rangle+b|2\rangle$$</div>
+<p>avec, pour deux &#233;tats orthonorm&#233;s :</p>
+<div class="math-display">$$|a|^2+|b|^2=1$$</div>
+<p>Les coefficients complexes $a$ et $b$ sont des amplitudes de probabilit&#233;.</p>
+<p>La superposition est l&#39;une des propri&#233;t&#233;s fondamentales de la m&#233;canique quantique. Elle est &#224; l&#39;origine des ph&#233;nom&#232;nes d&#39;interf&#233;rences.</p>
+<p>Il faut cependant souligner que la superposition d&#233;pend de la base choisie : un &#233;tat qui est une superposition dans une repr&#233;sentation peut &#234;tre un &#233;tat propre dans une autre.</p>
+<p><em>Sous-page &#224; d&#233;velopper :</em> [<em>&#201;tats quantiques, espaces de Hilbert et probabilit&#233;s</em>]</p>
+<hr>
+<h3>3. Les observables et la mesure</h3>
+<p>Les grandeurs physiques mesurables sont repr&#233;sent&#233;es par des op&#233;rateurs hermitiens (plus pr&#233;cis&#233;ment auto-adjoints dans le cadre math&#233;matique complet).</p>
+<p>&#192; chaque observable $A$ correspond un op&#233;rateur $\hat A$.</p>
+<p>Les valeurs possibles d&#39;une mesure sont les valeurs propres de cet op&#233;rateur :</p>
+<div class="math-display">$$\hat A|a_n\rangle=a_n|a_n\rangle$$</div>
+<p>Si le syst&#232;me est dans un &#233;tat $|\psi\rangle$, la probabilit&#233; d&#39;obtenir la valeur $a_n$, dans le cas d&#39;un spectre discret non d&#233;g&#233;n&#233;r&#233;, est :</p>
+<div class="math-display">$$P(a_n)=|\langle a_n|\psi\rangle|^2$$</div>
+<p>C&#39;est la r&#232;gle de Born.</p>
+<p>La valeur moyenne d&#39;une observable dans un &#233;tat donn&#233; est :</p>
+<div class="math-display">$$\langle A\rangle=\langle\psi|\hat A|\psi\rangle$$</div>
+<p>Cette expression permet de calculer la moyenne des r&#233;sultats obtenus lors d&#39;une s&#233;rie de mesures r&#233;alis&#233;es sur des syst&#232;mes pr&#233;par&#233;s dans le m&#234;me &#233;tat.</p>
+<h4>Grandeurs compatibles et incompatibles</h4>
+<p>Deux observables sont repr&#233;sent&#233;es par des op&#233;rateurs qui ne commutent pas n&#233;cessairement.</p>
+<p>Leur commutateur est d&#233;fini par :</p>
+<div class="math-display">$$[\hat A,\hat B]=\hat A\hat B-\hat B\hat A$$</div>
+<p>Si :</p>
+<div class="math-display">$$[\hat A,\hat B]=0$$</div>
+<p>les deux observables poss&#232;dent des &#233;tats propres communs dans les conditions usuelles, et peuvent &#234;tre simultan&#233;ment d&#233;termin&#233;es.</p>
+<p>Dans le cas contraire, elles sont incompatibles au sens de la mesure quantique.</p>
+<p>Pour la position et la quantit&#233; de mouvement :</p>
+<div class="math-display">$$[\hat x,\hat p_x]=i\hbar$$</div>
+<p>Cette relation conduit &#224; l&#39;in&#233;galit&#233; d&#39;Heisenberg :</p>
+<div class="math-display">$$\Delta x\,\Delta p_x\geq\frac{\hbar}{2}$$</div>
+<p>L&#39;incertitude quantique ne traduit pas simplement l&#39;impr&#233;cision des instruments de mesure. Elle est une propri&#233;t&#233; intrins&#232;que de la structure math&#233;matique des &#233;tats quantiques.</p>
+<p><em>Sous-page &#224; d&#233;velopper :</em> [<em>Op&#233;rateurs, observables et mesure quantique</em>]</p>
+<hr>
+<h3>4. La dynamique quantique</h3>
+<p>L&#39;&#233;volution temporelle d&#39;un syst&#232;me quantique isol&#233; est d&#233;crite par l&#39;&#233;quation de Schr&#246;dinger :</p>
+<p>$$i\hbar\frac{\partial}{\partial t}|\psi(t)\rangle =\hat H|\psi(t)\rangle$$</p>
+<p>o&#249; $\hat H$ est l&#39;op&#233;rateur Hamiltonien du syst&#232;me.</p>
+<p>Dans la repr&#233;sentation en position :</p>
+<p>$$\left[-\frac{\hbar^2}{2m}\nabla^2+V(\mathbf r,t)\right]\psi =i\hbar\frac{\partial}{\partial t}\psi(\mathbf r,t)$$</p>
+<p>pour une particule non relativiste de masse $m$ soumise &#224; un potentiel $V$.</p>
+<p>Lorsque le potentiel ne d&#233;pend pas du temps, on peut rechercher des &#233;tats stationnaires de la forme :</p>
+<div class="math-display">$$|\psi(t)\rangle=e^{-iEt/\hbar}|\phi\rangle$$</div>
+<p>L&#39;&#233;quation de Schr&#246;dinger devient alors une &#233;quation aux valeurs propres :</p>
+<div class="math-display">$$\hat H|\phi\rangle=E|\phi\rangle$$</div>
+<p>Les &#233;nergies accessibles sont d&#233;termin&#233;es par les valeurs propres de l&#39;Hamiltonien.</p>
+<p>Dans les syst&#232;mes li&#233;s, les conditions physiques impos&#233;es aux fonctions d&#39;onde conduisent souvent &#224; un spectre discret d&#39;&#233;nergie.</p>
+<p>Cette quantification explique notamment les spectres d&#39;absorption et d&#39;&#233;mission des atomes.</p>
+<p><em>Sous-page &#224; d&#233;velopper :</em> [<em>L&#39;&#233;quation de Schr&#246;dinger et l&#39;&#233;volution temporelle</em>]</p>
+<hr>
+<h3>5. Quelques syst&#232;mes quantiques fondamentaux</h3>
+<p>La m&#233;canique quantique prend tout son sens lorsqu&#39;on applique son formalisme &#224; des syst&#232;mes physiques concrets.</p>
+<h4>Le puits de potentiel</h4>
+<p>Une particule confin&#233;e dans une r&#233;gion de l&#39;espace ne peut g&#233;n&#233;ralement pas poss&#233;der une &#233;nergie quelconque.</p>
+<p>Le puits de potentiel permet d&#39;introduire simplement la quantification des niveaux d&#39;&#233;nergie.</p>
+<h4>L&#39;oscillateur harmonique</h4>
+<p>L&#39;oscillateur harmonique quantique constitue l&#39;un des syst&#232;mes les plus importants de la th&#233;orie.</p>
+<p>Son Hamiltonien est :</p>
+<p>$$\hat H=\frac{\hat p^2}{2m} +\frac12m\omega^2\hat x^2$$</p>
+<p>Ses niveaux d&#39;&#233;nergie sont :</p>
+<div class="math-display">$$E_n=\hbar\omega\left(n+\frac12\right)$$</div>
+<p>avec $n=0,1,2,\ldots$.</p>
+<p>L&#39;&#233;nergie fondamentale n&#39;est donc pas nulle. C&#39;est l&#39;&#233;nergie de point z&#233;ro.</p>
+<p>L&#39;oscillateur harmonique intervient dans de nombreux domaines : vibrations mol&#233;culaires, phonons dans les solides, modes du champ &#233;lectromagn&#233;tique et th&#233;orie quantique des champs.</p>
+<h4>L&#39;atome d&#39;hydrog&#232;ne</h4>
+<p>L&#39;&#233;tude quantique de l&#39;atome d&#39;hydrog&#232;ne permet de comprendre l&#39;organisation des orbitales &#233;lectroniques et les niveaux d&#39;&#233;nergie atomiques.</p>
+<p>Elle conduit naturellement aux nombres quantiques, au moment cin&#233;tique orbital et au spin.</p>
+<p><em>Sous-page &#224; d&#233;velopper :</em> [<em>Applications de l&#39;&#233;quation de Schr&#246;dinger</em>]</p>
+<hr>
+<h3>6. Moment cin&#233;tique et spin</h3>
+<p>Le moment cin&#233;tique joue un r&#244;le central en m&#233;canique quantique.</p>
+<p>Le moment cin&#233;tique orbital est associ&#233; au mouvement spatial d&#39;une particule :</p>
+<div class="math-display">$$\hat{\mathbf L}=\hat{\mathbf r}\times\hat{\mathbf p}$$</div>
+<p>Ses composantes ne commutent pas entre elles :</p>
+<div class="math-display">$$[\hat L_x,\hat L_y]=i\hbar\hat L_z$$</div>
+<p>avec les relations cycliques correspondantes.</p>
+<p>Le spin est un moment cin&#233;tique intrins&#232;que, sans &#233;quivalent direct en m&#233;canique classique.</p>
+<p>Il ne correspond pas &#224; la rotation d&#39;une petite sph&#232;re mat&#233;rielle sur elle-m&#234;me.</p>
+<p>Pour un spin $1/2$, les composantes de l&#39;op&#233;rateur de spin sont repr&#233;sent&#233;es par les matrices de Pauli :</p>
+<div class="math-display">$$\hat S_i=\frac{\hbar}{2}\sigma_i$$</div>
+<p>Ces matrices constituent un outil particuli&#232;rement simple pour &#233;tudier les syst&#232;mes quantiques &#224; deux &#233;tats.</p>
+<p>L&#39;exp&#233;rience de Stern et Gerlach met en &#233;vidence la quantification de la projection du moment cin&#233;tique et fournit une illustration exp&#233;rimentale essentielle de la structure quantique.</p>
+<p><em>Sous-page &#224; d&#233;velopper :</em> [<em>Moment cin&#233;tique et spin</em>]</p>
+<hr>
+<h3>7. Les particules identiques : bosons et fermions</h3>
+<p>En m&#233;canique classique, deux particules identiques peuvent &#234;tre consid&#233;r&#233;es comme deux objets distincts dont on suit individuellement les trajectoires.</p>
+<p>En m&#233;canique quantique, les particules identiques sont indiscernables. L&#39;&#233;change de deux particules ne doit pas conduire &#224; un &#233;tat physiquement diff&#233;rent.</p>
+<p>Pour deux particules, la fonction d&#39;onde doit donc &#234;tre sym&#233;trique ou antisym&#233;trique lors de leur permutation :</p>
+<div class="math-display">$$\psi(1,2)=+\psi(2,1)$$</div>
+<p>pour les bosons, et :</p>
+<div class="math-display">$$\psi(1,2)=-\psi(2,1)$$</div>
+<p>pour les fermions.</p>
+<p>Les bosons poss&#232;dent un spin entier, tandis que les fermions poss&#232;dent un spin demi-entier.</p>
+<p>Cette distinction est &#224; l&#39;origine de propri&#233;t&#233;s fondamentales de la mati&#232;re :</p>
+<ul>
+<li>Le principe d&#39;exclusion de Pauli interdit &#224; deux fermions identiques d&#39;occuper simultan&#233;ment le m&#234;me &#233;tat quantique complet.</li>
+<li>Les bosons peuvent au contraire occuper un m&#234;me &#233;tat, ce qui permet notamment les ph&#233;nom&#232;nes de condensation de Bose-Einstein.</li>
+</ul>
+<p>Cette distinction permet de comprendre une grande partie de la structure &#233;lectronique des atomes et des propri&#233;t&#233;s des solides.</p>
+<p><em>Sous-page &#224; d&#233;velopper :</em> [<em>Bosons, fermions et particules identiques</em>]</p>
+<hr>
+<h3>8. Intrication et non-localit&#233; quantique</h3>
+<p>Deux syst&#232;mes quantiques peuvent former un &#233;tat commun qui ne peut pas &#234;tre d&#233;compos&#233; en deux &#233;tats ind&#233;pendants.</p>
+<p>On parle alors d&#39;intrication quantique.</p>
+<p>Un exemple c&#233;l&#232;bre est l&#39;&#233;tat singulet de deux spins $1/2$ :</p>
+<p>$$|\psi^-\rangle =\frac{1}{\sqrt2}\left( |\uparrow\rangle_A|\downarrow\rangle_B -|\downarrow\rangle_A|\uparrow\rangle_B \right)$$</p>
+<p>La mesure du spin de la premi&#232;re particule permet de pr&#233;dire parfaitement le r&#233;sultat d&#39;une mesure correspondante sur la seconde, m&#234;me lorsque les deux syst&#232;mes sont tr&#232;s &#233;loign&#233;s.</p>
+<p>Les exp&#233;riences inspir&#233;es du paradoxe EPR et les tests des in&#233;galit&#233;s de Bell ont montr&#233; que les corr&#233;lations quantiques ne peuvent pas &#234;tre reproduites par une th&#233;orie satisfaisant simultan&#233;ment les hypoth&#232;ses de localit&#233; et de r&#233;alisme utilis&#233;es dans les th&#233;or&#232;mes de Bell.</p>
+<p>Cela ne signifie pas que l&#39;on puisse transmettre une information plus vite que la lumi&#232;re.</p>
+<p>L&#39;intrication r&#233;v&#232;le n&#233;anmoins une caract&#233;ristique profonde de la m&#233;canique quantique : l&#39;&#233;tat global d&#39;un syst&#232;me compos&#233; contient des informations qui ne sont pas r&#233;ductibles aux &#233;tats individuels de ses constituants.</p>
+<p><em>Sous-page &#224; d&#233;velopper :</em> [<em>Intrication, paradoxe EPR et in&#233;galit&#233;s de Bell</em>]</p>
+<hr>
+<h3>9. Mesure, d&#233;coh&#233;rence et interpr&#233;tations</h3>
+<p>La m&#233;canique quantique distingue l&#39;&#233;volution d&#39;un syst&#232;me isol&#233;, d&#233;crite par l&#39;&#233;quation de Schr&#246;dinger, et les r&#233;sultats obtenus lors d&#39;une mesure.</p>
+<p>Cette distinction soul&#232;ve une question fondamentale : comment comprendre le passage d&#39;un &#233;tat quantique en superposition &#224; un r&#233;sultat exp&#233;rimental d&#233;termin&#233; ?</p>
+<p>Le probl&#232;me de la mesure est l&#39;une des grandes questions conceptuelles de la physique quantique.</p>
+<p>La d&#233;coh&#233;rence apporte un &#233;l&#233;ment essentiel de compr&#233;hension. Lorsqu&#39;un syst&#232;me interagit avec son environnement, les corr&#233;lations entre le syst&#232;me et les nombreux degr&#233;s de libert&#233; environnants peuvent rendre les interf&#233;rences entre certaines composantes de l&#39;&#233;tat pratiquement inobservables.</p>
+<p>La d&#233;coh&#233;rence explique ainsi pourquoi les comportements classiques &#233;mergent dans de nombreuses situations macroscopiques.</p>
+<p>Elle ne constitue cependant pas, &#224; elle seule, une solution unanimement accept&#233;e au probl&#232;me de la s&#233;lection d&#39;un r&#233;sultat unique lors d&#39;une mesure.</p>
+<p>Plusieurs interpr&#233;tations de la m&#233;canique quantique coexistent : interpr&#233;tation de Copenhague, mondes multiples, approches &#224; variables cach&#233;es, interpr&#233;tations relationnelles ou informationnelles.</p>
+<p>Elles ne modifient pas n&#233;cessairement les pr&#233;dictions exp&#233;rimentales de la th&#233;orie, mais proposent des conceptions diff&#233;rentes de ce que repr&#233;sente l&#39;&#233;tat quantique.</p>
+<p><em>Sous-page &#224; d&#233;velopper :</em> [<em>Mesure quantique et d&#233;coh&#233;rence</em>]</p>
+<hr>
+<h3>10. M&#233;canique quantique et physique classique</h3>
+<p>La m&#233;canique quantique n&#39;invalide pas la m&#233;canique classique. Elle en pr&#233;cise le domaine de validit&#233;.</p>
+<p>&#192; l&#39;&#233;chelle macroscopique, les effets quantiques deviennent souvent difficiles &#224; observer, et les pr&#233;dictions classiques constituent d&#39;excellentes approximations.</p>
+<p>Le passage d&#39;une description quantique &#224; une description classique fait intervenir plusieurs m&#233;canismes :</p>
+<ul>
+<li>La petitesse de l&#39;action quantique devant les &#233;chelles d&#39;action caract&#233;ristiques du syst&#232;me.</li>
+<li>La d&#233;coh&#233;rence due aux interactions avec l&#39;environnement.</li>
+<li>Le comportement des valeurs moyennes et des distributions de probabilit&#233; dans les r&#233;gimes appropri&#233;s.</li>
+</ul>
+<p>Le principe de correspondance impose que les pr&#233;dictions quantiques retrouvent les r&#233;sultats classiques dans les limites o&#249; ces derniers ont &#233;t&#233; exp&#233;rimentalement valid&#233;s.</p>
+<p>Il ne s&#39;agit toutefois pas d&#39;une simple substitution de $h$ par z&#233;ro. La transition d&#233;pend du syst&#232;me, des observables &#233;tudi&#233;es et de la mani&#232;re dont on passe d&#39;une description &#224; l&#39;autre.</p>
+<hr>
+<h3>11. De la m&#233;canique quantique &#224; la th&#233;orie quantique des champs</h3>
+<p>La m&#233;canique quantique non relativiste d&#233;crit avec succ&#232;s les syst&#232;mes atomiques et mol&#233;culaires dans de nombreuses situations.</p>
+<p>Mais elle devient insuffisante lorsque les effets relativistes sont importants ou lorsque les processus impliquent la cr&#233;ation et l&#39;annihilation de particules.</p>
+<p>L&#39;&#233;quation de Dirac constitue une premi&#232;re &#233;tape importante dans l&#39;unification de la m&#233;canique quantique et de la relativit&#233; restreinte.</p>
+<p>Elle d&#233;crit notamment les fermions relativistes de spin $1/2$ et conduit naturellement &#224; l&#39;existence de l&#39;antimati&#232;re.</p>
+<p>La th&#233;orie quantique des champs g&#233;n&#233;ralise ensuite la description quantique en attribuant un statut fondamental aux champs, dont les excitations sont interpr&#233;t&#233;es comme des particules.</p>
+<p>Elle constitue le cadre th&#233;orique du mod&#232;le standard des particules et de la description quantique des interactions fondamentales, &#224; l&#39;exception de la gravitation quantique, qui reste un probl&#232;me ouvert.</p>
+<p><em>D&#233;veloppements ult&#233;rieurs :</em> [<em>&#201;quation de Dirac</em>] <em>et</em> [<em>Introduction &#224; la th&#233;orie quantique des champs</em>]</p>
+<hr>
+<h3>Conclusion</h3>
+<p>La m&#233;canique quantique est aujourd&#39;hui l&#39;une des th&#233;ories les mieux v&#233;rifi&#233;es exp&#233;rimentalement.</p>
+<p>Elle permet de comprendre la stabilit&#233; de la mati&#232;re, les propri&#233;t&#233;s des atomes, la structure des mol&#233;cules et une grande partie des ph&#233;nom&#232;nes &#233;lectroniques et optiques.</p>
+<p>Elle est &#233;galement &#224; l&#39;origine de nombreuses technologies modernes : lasers, semi-conducteurs, imagerie par r&#233;sonance magn&#233;tique, horloges atomiques et dispositifs quantiques.</p>
+<p>Mais au-del&#224; de ses applications, elle pose une question fondamentale : quelle repr&#233;sentation de la r&#233;alit&#233; physique peut-on construire &#224; partir d&#39;une th&#233;orie dont les pr&#233;dictions sont probabilistes et dont les &#233;tats peuvent pr&#233;senter des corr&#233;lations impossibles &#224; reproduire classiquement ?</p>
+<p>La m&#233;canique quantique fournit un cadre math&#233;matique extr&#234;mement puissant pour r&#233;pondre aux questions exp&#233;rimentales. L&#39;interpr&#233;tation de ce cadre reste, elle, un sujet de recherche et de d&#233;bat.</p>
+<hr>
+<h3>Pour approfondir</h3>
+<p>Quelques r&#233;f&#233;rences classiques :</p>
+<ul>
+<li>Richard Feynman, Robert Leighton et Matthew Sands, <em>The Feynman Lectures on Physics</em>, volume III.</li>
+<li>Claude Cohen-Tannoudji, Bernard Diu et Franck Lalo&#235;, <em>M&#233;canique quantique</em>.</li>
+<li>Lev Landau et Evgueni Lifchitz, <em>M&#233;canique quantique</em>.</li>
+<li>David J. Griffiths et Darrell F. Schroeter, <em>Introduction to Quantum Mechanics</em>.</li>
+</ul>
+<p>Les sous-pages propos&#233;es dans ce chapitre seront progressivement d&#233;velopp&#233;es &#224; partir de ces fondements, en privil&#233;giant les d&#233;monstrations, les exemples physiques et les liens avec les autres domaines de la physique.</p></div>
         <p><a href="../index.html">← Retour à Toute la Physique</a></p>
       </section>
     </main>
