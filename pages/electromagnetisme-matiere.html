@@ -41,7 +41,7 @@
 <p>Cette force est toujours perpendiculaire &#224; la vitesse instantan&#233;e. Elle ne travaille donc pas sur la particule :</p>
 <div class="math-display">$$\vec F_B\cdot\vec v=0$$</div>
 <p>Un champ magn&#233;tique seul peut modifier la direction du mouvement, mais pas la valeur de la vitesse ni l&#39;&#233;nergie cin&#233;tique d&#39;une particule.</p>
-<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro22.png" alt="action du champ magn&#233;tique sur une charge." loading="lazy"><figcaption>action du champ magn&#233;tique sur une charge.</figcaption></figure>
+<p>[action du champ magn&#233;tique sur une charge.](../photos/ShemaSousPageElectro22.png)</p>
 <hr>
 <h3>2. Le mouvement des charges dans les champs</h3>
 <h4>2.1 Une charge dans un champ &#233;lectrique uniforme</h4>
@@ -51,7 +51,7 @@
 <div class="math-display">$$\vec a=\frac{q}{m}\vec E$$</div>
 <p>Une particule positive acc&#233;l&#232;re dans le sens de $\vec E$ ; une particule n&#233;gative acc&#233;l&#232;re dans le sens oppos&#233;.</p>
 <p>Le champ &#233;lectrique peut ainsi acc&#233;l&#233;rer des particules, comme dans les tubes &#233;lectroniques, les acc&#233;l&#233;rateurs ou certains dispositifs de spectrom&#233;trie.</p>
-<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro21.png" alt="Action du champ &#233;lectrique sur une charge." loading="lazy"><figcaption>Action du champ &#233;lectrique sur une charge.</figcaption></figure>
+<p>[Action du champ &#233;lectrique sur une charge.](../photos/ShemaSousPageElectro21.png)</p>
 <h4>2.2 Une charge dans un champ magn&#233;tique uniforme</h4>
 <p>Dans un champ magn&#233;tique uniforme, avec $\vec E=\vec 0$, le mouvement v&#233;rifie :</p>
 <div class="math-display">$$m\frac{d\vec v}{dt}=q\vec v\times\vec B$$</div>
@@ -89,7 +89,7 @@
 <p>Dans un conducteur &#224; l&#39;&#233;quilibre &#233;lectrostatique, les charges libres se redistribuent jusqu&#39;&#224; ce que le champ &#233;lectrique &#224; l&#39;int&#233;rieur du mat&#233;riau soit nul :</p>
 <div class="math-display">$$\boxed{\vec E_{\mathrm{int}}=\vec 0}$$</div>
 <p>Le potentiel &#233;lectrique est alors uniforme dans le conducteur. Un exc&#232;s ou un d&#233;faut de charge se place sur sa surface, dans le cas id&#233;al de l&#39;&#233;quilibre &#233;lectrostatique.</p>
-<p>Sch&#233;ma &#224; ajouter : conducteur &#224; l&#39;&#233;quilibre, charges sur la surface et champ &#233;lectrique nul &#224; l&#39;int&#233;rieur.</p>
+<p>[distribution des charges en surface d&#39;un conducteur.](../photos/ShemaSousPageElectro23.png)</p>
 <h4>4.2 Un conducteur parcouru par un courant</h4>
 <p>Lorsqu&#39;un champ &#233;lectrique est appliqu&#233; &#224; un conducteur, les charges mobiles acqui&#232;rent une vitesse moyenne de d&#233;rive. Les collisions avec le r&#233;seau et les d&#233;fauts du mat&#233;riau limitent cette vitesse : le courant n&#39;augmente donc pas ind&#233;finiment.</p>
 <p>Dans de nombreux conducteurs et pour des conditions usuelles, on peut d&#233;crire cette r&#233;ponse par la loi d&#39;Ohm locale :</p>
@@ -100,6 +100,16 @@
 <p>L&#39;&#233;nergie &#233;lectrique peut &#234;tre dissip&#233;e sous forme de chaleur. La puissance dissip&#233;e par unit&#233; de volume est :</p>
 <div class="math-display">$$\boxed{p=\vec j\cdot\vec E}$$</div>
 <p>Pour un conducteur ohmique, $p=\sigma E^2$ : c&#39;est l&#39;effet Joule.</p>
+<h4>4.3 En combien de temps l&#39;&#233;quilibre s&#39;&#233;tablit-il ?</h4>
+<p>Supposons qu&#39;&#224; un instant donn&#233;, il reste une densit&#233; de charge $\rho$ dans le volume d&#39;un conducteur homog&#232;ne. Trois relations d&#233;j&#224; rencontr&#233;es suffisent &#224; suivre son &#233;volution : la conservation de la charge,</p>
+<div class="math-display">$$\frac{\partial\rho}{\partial t}+\vec\nabla\cdot\vec j=0,$$</div>
+<p>la loi d&#39;Ohm locale $\vec j=\sigma\vec E$, et la loi de Gauss $\vec\nabla\cdot\vec E=\rho/\varepsilon_0$. En prenant la divergence de la loi d&#39;Ohm, $\sigma$ &#233;tant uniforme :</p>
+<p>$$\vec\nabla\cdot\vec j=\sigma\,\vec\nabla\cdot\vec E =\frac{\sigma}{\varepsilon_0}\rho.$$</p>
+<p>Report&#233;e dans l&#39;&#233;quation de continuit&#233;, elle donne :</p>
+<p>$$\boxed{\frac{\partial\rho}{\partial t}+\frac{\sigma}{\varepsilon_0}\rho=0} \qquad\Longrightarrow\qquad \rho(t)=\rho(0)\,e^{-t/\tau}, \quad \tau=\frac{\varepsilon_0}{\sigma}.$$</p>
+<p>La charge volumique dispara&#238;t donc exponentiellement, avec le temps caract&#233;ristique $\tau=\varepsilon_0/\sigma$. Elle n&#39;est pas d&#233;truite : elle est expuls&#233;e vers la surface, o&#249; elle s&#39;accumule. C&#39;est ainsi que s&#39;&#233;tablit l&#39;&#233;quilibre &#233;lectrostatique d&#233;crit plus haut.</p>
+<p>Quelques ordres de grandeur : pour le verre, $\sigma\sim10^{-12}\, \mathrm{S\,m^{-1}}$ donne $\tau$ de l&#39;ordre de la dizaine de secondes. Pour un semi-conducteur, $\sigma\sim10^{3}\,\mathrm{S\,m^{-1}}$ donne $\tau\sim10^{-14}\,\mathrm{s}$. Pour le cuivre, $\sigma\simeq6\times10^{7}\,\mathrm{S\,m^{-1}}$ donne formellement $\tau\sim10^{-19}\,\mathrm{s}$.</p>
+<p>Ce dernier nombre est trop petit pour &#234;tre pris au pied de la lettre : il est inf&#233;rieur au temps entre deux collisions d&#39;un &#233;lectron dans le m&#233;tal, de l&#39;ordre de $10^{-14}\,\mathrm{s}$. La loi d&#39;Ohm instantan&#233;e $\vec j=\sigma\vec E$ cesse alors d&#39;&#234;tre valable, car les &#233;lectrons ont une inertie et le courant ne s&#39;&#233;tablit pas instantan&#233;ment. La vraie redistribution dans un m&#233;tal rel&#232;ve des oscillations de plasma, que nous rencontrerons avec le mod&#232;le de Drude. Pour les mauvais conducteurs, en revanche, $\tau=\varepsilon_0/\sigma$ est un temps bien r&#233;el : on l&#39;appelle temps de relaxation di&#233;lectrique.</p>
 <hr>
 <h3>5. Les di&#233;lectriques</h3>
 <p>Un di&#233;lectrique est un mat&#233;riau dans lequel les charges ne peuvent g&#233;n&#233;ralement pas se d&#233;placer librement sur de grandes distances comme dans un conducteur. En revanche, sous l&#39;action d&#39;un champ &#233;lectrique, les charges positives et n&#233;gatives peuvent se d&#233;caler l&#233;g&#232;rement : le mat&#233;riau se polarise.</p>

@@ -132,7 +132,7 @@ $$\boxed{\vec E_{\mathrm{int}}=\vec 0}$$
 
 Le potentiel électrique est alors uniforme dans le conducteur. Un excès ou un défaut de charge se place sur sa surface, dans le cas idéal de l'équilibre électrostatique.
 
-Schéma à ajouter : conducteur à l'équilibre, charges sur la surface et champ électrique nul à l'intérieur.
+![distribution des charges en surface d'un conducteur.](../photos/ShemaSousPageElectro23.png)
 
 ### 4.2 Un conducteur parcouru par un courant
 
@@ -153,6 +153,50 @@ L'énergie électrique peut être dissipée sous forme de chaleur. La puissance 
 $$\boxed{p=\vec j\cdot\vec E}$$
 
 Pour un conducteur ohmique, $p=\sigma E^2$ : c'est l'effet Joule.
+
+### 4.3 En combien de temps l'équilibre s'établit-il ?
+
+Supposons qu'à un instant donné, il reste une densité de charge $\rho$
+dans le volume d'un conducteur homogène. Trois relations déjà rencontrées
+suffisent à suivre son évolution : la conservation de la charge,
+
+$$\frac{\partial\rho}{\partial t}+\vec\nabla\cdot\vec j=0,$$
+
+la loi d'Ohm locale $\vec j=\sigma\vec E$, et la loi de Gauss
+$\vec\nabla\cdot\vec E=\rho/\varepsilon_0$. En prenant la divergence de
+la loi d'Ohm, $\sigma$ étant uniforme :
+
+$$\vec\nabla\cdot\vec j=\sigma\,\vec\nabla\cdot\vec E
+=\frac{\sigma}{\varepsilon_0}\rho.$$
+
+Reportée dans l'équation de continuité, elle donne :
+
+$$\boxed{\frac{\partial\rho}{\partial t}+\frac{\sigma}{\varepsilon_0}\rho=0}
+\qquad\Longrightarrow\qquad
+\rho(t)=\rho(0)\,e^{-t/\tau},
+\quad \tau=\frac{\varepsilon_0}{\sigma}.$$
+
+La charge volumique disparaît donc exponentiellement, avec le temps
+caractéristique $\tau=\varepsilon_0/\sigma$. Elle n'est pas détruite :
+elle est expulsée vers la surface, où elle s'accumule. C'est ainsi que
+s'établit l'équilibre électrostatique décrit plus haut.
+
+Quelques ordres de grandeur : pour le verre, $\sigma\sim10^{-12}\,
+\mathrm{S\,m^{-1}}$ donne $\tau$ de l'ordre de la dizaine de secondes.
+Pour un semi-conducteur, $\sigma\sim10^{3}\,\mathrm{S\,m^{-1}}$ donne
+$\tau\sim10^{-14}\,\mathrm{s}$. Pour le cuivre,
+$\sigma\simeq6\times10^{7}\,\mathrm{S\,m^{-1}}$ donne formellement
+$\tau\sim10^{-19}\,\mathrm{s}$.
+
+Ce dernier nombre est trop petit pour être pris au pied de la lettre :
+il est inférieur au temps entre deux collisions d'un électron dans le
+métal, de l'ordre de $10^{-14}\,\mathrm{s}$. La loi d'Ohm instantanée
+$\vec j=\sigma\vec E$ cesse alors d'être valable, car les électrons ont
+une inertie et le courant ne s'établit pas instantanément. La vraie
+redistribution dans un métal relève des oscillations de plasma, que nous
+rencontrerons avec le modèle de Drude. Pour les mauvais conducteurs, en
+revanche, $\tau=\varepsilon_0/\sigma$ est un temps bien réel : on l'appelle
+temps de relaxation diélectrique.
 
 ---
 
