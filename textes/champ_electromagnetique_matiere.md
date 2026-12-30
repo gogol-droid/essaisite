@@ -316,7 +316,158 @@ les charges, dans la force de Lorentz, sont $\vec E$ et $\vec B$. Dans
 cette page, $\vec D$ et $\vec H$ sont donc mentionnés pour référence, sans
 devenir l'outil principal du raisonnement.
 
-## 8. Ce qu'il faut retenir
+## 8. Réponse en fréquence : oscillateurs de Lorentz et modèle de Drude
+
+Jusqu'ici, nous avons écrit $\vec P=\varepsilon_0\chi_e\vec E$ et
+$\vec j=\sigma\vec E$ comme si la matière répondait instantanément.
+Ce n'est vrai qu'en régime statique ou lentement variable. Si le champ
+oscille, les charges liées ont une inertie, elles ne suivent pas
+exactement, et la réponse prend du retard. C'est ce retard qui produit
+la dispersion et l'absorption de la lumière.
+
+Nous étudions donc un champ harmonique de pulsation $\omega$, écrit
+sous la forme $\vec E(t)=\mathrm{Re}\left[\vec{\mathcal E}\,
+e^{-i\omega t}\right]$. Avec cette convention, une réponse en retard
+se traduit par une susceptibilité complexe.
+Ecrire les champs harmoniques en $e^{-i\omega t}$ est un parti pris, avec l’autre convention, $e^{+i\omega t}$, tous les signes des parties imaginaires se renversent. Beaucoup de confusion dans les ouvrages vient de là.
+
+### 8.1 L'électron lié : oscillateur de Lorentz
+
+Modélisons un électron lié à son atome comme un oscillateur harmonique
+amorti, de pulsation propre $\omega_0$ et de coefficient d'amortissement
+$\gamma$. Sa position $\vec x$ obéit à :
+
+$$m\frac{d^2\vec x}{dt^2}+m\gamma\frac{d\vec x}{dt}
++m\omega_0^2\vec x=q\vec E,$$
+
+où $q=-e$ pour un électron. Le terme en $\gamma$ résume les pertes :
+collisions, rayonnement, transfert d'énergie aux autres degrés de liberté.
+
+En régime harmonique établi, $\vec x$ oscille à la même pulsation que
+$\vec E$, et l'on obtient le moment dipolaire $\vec p=q\vec x$ :
+
+$$\vec p=\frac{q^2/m}{\omega_0^2-\omega^2-i\gamma\omega}\,\vec E.$$
+
+Le signe de $q$ a disparu : c'est $q^2$ qui compte. Pour $N$ tels
+oscillateurs par unité de volume, en supposant que chacun voit le champ
+macroscopique $\vec E$, la polarisation $\vec P=N\vec p$ donne la
+susceptibilité :
+
+$$\boxed{\chi_e(\omega)=
+\frac{Ne^2/(\varepsilon_0 m)}
+{\omega_0^2-\omega^2-i\gamma\omega}}$$
+
+Elle est complexe. Sa partie réelle décrit la réponse en phase avec le
+champ, sa partie imaginaire la réponse en quadrature, donc le retard.
+
+Trois régimes se lisent sur cette formule. À basse fréquence,
+$\omega\ll\omega_0$, on retrouve une susceptibilité réelle positive,
+celle des diélectriques statiques. À haute fréquence,
+$\omega\gg\omega_0$, l'électron n'a plus le temps de suivre,
+$\chi_e$ tend vers zéro par valeurs négatives. Au voisinage de
+$\omega_0$, c'est la résonance : la partie imaginaire passe par un
+maximum, le champ cède efficacement son énergie à l'oscillateur.
+
+La puissance moyenne absorbée par unité de volume s'écrit, si
+$\vec{\mathcal E}$ est l'amplitude complexe du champ :
+
+$$\langle p_{\mathrm{abs}}\rangle
+=\frac12\,\omega\varepsilon_0\,\mathrm{Im}\,\chi_e(\omega)\,
+|\vec{\mathcal E}|^2.$$
+
+L'absorption est donc directement mesurée par la partie imaginaire de
+la susceptibilité. En pratique, un matériau possède plusieurs
+résonances, et $\chi_e$ est une somme de termes de cette forme. La
+mécanique quantique remplacera les $\omega_0$ par les fréquences des
+transitions entre niveaux d'énergie, et pondérera chaque terme par une
+force d'oscillateur, mais la structure de la formule survit.
+
+### 8.2 L'électron libre : modèle de Drude
+
+Dans un métal, les électrons de conduction ne sont pas liés : c'est le
+cas limite $\omega_0=0$ de l'oscillateur précédent. Il ne reste que
+l'inertie et les collisions, caractérisées par un temps moyen $\tau$
+entre deux collisions, soit $\gamma=1/\tau$. Le calcul donne une
+conductivité dépendant de la fréquence :
+
+$$\boxed{\sigma(\omega)=\frac{\sigma_0}{1-i\omega\tau}},
+\qquad \sigma_0=\frac{Ne^2\tau}{m}.$$
+
+À basse fréquence, $\omega\tau\ll1$, on retrouve la loi d'Ohm
+$\vec j=\sigma_0\vec E$. À haute fréquence, le courant prend du retard
+sur le champ, parce que les électrons ont une inertie. C'est cette
+inertie qui manquait au calcul du temps de relaxation
+$\varepsilon_0/\sigma$ : le courant ne s'établit pas instantanément.
+
+On condense souvent la réponse du métal dans la pulsation plasma :
+
+$$\omega_p^2=\frac{Ne^2}{\varepsilon_0 m}.$$
+
+Pour le cuivre, $\omega_p\simeq1{,}6\times10^{16}\,\mathrm{rad\,s^{-1}}$,
+ce qui correspond à une longueur d'onde dans l'ultraviolet,
+$\lambda_p=2\pi c/\omega_p\simeq115\,\mathrm{nm}$.
+
+#### 8.3 De la réponse du matériau à l'indice complexe
+
+Revenons aux équations de Maxwell, écrites avec $\vec E$, $\vec B$ et
+les charges liées, comme à la section précédente. Pour une onde plane
+harmonique dans un milieu homogène, isotrope et non magnétique aux
+fréquences considérées, la polarisation $\vec P=\varepsilon_0\chi_e
+\vec E$ conduit à une équation de propagation de la forme :
+
+$$\nabla^2\vec E+\frac{\omega^2}{c^2}\,
+\varepsilon_r(\omega)\,\vec E=0,
+\qquad \varepsilon_r(\omega)=1+\chi_e(\omega).$$
+
+Tout se passe donc comme dans le vide, mais avec une permittivité
+relative $\varepsilon_r$ complexe et dépendant de la fréquence. Pour un
+conducteur, le courant $\vec j=\sigma(\omega)\vec E$ joue le même rôle
+que le courant de polarisation, et l'on peut écrire de façon équivalente
+$\varepsilon_r=1+i\sigma(\omega)/(\omega\varepsilon_0)$, soit pour le
+modèle de Drude :
+
+$$\boxed{\varepsilon_r(\omega)
+=1-\frac{\omega_p^2}{\omega^2+i\omega/\tau}}$$
+
+On définit alors l'indice complexe $\tilde n$ par :
+
+$$\boxed{\tilde n^{\,2}=\varepsilon_r(\omega)},
+\qquad \tilde n=n+i\kappa.$$
+
+Une onde se propageant selon $z$ varie comme
+$\exp\left[i(\omega/c)\tilde n z-i\omega t\right]$, c'est-à-dire :
+
+$$\exp\left[i\frac{\omega}{c}nz-i\omega t\right]\,
+\exp\left[-\frac{\omega}{c}\kappa z\right].$$
+
+Les deux parties de l'indice ont donc des rôles distincts. La partie
+réelle $n$ fixe la vitesse de phase, $c/n$ : c'est l'indice de réfraction
+usuel, mais il dépend de la fréquence, c'est la dispersion. La partie
+imaginaire $\kappa$ produit une atténuation exponentielle : c'est
+l'absorption. L'intensité décroît comme $e^{-\alpha z}$ avec
+$\alpha=2\omega\kappa/c$.
+
+Les exemples suivent immédiatement. Dans le verre, les résonances
+électroniques sont dans l'ultraviolet : dans le visible, on est sous la
+résonance, $\kappa$ est négligeable, $n>1$ et décroît quand la longueur
+d'onde augmente, c'est la dispersion normale, celle qui étale le spectre
+dans un prisme. Dans un métal, sous la pulsation plasma,
+$\varepsilon_r$ a une partie réelle négative : l'onde ne se propage pas,
+elle est réfléchie et absorbée sur une faible épaisseur, c'est l'éclat
+métallique. Au-dessus de $\omega_p$, le métal redevient en principe
+transparent. La couleur du cuivre et de l'or vient de transitions
+électroniques supplémentaires qui absorbent une partie du visible, là où
+l'argent, dont les transitions sont plus hautes en fréquence, réfléchit
+tout le visible et paraît blanc.
+
+Ces modèles sont classiques, linéaires et locaux : ils supposent une
+réponse proportionnelle au champ, identique dans toutes les directions,
+et ne dépendant que du champ au même point. Ils ne décrivent ni
+l'anisotropie des cristaux, ni les effets non linéaires des lasers
+intenses. Mais ils contiennent déjà l'essentiel : un indice qui n'est
+pas une constante du matériau, mais sa réponse dynamique aux champs.
+
+## 9. Ce qu'il faut retenir
 
 - La force de Lorentz décrit l'action des champs électriques et magnétiques sur une charge.
 - Un champ électrique peut modifier l'énergie d'une particule ; un champ magnétique seul modifie sa direction de mouvement sans changer son énergie cinétique.
