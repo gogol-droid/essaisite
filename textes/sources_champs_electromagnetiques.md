@@ -159,6 +159,8 @@ $$\vec p(t)=p_0\cos(\omega t)\,\vec e_z,
 \qquad
 \ddot{\vec p}=-\omega^2\vec p.$$
 
+$$E_\theta=-\frac{\mu_0\omega^2p_0}{4\pi r}\sin\theta\, \cos\left[\omega\left(t-\frac{r}{c}\right)\right], \qquad B_\varphi=\frac{E_\theta}{c}.$$
+
 L'amplitude du champ lointain, à l'angle $\theta$ de l'axe du dipôle, est :
 
 $$E_{\mathrm{rad}}=\frac{\mu_0\omega^2p_0}{4\pi r}\sin\theta.$$
@@ -193,7 +195,7 @@ Pour une transition optique, $\omega_0\sim3\times10^{15}\,\mathrm{rad\,s^{-1}}$,
 
 ## 6. La formule de Heaviside-Feynman
 
-Jusqu’ici, nous étions en régime non relativiste et en zone lointaine ; voici maintenant l’expression exacte pour une charge ponctuelle en mouvement quelconque.
+Jusqu’ici, nous étions en régime non relativiste et en zone lointaine ; voici maintenant l’expression pour une charge ponctuelle en mouvement quelconque.
 La formule de Heaviside-Feynman est une expression particulièrement élégante du champ électrique créé par une charge ponctuelle en mouvement quelconque. Elle permet de réunir dans une même formule le champ de type Coulomb, les effets liés à l'évolution du mouvement et le rayonnement.
 
 On choisit ici $\vec e_{r'}$ orienté de la charge vers l'observateur. Toutes les grandeurs sont évaluées au temps retardé $t_r$, défini implicitement par :
