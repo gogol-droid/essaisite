@@ -110,6 +110,85 @@ $$\boxed{\vec B_{\mathrm{rad}}=\frac{1}{c}\vec e_r\times\vec E_{\mathrm{rad}}}$$
 
 ![Rayonnement électromagnétique produit par une charge accélérée.](../photos/ShemaSousPageElectro15.png)
 
+### 5.1 Puissance rayonnée : la formule de Larmor
+
+Reprenons le champ radiatif lointain d'une charge non relativiste. Le produit $\vec e_r\times(\vec e_r\times\vec a)$ est l'opposé de la composante de $\vec a$ perpendiculaire à la direction d'observation. Si $\theta$ est l'angle entre $\vec a$ et $\vec e_r$, l'amplitude du champ est donc :
+
+$$E_{\mathrm{rad}}=\frac{q\,a\sin\theta}{4\pi\varepsilon_0 c^2 r}.$$
+
+Le rayonnement est nul dans la direction de l'accélération et maximal dans le plan perpendiculaire. Le vecteur de Poynting $\vec S=\vec E\times\vec B/\mu_0$, avec $B_{\mathrm{rad}}=E_{\mathrm{rad}}/c$, donne le flux d'énergie transporté :
+
+$$S=\varepsilon_0 c E_{\mathrm{rad}}^2
+=\frac{q^2a^2}{16\pi^2\varepsilon_0 c^3 r^2}\sin^2\theta.$$
+
+![puissance moyenne par unité d'angle solide en $\sin^2\theta$.](../photos/ShemaSousPageElectro1Dipole.png)
+
+La puissance rayonnée par unité d'angle solide est $dP/d\Omega=r^2S$ : elle varie en $\sin^2\theta$. En intégrant sur toutes les directions, avec $\int\sin^2\theta\,d\Omega=8\pi/3$, on obtient la puissance totale rayonnée, formule de Larmor :
+
+$$\boxed{P=\frac{q^2a^2}{6\pi\varepsilon_0 c^3}}$$
+
+Elle est évaluée avec l'accélération au temps retardé : l'énergie qui traverse une sphère lointaine à l'instant $t$ a été émise plus tôt, lorsque la charge accélérait.
+
+### 5.2 Du couple de charges au dipôle oscillant
+
+Considérons maintenant un système de charges globalement neutre, de taille très petite devant la longueur d'onde rayonnée, observé de très loin. Son moment dipolaire électrique est :
+
+$$\vec p=\sum_i q_i\vec r_i.$$
+
+La neutralité rend cette définition indépendante du choix de l'origine. À grande distance, toutes les charges sont vues dans pratiquement la même direction $\vec e_r$, avec pratiquement le même retard. Le champ radiatif total est donc la somme des champs de chaque charge :
+
+$$\vec E_{\mathrm{rad}}
+=\frac{1}{4\pi\varepsilon_0 c^2 r}
+\left[\vec e_r\times\left(\vec e_r\times\sum_i q_i\vec a_i\right)\right]_{\mathrm{ret}}.$$
+
+Or $\sum_i q_i\vec a_i$ est la dérivée seconde de $\vec p$. D'où le champ du dipôle oscillant :
+
+$$\boxed{\vec E_{\mathrm{rad}}
+=\frac{1}{4\pi\varepsilon_0 c^2 r}
+\left[\vec e_r\times\left(\vec e_r\times\ddot{\vec p}\right)\right]_{\mathrm{ret}}},
+\qquad
+\vec B_{\mathrm{rad}}=\frac{1}{c}\vec e_r\times\vec E_{\mathrm{rad}}.$$
+
+C'est le premier terme du rayonnement d'un système neutre : la charge totale, constante, ne peut pas osciller, et c'est donc $\vec p$ qui varie en premier. Un dipôle statique ne rayonne pas, puisque $\ddot{\vec p}=\vec 0$. Les contributions suivantes, dipôle magnétique et quadrupôle électrique, sont réduites par un facteur de l'ordre du rapport taille sur longueur d'onde.
+
+Cette formule ne décrit que la zone lointaine. Près de la source, il existe aussi des champs en $1/r^2$ et $1/r^3$, semblables à ceux d'un dipôle quasi statique, dont l'énergie oscille sans partir à l'infini.
+
+### 5.3 Dipôle harmonique : diagramme et puissance
+
+Le cas le plus simple est celui d'un dipôle oscillant sinusoïdalement le long d'un axe fixe :
+
+$$\vec p(t)=p_0\cos(\omega t)\,\vec e_z,
+\qquad
+\ddot{\vec p}=-\omega^2\vec p.$$
+
+L'amplitude du champ lointain, à l'angle $\theta$ de l'axe du dipôle, est :
+
+$$E_{\mathrm{rad}}=\frac{\mu_0\omega^2p_0}{4\pi r}\sin\theta.$$
+
+Le champ électrique est polarisé dans le plan défini par $\vec p$ et la direction d'observation, perpendiculairement à cette direction. Il n'y a aucun rayonnement le long de l'axe du dipôle, et le rayonnement est maximal dans le plan équatorial.
+
+En moyennant sur une période, la puissance rayonnée par unité d'angle solide vaut :
+
+$$\left\langle\frac{dP}{d\Omega}\right\rangle
+=\frac{\mu_0\omega^4p_0^2}{32\pi^2c}\sin^2\theta,$$
+
+et la puissance totale moyenne :
+
+$$\boxed{\langle P\rangle=\frac{\mu_0\omega^4p_0^2}{12\pi c}
+=\frac{p_0^2\omega^4}{12\pi\varepsilon_0 c^3}}$$
+
+La dépendance en $\omega^4$ est essentielle. À amplitude de dipôle donnée, doubler la fréquence multiplie la puissance rayonnée par seize. C'est aussi l'origine de la diffusion Rayleigh : le dipôle induit dans une molécule par la lumière incidente diffuse d'autant plus que la fréquence est élevée, ce qui favorise le bleu dans le ciel.
+
+Une antenne dipolaire courte réalise le même dispositif à notre échelle : des charges oscillent dans un conducteur, le moment dipolaire de l'ensemble varie, et l'énergie part sous forme d'onde.
+
+### 5.4 Retour à l'oscillateur de Lorentz
+
+Ce rayonnement explique une partie de l'amortissement $\gamma$ rencontré dans la page matière. Pour un électron lié oscillant d'amplitude $x_0$ à la pulsation $\omega_0$, le moment dipolaire a pour amplitude $p_0=ex_0$, et l'énergie de l'oscillateur vaut $U=\tfrac12 m\omega_0^2x_0^2$. Le rapport de la puissance rayonnée à cette énergie donne un taux d'amortissement radiatif :
+
+$$\boxed{\gamma_{\mathrm{rad}}=\frac{e^2\omega_0^2}{6\pi\varepsilon_0 m c^3}}$$
+
+Pour une transition optique, $\omega_0\sim3\times10^{15}\,\mathrm{rad\,s^{-1}}$, on obtient $\gamma_{\mathrm{rad}}\sim5\times10^{7}\,\mathrm{s^{-1}}$, soit une durée de vie de l'ordre de $20\,\mathrm{ns}$. Même isolé, un atome excité perd donc son énergie en rayonnant : l'amortissement de l'oscillateur de Lorentz n'est pas seulement un paramètre ajustable, il a au minimum cette origine radiative. Les collisions et le couplage au réseau ne font que s'y ajouter.
+
 ---
 
 ## 6. La formule de Heaviside-Feynman

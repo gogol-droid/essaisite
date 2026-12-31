@@ -370,7 +370,7 @@ Elle est complexe. Sa partie réelle décrit la réponse en phase avec le
 champ, sa partie imaginaire la réponse en quadrature, donc le retard.
 
 Trois régimes se lisent sur cette formule. À basse fréquence,
-$\omega\ll\omega_0$, on retrouve une susceptibilité réelle positive,
+$\omega\ll\omega_0$, on retrouve une susceptibilité réélle positive,
 celle des diélectriques statiques. À haute fréquence,
 $\omega\gg\omega_0$, l'électron n'a plus le temps de suivre,
 $\chi_e$ tend vers zéro par valeurs négatives. Au voisinage de
