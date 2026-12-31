@@ -65,8 +65,9 @@
 <div class="math-display">$$\boxed{u=\mathcal E-r\,i_g}$$</div>
 <p>&#192; vide, $i_g=0$ et $u=\mathcal E$. En court-circuit, $u=0$ et $i_g=\mathcal E/r$, en g&#233;n&#233;ral destructeur. La puissance convertie est $\mathcal E i_g$, dont $r i_g^2$ est perdue par effet Joule interne et $u i_g$ effectivement fournie au circuit.</p>
 <p>Le g&#233;n&#233;rateur de tension id&#233;al est la limite $r=0$ : il impose $u=\mathcal E$ quel que soit le courant. Sym&#233;triquement, un g&#233;n&#233;rateur de courant id&#233;al impose $i$ quelle que soit la tension.</p>
-<figure class="topic-figure"><img class="topic-image" src="../photos/SousPage3Electro_Circuits.png" alt="g&#233;n&#233;rateur id&#233;al et g&#233;n&#233;rateur r&#233;el" loading="lazy"><figcaption>g&#233;n&#233;rateur id&#233;al et g&#233;n&#233;rateur r&#233;el</figcaption></figure>
-<figure class="topic-figure"><img class="topic-image" src="../photos/SousPage3Electro_Circuits2.png" alt="caracteristiques courant-tension UR(i) et uG(i)" loading="lazy"><figcaption>caracteristiques courant-tension UR(i) et uG(i)</figcaption></figure>
+<p>Branchons ce g&#233;n&#233;rateur sur une r&#233;sistance $R$. Le courant $i$ qui sort du g&#233;n&#233;rateur entre dans $R$, et la tension $u$ est commune aux deux dip&#244;les. Elle doit donc v&#233;rifier &#224; la fois $u_R(i)=Ri$ et $u_G(i)=\mathcal E-ri$. Graphiquement, c’est l’intersection des deux caract&#233;ristiques : le point de fonctionnement.</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/SousPage3Electro_Circuits.png" alt="Mod&#232;le d’un g&#233;n&#233;rateur r&#233;el : source id&#233;ale $\mathcal E$ et r&#233;sistance interne $r$ en s&#233;rie, d&#233;bitant dans une charge $R$." loading="lazy"><figcaption>Mod&#232;le d’un g&#233;n&#233;rateur r&#233;el : source id&#233;ale $\mathcal E$ et r&#233;sistance interne $r$ en s&#233;rie, d&#233;bitant dans une charge $R$.</figcaption></figure>
+<figure class="topic-figure"><img class="topic-image" src="../photos/SousPage3Electro_Circuits2.png" alt="Caract&#233;ristiques $u_R(i)$ et $u_G(i)$. Leur intersection impose la m&#234;me tension et le m&#234;me courant : c’est le point de fonctionnement." loading="lazy"><figcaption>Caract&#233;ristiques $u_R(i)$ et $u_G(i)$. Leur intersection impose la m&#234;me tension et le m&#234;me courant : c’est le point de fonctionnement.</figcaption></figure>
 <h4>4.3 Le condensateur</h4>
 <p>Un condensateur est form&#233; de deux armatures conductrices s&#233;par&#233;es par un isolant. Lorsqu&#39;on applique une tension $u$, les armatures portent des charges oppos&#233;es $+q$ et $-q$, proportionnelles &#224; $u$ :</p>
 <div class="math-display">$$\boxed{q=Cu}$$</div>
@@ -116,7 +117,43 @@
 <td>court-circuit</td>
 </tr>
 </tbody></table></div>
-<p>La r&#233;sistance dissipe, le condensateur et la bobine stockent, l&#39;un dans le champ &#233;lectrique, l&#39;autre dans le champ magn&#233;tique. C&#39;est l&#39;&#233;change d&#39;&#233;nergie entre ces deux r&#233;servoirs qui produira les oscillations des circuits LC.</p></div>
+<p>La r&#233;sistance dissipe, le condensateur et la bobine stockent, l&#39;un dans le champ &#233;lectrique, l&#39;autre dans le champ magn&#233;tique. C&#39;est l&#39;&#233;change d&#39;&#233;nergie entre ces deux r&#233;servoirs qui produira les oscillations des circuits LC.</p>
+<hr>
+<h3>5. R&#233;gimes transitoires</h3>
+<p>Lorsqu&#39;on branche ou d&#233;branche un circuit, les tensions et courants ne prennent pas instantan&#233;ment leurs valeurs finales si le circuit contient un condensateur ou une bobine. Deux grandeurs ne peuvent pas sauter, sauf courant ou tension infinis : la tension aux bornes d&#39;un condensateur, car $i=C\,du/dt$, et le courant dans une bobine, car $u=L\,di/dt$. Ce sont elles qui fixent les conditions initiales.</p>
+<h4>5.1 Circuit RC : charge et d&#233;charge</h4>
+<p>Branchons en s&#233;rie un g&#233;n&#233;rateur id&#233;al $\mathcal E$, une r&#233;sistance $R$ et un condensateur $C$ initialement d&#233;charg&#233;. La loi des mailles donne, avec $u$ la tension du condensateur et $i=C\,du/dt$ :</p>
+<div class="math-display">$$\mathcal E=Ri+u,\qquad\text{soit}\qquad RC\frac{du}{dt}+u=\mathcal E.$$</div>
+<p>Le produit $\tau=RC$ a la dimension d&#39;un temps : c&#39;est la constante de temps du circuit. La solution, avec $u(0)=0$, est :</p>
+<div class="math-display">$$\boxed{u(t)=\mathcal E\left(1-e^{-t/\tau}\right)},\qquad i(t)=\frac{\mathcal E}{R}e^{-t/\tau}.$$</div>
+<p>Le condensateur se charge exponentiellement, le courant d&#233;cro&#238;t de m&#234;me. Apr&#232;s quelques $\tau$, le r&#233;gime continu est &#233;tabli : $u=\mathcal E$, $i=0$.</p>
+<p>En d&#233;charge dans $R$, sans g&#233;n&#233;rateur, on obtient sym&#233;triquement $u(t)=u_0e^{-t/\tau}$.</p>
+<p>Le bilan d&#39;&#233;nergie de la charge r&#233;serve une surprise. Le g&#233;n&#233;rateur fournit $\int\mathcal E i\,dt=\mathcal E\Delta q=C\mathcal E^2$. Le condensateur ne stocke que $\tfrac12C\mathcal E^2$. L&#39;autre moiti&#233; est dissip&#233;e par effet Joule, quelle que soit la valeur de $R$ : diminuer $R$ augmente le courant mais raccourcit la charge d&#39;autant. Si $R$ tend vers z&#233;ro, ce sont l&#39;inductance des fils et le rayonnement, n&#233;glig&#233;s dans l&#39;ARQS, qui limitent le courant.</p>
+<h4>5.2 Circuit RL : &#233;tablissement du courant</h4>
+<p>Branchons maintenant $\mathcal E$, $R$ et une bobine $L$ en s&#233;rie. La loi des mailles donne :</p>
+<div class="math-display">$$\mathcal E=Ri+L\frac{di}{dt},\qquad\text{soit}\qquad \frac{L}{R}\frac{di}{dt}+i=\frac{\mathcal E}{R}.$$</div>
+<p>La constante de temps est $\tau=L/R$. Si le courant initial est nul :</p>
+<div class="math-display">$$\boxed{i(t)=\frac{\mathcal E}{R}\left(1-e^{-t/\tau}\right)},\qquad u_L(t)=\mathcal E e^{-t/\tau}.$$</div>
+<p>Le courant s&#39;&#233;tablit exponentiellement, frein&#233; par la force &#233;lectromotrice induite dans la bobine. C&#39;est aussi pour cela qu&#39;ouvrir brutalement un circuit inductif produit une surtension : la bobine impose la continuit&#233; de son courant, $u_L=L\,di/dt$ devient tr&#232;s grande si l&#39;on force $i$ &#224; s&#39;annuler vite. C&#39;est l&#39;&#233;tincelle des interrupteurs, et le principe de la bobine d&#39;allumage.</p>
+<h4>5.3 Circuit LC : oscillations libres</h4>
+<p>Retirons la r&#233;sistance et le g&#233;n&#233;rateur : un condensateur charg&#233;, branch&#233; sur une bobine. Notons $q$ la charge de l&#39;armature rep&#233;r&#233;e et $i=dq/dt$ le courant qui y entre. La loi des mailles donne :</p>
+<div class="math-display">$$L\frac{di}{dt}+\frac{q}{C}=0,\qquad\text{soit}\qquad \boxed{\frac{d^2q}{dt^2}+\omega_0^2q=0},\qquad \omega_0=\frac{1}{\sqrt{LC}}.$$</div>
+<p>C&#39;est l&#39;&#233;quation de l&#39;oscillateur harmonique. Si $q(0)=q_0$ et $i(0)=0$ :</p>
+<div class="math-display">$$q(t)=q_0\cos(\omega_0t),\qquad i(t)=-q_0\omega_0\sin(\omega_0t).$$</div>
+<p>L&#39;&#233;nergie oscille entre les deux r&#233;servoirs, $U=q^2/(2C)+Li^2/2$ restant constante : champ &#233;lectrique du condensateur quand $q$ est maximal, champ magn&#233;tique de la bobine quand $i$ est maximal, un quart de p&#233;riode plus tard. C&#39;est l&#39;analogue &#233;lectrique du pendule, et le principe des circuits accord&#233;s des radios.</p>
+<h4>5.4 Circuit RLC s&#233;rie : oscillations amorties</h4>
+<p>Avec les trois dip&#244;les en s&#233;rie, la loi des mailles donne, hors g&#233;n&#233;rateur :</p>
+<p>$$L\frac{d^2q}{dt^2}+R\frac{dq}{dt}+\frac{q}{C}=0, \qquad\text{soit}\qquad \frac{d^2q}{dt^2}+2\delta\frac{dq}{dt}+\omega_0^2q=0,$$</p>
+<p>avec $\omega_0=1/\sqrt{LC}$ et $\delta=R/(2L)$. On retrouve l&#39;oscillateur amorti de la page mati&#232;re, avec $2\delta=R/L$ dans le r&#244;le du coefficient $\gamma$ de Lorentz. L&#39;&#233;nergie d&#233;cro&#238;t selon $dU/dt=-Ri^2$ : la r&#233;sistance pr&#233;l&#232;ve &#224; chaque instant la puissance Joule.</p>
+<p>Trois r&#233;gimes selon l&#39;amortissement :</p>
+<ul>
+<li>$\delta&lt;\omega_0$ : r&#233;gime pseudo-p&#233;riodique, oscillations de pulsation $\sqrt{\omega_0^2-\delta^2}$ dont l&#39;amplitude d&#233;cro&#238;t en $e^{-\delta t}$ ;</li>
+<li>$\delta=\omega_0$ : r&#233;gime critique, retour &#224; l&#39;&#233;quilibre le plus rapide sans oscillation ;</li>
+<li>$\delta&gt;\omega_0$ : r&#233;gime ap&#233;riodique, retour lent sans oscillation.</li>
+</ul>
+<p>On mesure la faiblesse de l&#39;amortissement par le facteur de qualit&#233; :</p>
+<div class="math-display">$$\boxed{Q=\frac{\omega_0}{2\delta}=\frac{1}{R}\sqrt{\frac{L}{C}}}$$</div>
+<p>Plus $Q$ est grand, plus les oscillations persistent, et plus la r&#233;sonance du r&#233;gime sinuso&#239;dal forc&#233;, section suivante, sera aigu&#235;.</p></div>
         <p><a href="electromagnetisme.html">← Retour à &#201;lectromagn&#233;tisme</a></p>
       </section>
     </main>

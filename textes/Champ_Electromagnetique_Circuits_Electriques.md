@@ -83,8 +83,10 @@ $$\boxed{u=\mathcal E-r\,i_g}$$
 À vide, $i_g=0$ et $u=\mathcal E$. En court-circuit, $u=0$ et $i_g=\mathcal E/r$, en général destructeur. La puissance convertie est $\mathcal E i_g$, dont $r i_g^2$ est perdue par effet Joule interne et $u i_g$ effectivement fournie au circuit.
 
 Le générateur de tension idéal est la limite $r=0$ : il impose $u=\mathcal E$ quel que soit le courant. Symétriquement, un générateur de courant idéal impose $i$ quelle que soit la tension.
-![générateur idéal et générateur réel](../photos/SousPage3Electro_Circuits.png)
-![caracteristiques courant-tension UR(i) et uG(i)](../photos/SousPage3Electro_Circuits2.png)
+
+Branchons ce générateur sur une résistance $R$. Le courant $i$ qui sort du générateur entre dans $R$, et la tension $u$ est commune aux deux dipôles. Elle doit donc vérifier à la fois $u_R(i)=Ri$ et $u_G(i)=\mathcal E-ri$. Graphiquement, c’est l’intersection des deux caractéristiques : le point de fonctionnement.
+![Modèle d’un générateur réel : source idéale $\mathcal E$ et résistance interne $r$ en série, débitant dans une charge $R$.](../photos/SousPage3Electro_Circuits.png)
+![Caractéristiques $u_R(i)$ et $u_G(i)$. Leur intersection impose la même tension et le même courant : c’est le point de fonctionnement.](../photos/SousPage3Electro_Circuits2.png)
 
 ### 4.3 Le condensateur
 
@@ -139,3 +141,71 @@ Elle est localisée dans le champ magnétique de la bobine.
 | Bobine | $u=L\,di/dt$ | stockée : $\tfrac12Li^2$ | court-circuit |
 
 La résistance dissipe, le condensateur et la bobine stockent, l'un dans le champ électrique, l'autre dans le champ magnétique. C'est l'échange d'énergie entre ces deux réservoirs qui produira les oscillations des circuits LC.
+
+---
+
+## 5. Régimes transitoires
+
+Lorsqu'on branche ou débranche un circuit, les tensions et courants ne prennent pas instantanément leurs valeurs finales si le circuit contient un condensateur ou une bobine. Deux grandeurs ne peuvent pas sauter, sauf courant ou tension infinis : la tension aux bornes d'un condensateur, car $i=C\,du/dt$, et le courant dans une bobine, car $u=L\,di/dt$. Ce sont elles qui fixent les conditions initiales.
+
+### 5.1 Circuit RC : charge et décharge
+
+Branchons en série un générateur idéal $\mathcal E$, une résistance $R$ et un condensateur $C$ initialement déchargé. La loi des mailles donne, avec $u$ la tension du condensateur et $i=C\,du/dt$ :
+
+$$\mathcal E=Ri+u,\qquad\text{soit}\qquad RC\frac{du}{dt}+u=\mathcal E.$$
+
+Le produit $\tau=RC$ a la dimension d'un temps : c'est la constante de temps du circuit. La solution, avec $u(0)=0$, est :
+
+$$\boxed{u(t)=\mathcal E\left(1-e^{-t/\tau}\right)},\qquad i(t)=\frac{\mathcal E}{R}e^{-t/\tau}.$$
+
+Le condensateur se charge exponentiellement, le courant décroît de même. Après quelques $\tau$, le régime continu est établi : $u=\mathcal E$, $i=0$.
+
+En décharge dans $R$, sans générateur, on obtient symétriquement $u(t)=u_0e^{-t/\tau}$.
+
+Le bilan d'énergie de la charge réserve une surprise. Le générateur fournit $\int\mathcal E i\,dt=\mathcal E\Delta q=C\mathcal E^2$. Le condensateur ne stocke que $\tfrac12C\mathcal E^2$. L'autre moitié est dissipée par effet Joule, quelle que soit la valeur de $R$ : diminuer $R$ augmente le courant mais raccourcit la charge d'autant. Si $R$ tend vers zéro, ce sont l'inductance des fils et le rayonnement, négligés dans l'ARQS, qui limitent le courant.
+
+### 5.2 Circuit RL : établissement du courant
+
+Branchons maintenant $\mathcal E$, $R$ et une bobine $L$ en série. La loi des mailles donne :
+
+$$\mathcal E=Ri+L\frac{di}{dt},\qquad\text{soit}\qquad \frac{L}{R}\frac{di}{dt}+i=\frac{\mathcal E}{R}.$$
+
+La constante de temps est $\tau=L/R$. Si le courant initial est nul :
+
+$$\boxed{i(t)=\frac{\mathcal E}{R}\left(1-e^{-t/\tau}\right)},\qquad u_L(t)=\mathcal E e^{-t/\tau}.$$
+
+Le courant s'établit exponentiellement, freiné par la force électromotrice induite dans la bobine. C'est aussi pour cela qu'ouvrir brutalement un circuit inductif produit une surtension : la bobine impose la continuité de son courant, $u_L=L\,di/dt$ devient très grande si l'on force $i$ à s'annuler vite. C'est l'étincelle des interrupteurs, et le principe de la bobine d'allumage.
+
+### 5.3 Circuit LC : oscillations libres
+
+Retirons la résistance et le générateur : un condensateur chargé, branché sur une bobine. Notons $q$ la charge de l'armature repérée et $i=dq/dt$ le courant qui y entre. La loi des mailles donne :
+
+$$L\frac{di}{dt}+\frac{q}{C}=0,\qquad\text{soit}\qquad \boxed{\frac{d^2q}{dt^2}+\omega_0^2q=0},\qquad \omega_0=\frac{1}{\sqrt{LC}}.$$
+
+C'est l'équation de l'oscillateur harmonique. Si $q(0)=q_0$ et $i(0)=0$ :
+
+$$q(t)=q_0\cos(\omega_0t),\qquad i(t)=-q_0\omega_0\sin(\omega_0t).$$
+
+L'énergie oscille entre les deux réservoirs, $U=q^2/(2C)+Li^2/2$ restant constante : champ électrique du condensateur quand $q$ est maximal, champ magnétique de la bobine quand $i$ est maximal, un quart de période plus tard. C'est l'analogue électrique du pendule, et le principe des circuits accordés des radios.
+
+### 5.4 Circuit RLC série : oscillations amorties
+
+Avec les trois dipôles en série, la loi des mailles donne, hors générateur :
+
+$$L\frac{d^2q}{dt^2}+R\frac{dq}{dt}+\frac{q}{C}=0,
+\qquad\text{soit}\qquad
+\frac{d^2q}{dt^2}+2\delta\frac{dq}{dt}+\omega_0^2q=0,$$
+
+avec $\omega_0=1/\sqrt{LC}$ et $\delta=R/(2L)$. On retrouve l'oscillateur amorti de la page matière, avec $2\delta=R/L$ dans le rôle du coefficient $\gamma$ de Lorentz. L'énergie décroît selon $dU/dt=-Ri^2$ : la résistance prélève à chaque instant la puissance Joule.
+
+Trois régimes selon l'amortissement :
+
+- $\delta<\omega_0$ : régime pseudo-périodique, oscillations de pulsation $\sqrt{\omega_0^2-\delta^2}$ dont l'amplitude décroît en $e^{-\delta t}$ ;
+- $\delta=\omega_0$ : régime critique, retour à l'équilibre le plus rapide sans oscillation ;
+- $\delta>\omega_0$ : régime apériodique, retour lent sans oscillation.
+
+On mesure la faiblesse de l'amortissement par le facteur de qualité :
+
+$$\boxed{Q=\frac{\omega_0}{2\delta}=\frac{1}{R}\sqrt{\frac{L}{C}}}$$
+
+Plus $Q$ est grand, plus les oscillations persistent, et plus la résonance du régime sinusoïdal forcé, section suivante, sera aiguë.
