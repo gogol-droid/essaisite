@@ -83,6 +83,8 @@ $$\boxed{u=\mathcal E-r\,i_g}$$
 À vide, $i_g=0$ et $u=\mathcal E$. En court-circuit, $u=0$ et $i_g=\mathcal E/r$, en général destructeur. La puissance convertie est $\mathcal E i_g$, dont $r i_g^2$ est perdue par effet Joule interne et $u i_g$ effectivement fournie au circuit.
 
 Le générateur de tension idéal est la limite $r=0$ : il impose $u=\mathcal E$ quel que soit le courant. Symétriquement, un générateur de courant idéal impose $i$ quelle que soit la tension.
+![générateur idéal et générateur réel](../photos/SousPage3Electro_Circuits.png)
+
 
 ### 4.3 Le condensateur
 
