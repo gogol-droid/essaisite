@@ -121,15 +121,13 @@ Le rayonnement est nul dans la direction de l'accélération et maximal dans le 
 $$S=\varepsilon_0 c E_{\mathrm{rad}}^2
 =\frac{q^2a^2}{16\pi^2\varepsilon_0 c^3 r^2}\sin^2\theta.$$
 
-![puissance moyenne par unité d'angle solide en $\sin^2\theta$.](../photos/ShemaSousPageElectro1Dipole.png)
-
 La puissance rayonnée par unité d'angle solide est $dP/d\Omega=r^2S$ : elle varie en $\sin^2\theta$. En intégrant sur toutes les directions, avec $\int\sin^2\theta\,d\Omega=8\pi/3$, on obtient la puissance totale rayonnée, formule de Larmor :
 
 $$\boxed{P=\frac{q^2a^2}{6\pi\varepsilon_0 c^3}}$$
 
 Elle est évaluée avec l'accélération au temps retardé : l'énergie qui traverse une sphère lointaine à l'instant $t$ a été émise plus tôt, lorsque la charge accélérait.
 
-### 5.2 Du couple de charges au dipôle oscillant
+### 5.2 D'un système neutre au dipôle oscillant
 
 Considérons maintenant un système de charges globalement neutre, de taille très petite devant la longueur d'onde rayonnée, observé de très loin. Son moment dipolaire électrique est :
 
@@ -172,6 +170,8 @@ En moyennant sur une période, la puissance rayonnée par unité d'angle solide 
 $$\left\langle\frac{dP}{d\Omega}\right\rangle
 =\frac{\mu_0\omega^4p_0^2}{32\pi^2c}\sin^2\theta,$$
 
+![Représentation polaire de la puissance moyenne rayonnée par unité d’angle solide : pour chaque direction $\theta$, le rayon du tracé est proportionnel à $\langle dP/d\Omega\rangle\propto\sin^2\theta$. Il ne s’agit pas d’une carte spatiale du champ.](../photos/ShemaSousPageElectro1Dipole.png)
+
 et la puissance totale moyenne :
 
 $$\boxed{\langle P\rangle=\frac{\mu_0\omega^4p_0^2}{12\pi c}
@@ -193,6 +193,7 @@ Pour une transition optique, $\omega_0\sim3\times10^{15}\,\mathrm{rad\,s^{-1}}$,
 
 ## 6. La formule de Heaviside-Feynman
 
+Jusqu’ici, nous étions en régime non relativiste et en zone lointaine ; voici maintenant l’expression exacte pour une charge ponctuelle en mouvement quelconque.
 La formule de Heaviside-Feynman est une expression particulièrement élégante du champ électrique créé par une charge ponctuelle en mouvement quelconque. Elle permet de réunir dans une même formule le champ de type Coulomb, les effets liés à l'évolution du mouvement et le rayonnement.
 
 On choisit ici $\vec e_{r'}$ orienté de la charge vers l'observateur. Toutes les grandeurs sont évaluées au temps retardé $t_r$, défini implicitement par :
@@ -246,6 +247,8 @@ avec la convention de direction adoptée ici.
 - La charge électrique est conservée : cette conservation est exprimée par l'équation de continuité.
 - Une charge en mouvement uniforme possède un champ anisotrope, mais ne rayonne pas.
 - Une charge accélérée peut émettre un rayonnement électromagnétique.
+- La puissance rayonnée par une charge accélérée est donnée par la formule de Larmor, en $q^2a^2$.
+- Un système neutre rayonne d’abord comme un dipôle oscillant : diagramme en $\sin^2\theta$, puissance moyenne en $\omega^4p_0^2$
 - Les champs se propagent à vitesse finie : les champs observés dépendent de l'état passé de la charge, au temps retardé.
 - La formule de Heaviside-Feynman rassemble ces phénomènes dans une expression unique du champ électrique d'une charge en mouvement quelconque.
 

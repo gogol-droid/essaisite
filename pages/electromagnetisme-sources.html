@@ -86,11 +86,10 @@
 <div class="math-display">$$E_{\mathrm{rad}}=\frac{q\,a\sin\theta}{4\pi\varepsilon_0 c^2 r}.$$</div>
 <p>Le rayonnement est nul dans la direction de l&#39;acc&#233;l&#233;ration et maximal dans le plan perpendiculaire. Le vecteur de Poynting $\vec S=\vec E\times\vec B/\mu_0$, avec $B_{\mathrm{rad}}=E_{\mathrm{rad}}/c$, donne le flux d&#39;&#233;nergie transport&#233; :</p>
 <p>$$S=\varepsilon_0 c E_{\mathrm{rad}}^2 =\frac{q^2a^2}{16\pi^2\varepsilon_0 c^3 r^2}\sin^2\theta.$$</p>
-<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro1Dipole.png" alt="puissance moyenne par unit&#233; d&#39;angle solide en $\sin^2\theta$." loading="lazy"><figcaption>puissance moyenne par unit&#233; d&#39;angle solide en $\sin^2\theta$.</figcaption></figure>
 <p>La puissance rayonn&#233;e par unit&#233; d&#39;angle solide est $dP/d\Omega=r^2S$ : elle varie en $\sin^2\theta$. En int&#233;grant sur toutes les directions, avec $\int\sin^2\theta\,d\Omega=8\pi/3$, on obtient la puissance totale rayonn&#233;e, formule de Larmor :</p>
 <div class="math-display">$$\boxed{P=\frac{q^2a^2}{6\pi\varepsilon_0 c^3}}$$</div>
 <p>Elle est &#233;valu&#233;e avec l&#39;acc&#233;l&#233;ration au temps retard&#233; : l&#39;&#233;nergie qui traverse une sph&#232;re lointaine &#224; l&#39;instant $t$ a &#233;t&#233; &#233;mise plus t&#244;t, lorsque la charge acc&#233;l&#233;rait.</p>
-<h4>5.2 Du couple de charges au dip&#244;le oscillant</h4>
+<h4>5.2 D&#39;un syst&#232;me neutre au dip&#244;le oscillant</h4>
 <p>Consid&#233;rons maintenant un syst&#232;me de charges globalement neutre, de taille tr&#232;s petite devant la longueur d&#39;onde rayonn&#233;e, observ&#233; de tr&#232;s loin. Son moment dipolaire &#233;lectrique est :</p>
 <div class="math-display">$$\vec p=\sum_i q_i\vec r_i.$$</div>
 <p>La neutralit&#233; rend cette d&#233;finition ind&#233;pendante du choix de l&#39;origine. &#192; grande distance, toutes les charges sont vues dans pratiquement la m&#234;me direction $\vec e_r$, avec pratiquement le m&#234;me retard. Le champ radiatif total est donc la somme des champs de chaque charge :</p>
@@ -107,6 +106,7 @@
 <p>Le champ &#233;lectrique est polaris&#233; dans le plan d&#233;fini par $\vec p$ et la direction d&#39;observation, perpendiculairement &#224; cette direction. Il n&#39;y a aucun rayonnement le long de l&#39;axe du dip&#244;le, et le rayonnement est maximal dans le plan &#233;quatorial.</p>
 <p>En moyennant sur une p&#233;riode, la puissance rayonn&#233;e par unit&#233; d&#39;angle solide vaut :</p>
 <p>$$\left\langle\frac{dP}{d\Omega}\right\rangle =\frac{\mu_0\omega^4p_0^2}{32\pi^2c}\sin^2\theta,$$</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro1Dipole.png" alt="Repr&#233;sentation polaire de la puissance moyenne rayonn&#233;e par unit&#233; d’angle solide : pour chaque direction $\theta$, le rayon du trac&#233; est proportionnel &#224; $\langle dP/d\Omega\rangle\propto\sin^2\theta$. Il ne s’agit pas d’une carte spatiale du champ." loading="lazy"><figcaption>Repr&#233;sentation polaire de la puissance moyenne rayonn&#233;e par unit&#233; d’angle solide : pour chaque direction $\theta$, le rayon du trac&#233; est proportionnel &#224; $\langle dP/d\Omega\rangle\propto\sin^2\theta$. Il ne s’agit pas d’une carte spatiale du champ.</figcaption></figure>
 <p>et la puissance totale moyenne :</p>
 <p>$$\boxed{\langle P\rangle=\frac{\mu_0\omega^4p_0^2}{12\pi c} =\frac{p_0^2\omega^4}{12\pi\varepsilon_0 c^3}}$$</p>
 <p>La d&#233;pendance en $\omega^4$ est essentielle. &#192; amplitude de dip&#244;le donn&#233;e, doubler la fr&#233;quence multiplie la puissance rayonn&#233;e par seize. C&#39;est aussi l&#39;origine de la diffusion Rayleigh : le dip&#244;le induit dans une mol&#233;cule par la lumi&#232;re incidente diffuse d&#39;autant plus que la fr&#233;quence est &#233;lev&#233;e, ce qui favorise le bleu dans le ciel.</p>
@@ -117,7 +117,7 @@
 <p>Pour une transition optique, $\omega_0\sim3\times10^{15}\,\mathrm{rad\,s^{-1}}$, on obtient $\gamma_{\mathrm{rad}}\sim5\times10^{7}\,\mathrm{s^{-1}}$, soit une dur&#233;e de vie de l&#39;ordre de $20\,\mathrm{ns}$. M&#234;me isol&#233;, un atome excit&#233; perd donc son &#233;nergie en rayonnant : l&#39;amortissement de l&#39;oscillateur de Lorentz n&#39;est pas seulement un param&#232;tre ajustable, il a au minimum cette origine radiative. Les collisions et le couplage au r&#233;seau ne font que s&#39;y ajouter.</p>
 <hr>
 <h3>6. La formule de Heaviside-Feynman</h3>
-<p>La formule de Heaviside-Feynman est une expression particuli&#232;rement &#233;l&#233;gante du champ &#233;lectrique cr&#233;&#233; par une charge ponctuelle en mouvement quelconque. Elle permet de r&#233;unir dans une m&#234;me formule le champ de type Coulomb, les effets li&#233;s &#224; l&#39;&#233;volution du mouvement et le rayonnement.</p>
+<p>Jusqu’ici, nous &#233;tions en r&#233;gime non relativiste et en zone lointaine ; voici maintenant l’expression exacte pour une charge ponctuelle en mouvement quelconque. La formule de Heaviside-Feynman est une expression particuli&#232;rement &#233;l&#233;gante du champ &#233;lectrique cr&#233;&#233; par une charge ponctuelle en mouvement quelconque. Elle permet de r&#233;unir dans une m&#234;me formule le champ de type Coulomb, les effets li&#233;s &#224; l&#39;&#233;volution du mouvement et le rayonnement.</p>
 <p>On choisit ici $\vec e_{r'}$ orient&#233; de la charge vers l&#39;observateur. Toutes les grandeurs sont &#233;valu&#233;es au temps retard&#233; $t_r$, d&#233;fini implicitement par :</p>
 <div class="math-display">$$\boxed{t_r=t-\frac{r'(t_r)}{c}}$$</div>
 <p>La formule s&#39;&#233;crit :</p>
@@ -147,6 +147,8 @@
 <li>La charge &#233;lectrique est conserv&#233;e : cette conservation est exprim&#233;e par l&#39;&#233;quation de continuit&#233;.</li>
 <li>Une charge en mouvement uniforme poss&#232;de un champ anisotrope, mais ne rayonne pas.</li>
 <li>Une charge acc&#233;l&#233;r&#233;e peut &#233;mettre un rayonnement &#233;lectromagn&#233;tique.</li>
+<li>La puissance rayonn&#233;e par une charge acc&#233;l&#233;r&#233;e est donn&#233;e par la formule de Larmor, en $q^2a^2$.</li>
+<li>Un syst&#232;me neutre rayonne d’abord comme un dip&#244;le oscillant : diagramme en $\sin^2\theta$, puissance moyenne en $\omega^4p_0^2$</li>
 <li>Les champs se propagent &#224; vitesse finie : les champs observ&#233;s d&#233;pendent de l&#39;&#233;tat pass&#233; de la charge, au temps retard&#233;.</li>
 <li>La formule de Heaviside-Feynman rassemble ces ph&#233;nom&#232;nes dans une expression unique du champ &#233;lectrique d&#39;une charge en mouvement quelconque.</li>
 </ul>
