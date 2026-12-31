@@ -81,6 +81,40 @@
 <p>Le champ magn&#233;tique radiatif est alors :</p>
 <div class="math-display">$$\boxed{\vec B_{\mathrm{rad}}=\frac{1}{c}\vec e_r\times\vec E_{\mathrm{rad}}}$$</div>
 <figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro15.png" alt="Rayonnement &#233;lectromagn&#233;tique produit par une charge acc&#233;l&#233;r&#233;e." loading="lazy"><figcaption>Rayonnement &#233;lectromagn&#233;tique produit par une charge acc&#233;l&#233;r&#233;e.</figcaption></figure>
+<h4>5.1 Puissance rayonn&#233;e : la formule de Larmor</h4>
+<p>Reprenons le champ radiatif lointain d&#39;une charge non relativiste. Le produit $\vec e_r\times(\vec e_r\times\vec a)$ est l&#39;oppos&#233; de la composante de $\vec a$ perpendiculaire &#224; la direction d&#39;observation. Si $\theta$ est l&#39;angle entre $\vec a$ et $\vec e_r$, l&#39;amplitude du champ est donc :</p>
+<div class="math-display">$$E_{\mathrm{rad}}=\frac{q\,a\sin\theta}{4\pi\varepsilon_0 c^2 r}.$$</div>
+<p>Le rayonnement est nul dans la direction de l&#39;acc&#233;l&#233;ration et maximal dans le plan perpendiculaire. Le vecteur de Poynting $\vec S=\vec E\times\vec B/\mu_0$, avec $B_{\mathrm{rad}}=E_{\mathrm{rad}}/c$, donne le flux d&#39;&#233;nergie transport&#233; :</p>
+<p>$$S=\varepsilon_0 c E_{\mathrm{rad}}^2 =\frac{q^2a^2}{16\pi^2\varepsilon_0 c^3 r^2}\sin^2\theta.$$</p>
+<figure class="topic-figure"><img class="topic-image" src="../photos/ShemaSousPageElectro1Dipole.png" alt="puissance moyenne par unit&#233; d&#39;angle solide en $\sin^2\theta$." loading="lazy"><figcaption>puissance moyenne par unit&#233; d&#39;angle solide en $\sin^2\theta$.</figcaption></figure>
+<p>La puissance rayonn&#233;e par unit&#233; d&#39;angle solide est $dP/d\Omega=r^2S$ : elle varie en $\sin^2\theta$. En int&#233;grant sur toutes les directions, avec $\int\sin^2\theta\,d\Omega=8\pi/3$, on obtient la puissance totale rayonn&#233;e, formule de Larmor :</p>
+<div class="math-display">$$\boxed{P=\frac{q^2a^2}{6\pi\varepsilon_0 c^3}}$$</div>
+<p>Elle est &#233;valu&#233;e avec l&#39;acc&#233;l&#233;ration au temps retard&#233; : l&#39;&#233;nergie qui traverse une sph&#232;re lointaine &#224; l&#39;instant $t$ a &#233;t&#233; &#233;mise plus t&#244;t, lorsque la charge acc&#233;l&#233;rait.</p>
+<h4>5.2 Du couple de charges au dip&#244;le oscillant</h4>
+<p>Consid&#233;rons maintenant un syst&#232;me de charges globalement neutre, de taille tr&#232;s petite devant la longueur d&#39;onde rayonn&#233;e, observ&#233; de tr&#232;s loin. Son moment dipolaire &#233;lectrique est :</p>
+<div class="math-display">$$\vec p=\sum_i q_i\vec r_i.$$</div>
+<p>La neutralit&#233; rend cette d&#233;finition ind&#233;pendante du choix de l&#39;origine. &#192; grande distance, toutes les charges sont vues dans pratiquement la m&#234;me direction $\vec e_r$, avec pratiquement le m&#234;me retard. Le champ radiatif total est donc la somme des champs de chaque charge :</p>
+<p>$$\vec E_{\mathrm{rad}} =\frac{1}{4\pi\varepsilon_0 c^2 r} \left[\vec e_r\times\left(\vec e_r\times\sum_i q_i\vec a_i\right)\right]_{\mathrm{ret}}.$$</p>
+<p>Or $\sum_i q_i\vec a_i$ est la d&#233;riv&#233;e seconde de $\vec p$. D&#39;o&#249; le champ du dip&#244;le oscillant :</p>
+<p>$$\boxed{\vec E_{\mathrm{rad}} =\frac{1}{4\pi\varepsilon_0 c^2 r} \left[\vec e_r\times\left(\vec e_r\times\ddot{\vec p}\right)\right]_{\mathrm{ret}}}, \qquad \vec B_{\mathrm{rad}}=\frac{1}{c}\vec e_r\times\vec E_{\mathrm{rad}}.$$</p>
+<p>C&#39;est le premier terme du rayonnement d&#39;un syst&#232;me neutre : la charge totale, constante, ne peut pas osciller, et c&#39;est donc $\vec p$ qui varie en premier. Un dip&#244;le statique ne rayonne pas, puisque $\ddot{\vec p}=\vec 0$. Les contributions suivantes, dip&#244;le magn&#233;tique et quadrup&#244;le &#233;lectrique, sont r&#233;duites par un facteur de l&#39;ordre du rapport taille sur longueur d&#39;onde.</p>
+<p>Cette formule ne d&#233;crit que la zone lointaine. Pr&#232;s de la source, il existe aussi des champs en $1/r^2$ et $1/r^3$, semblables &#224; ceux d&#39;un dip&#244;le quasi statique, dont l&#39;&#233;nergie oscille sans partir &#224; l&#39;infini.</p>
+<h4>5.3 Dip&#244;le harmonique : diagramme et puissance</h4>
+<p>Le cas le plus simple est celui d&#39;un dip&#244;le oscillant sinuso&#239;dalement le long d&#39;un axe fixe :</p>
+<p>$$\vec p(t)=p_0\cos(\omega t)\,\vec e_z, \qquad \ddot{\vec p}=-\omega^2\vec p.$$</p>
+<p>L&#39;amplitude du champ lointain, &#224; l&#39;angle $\theta$ de l&#39;axe du dip&#244;le, est :</p>
+<div class="math-display">$$E_{\mathrm{rad}}=\frac{\mu_0\omega^2p_0}{4\pi r}\sin\theta.$$</div>
+<p>Le champ &#233;lectrique est polaris&#233; dans le plan d&#233;fini par $\vec p$ et la direction d&#39;observation, perpendiculairement &#224; cette direction. Il n&#39;y a aucun rayonnement le long de l&#39;axe du dip&#244;le, et le rayonnement est maximal dans le plan &#233;quatorial.</p>
+<p>En moyennant sur une p&#233;riode, la puissance rayonn&#233;e par unit&#233; d&#39;angle solide vaut :</p>
+<p>$$\left\langle\frac{dP}{d\Omega}\right\rangle =\frac{\mu_0\omega^4p_0^2}{32\pi^2c}\sin^2\theta,$$</p>
+<p>et la puissance totale moyenne :</p>
+<p>$$\boxed{\langle P\rangle=\frac{\mu_0\omega^4p_0^2}{12\pi c} =\frac{p_0^2\omega^4}{12\pi\varepsilon_0 c^3}}$$</p>
+<p>La d&#233;pendance en $\omega^4$ est essentielle. &#192; amplitude de dip&#244;le donn&#233;e, doubler la fr&#233;quence multiplie la puissance rayonn&#233;e par seize. C&#39;est aussi l&#39;origine de la diffusion Rayleigh : le dip&#244;le induit dans une mol&#233;cule par la lumi&#232;re incidente diffuse d&#39;autant plus que la fr&#233;quence est &#233;lev&#233;e, ce qui favorise le bleu dans le ciel.</p>
+<p>Une antenne dipolaire courte r&#233;alise le m&#234;me dispositif &#224; notre &#233;chelle : des charges oscillent dans un conducteur, le moment dipolaire de l&#39;ensemble varie, et l&#39;&#233;nergie part sous forme d&#39;onde.</p>
+<h4>5.4 Retour &#224; l&#39;oscillateur de Lorentz</h4>
+<p>Ce rayonnement explique une partie de l&#39;amortissement $\gamma$ rencontr&#233; dans la page mati&#232;re. Pour un &#233;lectron li&#233; oscillant d&#39;amplitude $x_0$ &#224; la pulsation $\omega_0$, le moment dipolaire a pour amplitude $p_0=ex_0$, et l&#39;&#233;nergie de l&#39;oscillateur vaut $U=\tfrac12 m\omega_0^2x_0^2$. Le rapport de la puissance rayonn&#233;e &#224; cette &#233;nergie donne un taux d&#39;amortissement radiatif :</p>
+<div class="math-display">$$\boxed{\gamma_{\mathrm{rad}}=\frac{e^2\omega_0^2}{6\pi\varepsilon_0 m c^3}}$$</div>
+<p>Pour une transition optique, $\omega_0\sim3\times10^{15}\,\mathrm{rad\,s^{-1}}$, on obtient $\gamma_{\mathrm{rad}}\sim5\times10^{7}\,\mathrm{s^{-1}}$, soit une dur&#233;e de vie de l&#39;ordre de $20\,\mathrm{ns}$. M&#234;me isol&#233;, un atome excit&#233; perd donc son &#233;nergie en rayonnant : l&#39;amortissement de l&#39;oscillateur de Lorentz n&#39;est pas seulement un param&#232;tre ajustable, il a au minimum cette origine radiative. Les collisions et le couplage au r&#233;seau ne font que s&#39;y ajouter.</p>
 <hr>
 <h3>6. La formule de Heaviside-Feynman</h3>
 <p>La formule de Heaviside-Feynman est une expression particuli&#232;rement &#233;l&#233;gante du champ &#233;lectrique cr&#233;&#233; par une charge ponctuelle en mouvement quelconque. Elle permet de r&#233;unir dans une m&#234;me formule le champ de type Coulomb, les effets li&#233;s &#224; l&#39;&#233;volution du mouvement et le rayonnement.</p>
