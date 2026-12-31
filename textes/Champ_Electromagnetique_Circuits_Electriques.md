@@ -85,7 +85,6 @@ $$\boxed{u=\mathcal E-r\,i_g}$$
 Le générateur de tension idéal est la limite $r=0$ : il impose $u=\mathcal E$ quel que soit le courant. Symétriquement, un générateur de courant idéal impose $i$ quelle que soit la tension.
 ![générateur idéal et générateur réel](../photos/SousPage3Electro_Circuits.png)
 
-
 ### 4.3 Le condensateur
 
 Un condensateur est formé de deux armatures conductrices séparées par un isolant. Lorsqu'on applique une tension $u$, les armatures portent des charges opposées $+q$ et $-q$, proportionnelles à $u$ :
