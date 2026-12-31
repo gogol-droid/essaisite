@@ -1,18 +1,18 @@
 # Toute la Physique
 
-Les pages HTML sont générées depuis les fichiers Markdown de `textes` et la configuration de `build-pages.ps1`. Pour modifier un texte, éditez son fichier Markdown. Pour changer la légende de l'illustration principale, modifiez la propriété `Caption` de la page correspondante dans la liste `$pages` de `build-pages.ps1` ; cette valeur est conservée à chaque génération.
+Les pages HTML publiées sont générées depuis les fichiers Markdown de `textes` et la configuration de `build-pages.ps1`. Pour modifier un texte, éditez son fichier Markdown. Pour changer la légende de l'illustration principale, modifiez la propriété `Caption` de la page correspondante dans la liste `$pages` de `build-pages.ps1` ; cette valeur est conservée à chaque génération.
 
-La liste de l'accueil est construite à partir des fichiers HTML présents dans `pages`. Pour ajouter ou retirer une page, ajoutez ou supprimez son fichier HTML, puis régénérez `index.html` :
+Pour construire le site complet dans le répertoire `dist`, utilisez :
 
 ```powershell
-.\build-index.ps1
+.\build-site.ps1
 ```
 
-Le générateur récupère le titre de chaque page dans son premier élément `<h1>` et trie les pages par nom de fichier. Le lien « Ajouter un lien » a été retiré, car il ne modifiait que le stockage du navigateur et pas les fichiers du site.
+Le répertoire `dist` contient uniquement les fichiers destinés aux visiteurs : `index.html`, `styles.css`, `pages`, `photos` et `progjava`. Il peut être supprimé puis reconstruire sans risque ; GitHub Actions publie exclusivement `dist/`. Le générateur récupère le titre de chaque page dans son premier élément `<h1>` et trie les pages par nom de fichier.
 
 ## Ajouter une page
 
-Les fichiers HTML de `pages` sont générés : ne les modifiez pas à la main. Pour ajouter un chapitre, créez son Markdown, ajoutez si besoin son illustration, puis déclarez la page dans `$pages` de `build-pages.ps1`.
+Les fichiers HTML de `dist/pages` sont générés : ne les modifiez pas à la main. Pour ajouter un chapitre, créez son Markdown, ajoutez si besoin son illustration, puis déclarez la page dans `$pages` de `build-pages.ps1`.
 
 Exemple pour une page **Statodynamique** avec `textes/stato.md` et `photos/stato.png` :
 
@@ -24,11 +24,10 @@ Exemple pour une page **Statodynamique** avec `textes/stato.md` et `photos/stato
    @{ Page = "statodynamique.html"; Title = "Statodynamique"; Text = "stato.md"; Photo = "stato.png" }
    ```
 
-4. Générez les pages et l'accueil :
+4. Générez le site complet :
 
    ```powershell
-   .\build-pages.ps1
-   .\build-index.ps1
+   .\build-site.ps1
    ```
 
 Pour une sous-page, ajoutez `Parent`, `ParentTitle` et `Index = $false`. Exemple :
@@ -40,12 +39,12 @@ Pour une sous-page, ajoutez `Parent`, `ParentTitle` et `Index = $false`. Exemple
 ## Retirer une page
 
 1. Supprimez l'association correspondante dans la liste `$pages` de `build-pages.ps1`.
-2. Supprimez le fichier HTML dans `pages`, par exemple `pages/statodynamique.html`.
+2. La page générée disparaîtra du prochain build `dist/pages`.
 3. Supprimez éventuellement les fichiers devenus inutiles dans `textes` et `photos`.
 4. Régénérez l'index :
 
    ```powershell
-   .\build-index.ps1
+   .\build-site.ps1
    ```
 
 L'ancien lien disparaîtra alors de la page d'accueil. Les fichiers Markdown, images et programmes ne sont pas supprimés automatiquement.
@@ -53,7 +52,7 @@ L'ancien lien disparaîtra alors de la page d'accueil. Les fichiers Markdown, im
 Les textes peuvent être écrits dans les fichiers Markdown du dossier `textes`. Après une modification, générez les pages avec :
 
 ```powershell
-.\build-pages.ps1
+.\build-site.ps1
 ```
 
 Ce script ne surveille pas les fichiers et ne lance aucune mise à jour automatique. Il transforme les titres Markdown (de `#` à `#####`), les paragraphes, le gras, les listes non ordonnées introduites par `-` et les tableaux Markdown en HTML. Les titres sont décalés d'un niveau dans les pages pour réserver le `<h1>` au titre de la page : `#` devient `<h2>` et `####` devient `<h5>`.
@@ -76,21 +75,21 @@ La simulation de marche aléatoire utilise une copie locale et versionnée de Ch
 
 Associations actuelles :
 
-- `pages/mecanique-classique.html` : `photos/illustMecaClass.png` et `textes/MecaniqueClassique.md`
-- `pages/mecanique-classique-exemples-calculs.html` : `textes/MecaniqueClassique_Gravitation.md` (sous-page liée depuis la page de mécanique classique et exclue de la liste des domaines)
-- `pages/mecanique-classique-exemples-oscillateur.html` : `textes/MecaniqueClassique_Oscillateur.md` (sous-page liée depuis la page de mécanique classique et exclue de la liste des domaines)
-- `pages/thermodynamique-classique.html` : `photos/illustThermoClass.png` et `textes/Thermodynamique.md`
-- `pages/thermodynamique-classique-exemples-equilibre.html` : `textes/souspage1Thermo.md` (sous-page liée, exclue de la liste des domaines)
-- `pages/thermodynamique-classique-exemples-pression.html` : `textes/souspage2Thermo.md` (sous-page liée, exclue de la liste des domaines)
-- `pages/thermodynamique-statistique.html` : `photos/illustThermoStat.png` et `textes/ThermodynamiqueStatistique.md`
-- `pages/ThermoStatGazParfait.html` : `textes/ThermoStatGazParfait.md` (sous-page liée depuis la thermodynamique statistique)
-- `pages/ThermoStatCorpsNoir.html` : `textes/ThermoStatCorpsNoir.md` (sous-page liée depuis la thermodynamique statistique)
-- `pages/ThermoStatFermi.html` : `textes/ThermoStatFermi.md` (sous-page liée depuis la thermodynamique statistique)
-- `pages/mecanique-quantique.html` : `photos/illustMecaQ.png` et `textes/MecaniqueQuantique.md`
-- `pages/electromagnetisme.html` : `photos/illustElectromag.png` et `textes/Electromag.md`
-- `pages/electromagnetisme-sources.html`, `pages/electromagnetisme-matiere.html` et `pages/electromagnetisme-circuits-electriques.html` : sous-pages liées depuis l'électromagnétisme, exclues de la liste des domaines
-- `pages/relativite-restreinte.html` : `photos/illustRelatRest.png` et `textes/Relativite.md`
-- `pages/relativite-generale.html` : `photos/IllustRelatGen.png` et `textes/RelativiteGen.md`
-- `pages/optique.html` : `photos/illustOptic.png` et `textes/Optique.md`
-- `pages/physique-des-particules.html` : `photos/illustPhysParticule.png` et `textes/PhysParticule.md`
-- `pages/mecanique-des-fluides.html` : `photos/Mecafluide.png` et `textes/Mecafluide.md`
+- `dist/pages/mecanique-classique.html` : `photos/illustMecaClass.png` et `textes/MecaniqueClassique.md`
+- `dist/pages/mecanique-classique-exemples-calculs.html` : `textes/MecaniqueClassique_Gravitation.md` (sous-page liée depuis la page de mécanique classique et exclue de la liste des domaines)
+- `dist/pages/mecanique-classique-exemples-oscillateur.html` : `textes/MecaniqueClassique_Oscillateur.md` (sous-page liée depuis la page de mécanique classique et exclue de la liste des domaines)
+- `dist/pages/thermodynamique-classique.html` : `photos/illustThermoClass.png` et `textes/Thermodynamique.md`
+- `dist/pages/thermodynamique-classique-exemples-equilibre.html` : `textes/souspage1Thermo.md` (sous-page liée, exclue de la liste des domaines)
+- `dist/pages/thermodynamique-classique-exemples-pression.html` : `textes/souspage2Thermo.md` (sous-page liée, exclue de la liste des domaines)
+- `dist/pages/thermodynamique-statistique.html` : `photos/illustThermoStat.png` et `textes/ThermodynamiqueStatistique.md`
+- `dist/pages/ThermoStatGazParfait.html` : `textes/ThermoStatGazParfait.md` (sous-page liée depuis la thermodynamique statistique)
+- `dist/pages/ThermoStatCorpsNoir.html` : `textes/ThermoStatCorpsNoir.md` (sous-page liée depuis la thermodynamique statistique)
+- `dist/pages/ThermoStatFermi.html` : `textes/ThermoStatFermi.md` (sous-page liée depuis la thermodynamique statistique)
+- `dist/pages/mecanique-quantique.html` : `photos/illustMecaQ.png` et `textes/MecaniqueQuantique.md`
+- `dist/pages/electromagnetisme.html` : `photos/illustElectromag.png` et `textes/Electromag.md`
+- `dist/pages/electromagnetisme-sources.html`, `dist/pages/electromagnetisme-matiere.html` et `dist/pages/electromagnetisme-circuits-electriques.html` : sous-pages liées depuis l'électromagnétisme, exclues de la liste des domaines
+- `dist/pages/relativite-restreinte.html` : `photos/illustRelatRest.png` et `textes/Relativite.md`
+- `dist/pages/relativite-generale.html` : `photos/IllustRelatGen.png` et `textes/RelativiteGen.md`
+- `dist/pages/optique.html` : `photos/illustOptic.png` et `textes/Optique.md`
+- `dist/pages/physique-des-particules.html` : `photos/illustPhysParticule.png` et `textes/PhysParticule.md`
+- `dist/pages/mecanique-des-fluides.html` : `photos/Mecafluide.png` et `textes/Mecafluide.md`

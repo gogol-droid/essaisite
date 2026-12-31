@@ -1,6 +1,7 @@
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot
-$pagesPath = Join-Path $root "pages"
+$distPath = Join-Path $root "dist"
+$pagesPath = Join-Path $distPath "pages"
 $introPath = Join-Path $root "textes\intro.md"
 
 function Convert-Paragraph([string]$text) {
@@ -171,5 +172,5 @@ $links
   </body>
 </html>
 "@
-[IO.File]::WriteAllText((Join-Path $root "index.html"), $output, [Text.UTF8Encoding]::new($false))
-Write-Host "Index généré depuis les pages HTML présentes dans le dossier pages."
+[IO.File]::WriteAllText((Join-Path $distPath "index.html"), $output, [Text.UTF8Encoding]::new($false))
+Write-Host "Index généré dans dist/index.html depuis les pages HTML présentes dans dist/pages."

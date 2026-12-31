@@ -1,5 +1,10 @@
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot
+$distPath = Join-Path $root "dist"
+$distPagesPath = Join-Path $distPath "pages"
+if (-not (Test-Path -LiteralPath $distPagesPath -PathType Container)) {
+  New-Item -ItemType Directory -Path $distPagesPath -Force | Out-Null
+}
 
 $pages = @(
   @{ Page = "mecanique-classique-exemples-calculs.html"; Title = "Exemple de mouvement à force centrale"; Text = "MecaniqueClassique_Gravitation.md"; Parent = "mecanique-classique.html"; ParentTitle = "Mécanique classique"; Index = $false },
@@ -232,7 +237,7 @@ function Convert-Markdown([string]$content) {
 
 foreach ($entry in $pages) {
   $title = [System.Net.WebUtility]::HtmlEncode($entry.Title)
-  $pagePath = Join-Path $root "pages\$($entry.Page)"
+  $pagePath = Join-Path $distPagesPath $entry.Page
   $pageDirectory = Split-Path -Parent $pagePath
   if (-not (Test-Path -LiteralPath $pageDirectory -PathType Container)) {
     New-Item -ItemType Directory -Path $pageDirectory -Force | Out-Null
