@@ -1,4 +1,4 @@
-# Circuits électriques : des champs aux dipôles
+# Courants et tensions
 
 Dans les pages précédentes, nous avons décrit les champs $\vec E$ et $\vec B$ en chaque point de l'espace. Un circuit électrique demande une description plus simple : un courant dans chaque branche, une tension aux bornes de chaque composant. Il faut d'abord comprendre quand cette simplification est légitime.
 
@@ -57,3 +57,83 @@ $$\boxed{\sum_k s_k u_k=0}$$
 avec $s_k=+1$ si l'on traverse le composant en sens inverse de sa flèche de tension, $s_k=-1$ dans le sens de la flèche.
 
 Cette remarque est importante : la loi des mailles n'est pas une loi fondamentale supplémentaire. C'est la loi de Faraday, dans l'approximation où le flux magnétique variable est localisé dans les composants. Si un flux extérieur variable traverse la maille, il faut revenir à $\oint\vec E\cdot d\vec\ell=-d\Phi_B/dt$.
+
+---
+
+## 4. Les dipôles élémentaires
+
+Un dipôle est caractérisé par la relation entre sa tension $u$ et son courant $i$, en convention récepteur sauf mention contraire. Quatre modèles suffisent à décrire l'essentiel des circuits linéaires.
+
+### 4.1 La résistance
+
+Reprenons la loi d'Ohm locale de la page matière, $\vec j=\sigma\vec E$, dans un fil homogène de longueur $\ell$ et de section $S$. Le champ y est uniforme, $E=u/\ell$, et le courant $i=jS$. Donc :
+
+$$i=\sigma S\,\frac{u}{\ell},\qquad\text{soit}\qquad \boxed{u=Ri},\qquad \boxed{R=\frac{\ell}{\sigma S}=\rho_e\frac{\ell}{S}}$$
+
+où $\rho_e=1/\sigma$ est la résistivité. La puissance absorbée, $p_{\mathrm{abs}}=ui=Ri^2=u^2/R$, est toujours positive : elle est dissipée en chaleur, c'est l'effet Joule. La résistance ne stocke pas d'énergie, elle la convertit de façon irréversible. En pratique, $R$ dépend de la température, et certains composants, thermistances, diodes, ont une caractéristique $u(i)$ non linéaire.
+
+### 4.2 Le générateur
+
+Un générateur convertit une autre forme d'énergie, chimique dans une pile, mécanique dans un alternateur, en énergie électrique. Sa force électromotrice $\mathcal E$ est le travail fourni par unité de charge par les forces non électrostatiques, ou par l'induction dans le cas de l'alternateur.
+
+Pour un générateur réel, on modélise les pertes internes par une résistance $r$ en série. Si $i_g$ est le courant sortant de la borne $+$, convention générateur, la tension aux bornes vaut :
+
+$$\boxed{u=\mathcal E-r\,i_g}$$
+
+À vide, $i_g=0$ et $u=\mathcal E$. En court-circuit, $u=0$ et $i_g=\mathcal E/r$, en général destructeur. La puissance convertie est $\mathcal E i_g$, dont $r i_g^2$ est perdue par effet Joule interne et $u i_g$ effectivement fournie au circuit.
+
+Le générateur de tension idéal est la limite $r=0$ : il impose $u=\mathcal E$ quel que soit le courant. Symétriquement, un générateur de courant idéal impose $i$ quelle que soit la tension.
+
+### 4.3 Le condensateur
+
+Un condensateur est formé de deux armatures conductrices séparées par un isolant. Lorsqu'on applique une tension $u$, les armatures portent des charges opposées $+q$ et $-q$, proportionnelles à $u$ :
+
+$$\boxed{q=Cu}$$
+
+où $C$ est la capacité, en farads. Pour un condensateur plan d'aire $S$, d'épaisseur d'isolant $d$ et de permittivité $\varepsilon$, le champ entre armatures vaut $E=q/(\varepsilon S)$ et $u=Ed$, d'où :
+
+$$C=\frac{\varepsilon S}{d}.$$
+
+En convention récepteur, le courant entre par l'armature portant $+q$, donc :
+
+$$\boxed{i=\frac{dq}{dt}=C\frac{du}{dt}}$$
+
+Aucune charge ne traverse l'isolant : le courant dans les fils correspond à l'accumulation de charge sur les armatures, et la continuité du courant total est assurée entre armatures par le courant de déplacement de Maxwell. En régime continu établi, $du/dt=0$ : le condensateur se comporte comme un circuit ouvert.
+
+L'énergie stockée s'obtient en chargeant progressivement, $dU=u\,dq=q\,dq/C$ :
+
+$$\boxed{U=\frac{q^2}{2C}=\frac12 Cu^2}$$
+
+Elle est localisée dans le champ électrique entre les armatures.
+
+### 4.4 La bobine
+
+Une bobine est un enroulement de fil parcouru par un courant $i$, qui crée un flux magnétique à travers ses propres spires. Le flux totalisé, somme des flux à travers chaque spire, est proportionnel à $i$ :
+
+$$\Psi=Li,$$
+
+où $L$ est l'inductance, en henrys. Si $i$ varie, la loi de Faraday produit une force électromotrice induite $-\,d\Psi/dt$ qui s'oppose à la variation, loi de Lenz. Pour imposer la variation, le circuit doit fournir aux bornes, en convention récepteur :
+
+$$\boxed{u=L\frac{di}{dt}}$$
+
+En régime continu établi, $di/dt=0$ : la bobine idéale se comporte comme un court-circuit. Une bobine réelle possède en plus la résistance de son fil.
+
+Pour un solénoïde long de $N$ spires, de longueur $\ell$ et de section $S$, le champ intérieur vaut $B\simeq\mu_0(N/\ell)i$, le flux totalisé $\Psi\simeq NBS$, d'où :
+
+$$L\simeq\frac{\mu_0N^2S}{\ell}.$$
+
+Un noyau ferromagnétique multiplie approximativement $L$ par la perméabilité relative du matériau. L'énergie stockée, obtenue par $p_{\mathrm{abs}}=ui=Li\,di/dt$, est :
+
+$$\boxed{U=\frac12 Li^2}$$
+
+Elle est localisée dans le champ magnétique de la bobine.
+
+### 4.5 Récapitulatif
+
+| Dipôle | Relation en convention récepteur | Énergie | Régime continu établi |
+| --- | --- | --- | --- |
+| Résistance | $u=Ri$ | dissipée : $Ri^2$ | $u=Ri$ |
+| Condensateur | $i=C\,du/dt$ | stockée : $\tfrac12Cu^2$ | circuit ouvert |
+| Bobine | $u=L\,di/dt$ | stockée : $\tfrac12Li^2$ | court-circuit |
+
+La résistance dissipe, le condensateur et la bobine stockent, l'un dans le champ électrique, l'autre dans le champ magnétique. C'est l'échange d'énergie entre ces deux réservoirs qui produira les oscillations des circuits LC.
