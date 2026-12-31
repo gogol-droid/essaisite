@@ -44,6 +44,14 @@ Sous-page 2 — Le champ électromagnétique et la matière
 
 - Polarisation et magnétisation de la matière
 
+Sous-page 3 — Circuits électriques : des champs aux dipôles
+
+- Approximation des régimes quasi stationnaires
+
+- Courant, tension et puissance
+
+- Lois de Kirchhoff
+
 ## 1. Bref historique : comment Maxwell a-t-il eu cette idée ?
 
 ## 1.1 Avant Maxwell : deux phénomènes apparemment distincts
@@ -538,7 +546,7 @@ C'est une rupture avec l'idée naïve d'une action à distance instantanée.
 
 ## 8. Pour approfondir
 
-Les détails des sources et des interactions avec la matière sont développés dans deux sous-pages :
+Les détails des sources, des interactions avec la matière et des circuits électriques sont développés dans trois sous-pages :
 
 [Sous-page 1 — Les sources des champs électromagnétiques](electromagnetisme-sources.html)
 
@@ -547,3 +555,7 @@ Comment les charges électriques et leurs mouvements produisent-ils $\vec E$ et 
 [Sous-page 2 — Le champ électromagnétique et la matière](electromagnetisme-matiere.html)
 
 Comment les champs agissent-ils sur les charges et les matériaux ? Cette page traite de la force de Lorentz, de l'induction, des conducteurs, des diélectriques, de la polarisation et de la magnétisation.
+
+[Sous-page 3 — Circuits électriques : des champs aux dipôles](electromagnetisme-circuits-electriques.html)
+
+Quand peut-on remplacer les champs variables par des courants et des tensions ? Cette page présente l'approximation des régimes quasi stationnaires, la puissance des dipôles et les lois de Kirchhoff.

@@ -88,7 +88,7 @@ Associations actuelles :
 - `pages/ThermoStatFermi.html` : `textes/ThermoStatFermi.md` (sous-page liée depuis la thermodynamique statistique)
 - `pages/mecanique-quantique.html` : `photos/illustMecaQ.png` et `textes/MecaniqueQuantique.md`
 - `pages/electromagnetisme.html` : `photos/illustElectromag.png` et `textes/Electromag.md`
-- `pages/electromagnetisme-sources.html` et `pages/electromagnetisme-matiere.html` : sous-pages liées depuis l'électromagnétisme, exclues de la liste des domaines
+- `pages/electromagnetisme-sources.html`, `pages/electromagnetisme-matiere.html` et `pages/electromagnetisme-circuits-electriques.html` : sous-pages liées depuis l'électromagnétisme, exclues de la liste des domaines
 - `pages/relativite-restreinte.html` : `photos/illustRelatRest.png` et `textes/Relativite.md`
 - `pages/relativite-generale.html` : `photos/IllustRelatGen.png` et `textes/RelativiteGen.md`
 - `pages/optique.html` : `photos/illustOptic.png` et `textes/Optique.md`

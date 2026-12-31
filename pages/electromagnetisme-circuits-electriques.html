@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' https://cdn.jsdelivr.net; connect-src 'self'; base-uri 'none'">
+    <meta name="site-index" content="false">
+    <title>Circuits &#233;lectriques : des champs aux dip&#244;les — Toute la Physique</title>
+    <link rel="stylesheet" href="../styles.css">
+    <script>
+      window.MathJax = {
+        tex: { inlineMath: [['$','$'], ['\\(','\\)']], displayMath: [['$$','$$'], ['\\[','\\]']] },
+        svg: { fontCache: 'global' }
+      };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js"></script>
+  </head>
+  <body>
+    <main class="container">
+      <section class="panel topic-page">
+        <p class="eyebrow">Sous-page 3</p>
+        <h1>Circuits &#233;lectriques : des champs aux dip&#244;les</h1>
+        <nav class="topic-navigation" aria-label="Navigation de la page"><a href="electromagnetisme.html">← Retour à &#201;lectromagn&#233;tisme</a></nav>
+        
+        <div class="topic-content"><h2>Circuits &#233;lectriques : des champs aux dip&#244;les</h2>
+<p>Dans les pages pr&#233;c&#233;dentes, nous avons d&#233;crit les champs $\vec E$ et $\vec B$ en chaque point de l&#39;espace. Un circuit &#233;lectrique demande une description plus simple : un courant dans chaque branche, une tension aux bornes de chaque composant. Il faut d&#39;abord comprendre quand cette simplification est l&#233;gitime.</p>
+<h3>1. L&#39;approximation des r&#233;gimes quasi stationnaires</h3>
+<p>Les perturbations &#233;lectromagn&#233;tiques se propagent &#224; la vitesse $c$. Dans un circuit de taille $L$, le retard de propagation d&#39;un bout &#224; l&#39;autre est de l&#39;ordre de $L/c$. Si les courants et tensions varient sur un temps caract&#233;ristique $T$ beaucoup plus long,</p>
+<div class="math-display">$$\boxed{\frac{L}{c}\ll T}\qquad\text{ou, en régime sinusoïdal,}\qquad \boxed{L\ll\lambda=\frac{c}{f}},$$</div>
+<p>on peut n&#233;gliger ce retard : &#224; chaque instant, le circuit entier est d&#233;crit par les m&#234;mes valeurs de courants et de tensions, comme si les champs s&#39;ajustaient instantan&#233;ment. Le rayonnement est alors n&#233;gligeable. C&#39;est l&#39;approximation des r&#233;gimes quasi stationnaires, ARQS.</p>
+<p>Elle est excellente pour un circuit de $10\,\mathrm{cm}$ &#224; $50\,\mathrm{Hz}$, o&#249; $\lambda\simeq6000\,\mathrm{km}$. Elle cesse d&#39;&#234;tre valable lorsque la taille du dispositif devient comparable &#224; la longueur d&#39;onde : on entre dans le domaine des lignes de transmission et des antennes, comme le dip&#244;le oscillant de la page sources.</p>
+<h3>2. Courant, tension et puissance d&#39;un dip&#244;le</h3>
+<p>Un dip&#244;le est un composant reli&#233; au circuit par deux bornes. Le courant $i$ est la charge qui traverse une section du fil par unit&#233; de temps :</p>
+<div class="math-display">$$\boxed{i=\frac{dq}{dt}}$$</div>
+<p>Son sens de r&#233;f&#233;rence est choisi arbitrairement sur le sch&#233;ma : si le calcul donne $i&lt;0$, le courant r&#233;el circule en sens inverse. Dans un m&#233;tal, les &#233;lectrons se d&#233;placent en sens oppos&#233; au courant conventionnel.</p>
+<p>La tension entre deux bornes $A$ et $B$ est la diff&#233;rence de potentiel</p>
+<div class="math-display">$$\boxed{u_{AB}=V_A-V_B}.$$</div>
+<p>La fl&#232;che de tension pointe vers la borne $A$, celle dont le potentiel est compt&#233; positivement. En convention r&#233;cepteur, le courant entre par la borne rep&#233;r&#233;e par la pointe de la fl&#232;che de tension. La puissance &#233;lectrique absorb&#233;e par le dip&#244;le vaut alors :</p>
+<div class="math-display">$$\boxed{p_{\mathrm{abs}}=u\,i}$$</div>
+<p>Si $p_{\mathrm{abs}}&gt;0$, le dip&#244;le re&#231;oit de l&#39;&#233;nergie &#233;lectrique ; si $p_{\mathrm{abs}}&lt;0$, il en fournit, comme un g&#233;n&#233;rateur.</p>
+<h3>3. Les lois de Kirchhoff</h3>
+<h4>3.1 Loi des nœuds : conservation de la charge</h4>
+<p>Un nœud est un point de jonction de plusieurs branches. Int&#233;grons l&#39;&#233;quation de continuit&#233; sur un petit volume entourant le nœud : la charge $Q$ qu&#39;il contient varie selon</p>
+<div class="math-display">$$\frac{dQ}{dt}+\sum_k i_{k,\mathrm{sortant}}=0.$$</div>
+<p>Dans l&#39;ARQS, un nœud de fils n&#39;accumule pas de charge appr&#233;ciable, $dQ/dt\simeq0$. Il reste la loi des nœuds :</p>
+<div class="math-display">$$\boxed{\sum_k \varepsilon_k i_k=0}$$</div>
+<p>avec $\varepsilon_k=+1$ pour un courant orient&#233; sortant du nœud, $-1$ pour un courant entrant. Les accumulations de charge importantes sont localis&#233;es dans les composants pr&#233;vus pour cela, les condensateurs, et compt&#233;es dans leur loi propre.</p>
+<h4>3.2 Loi des mailles : circulation du champ &#233;lectrique</h4>
+<p>Une maille est un parcours ferm&#233; dans le circuit. La loi de Faraday donne la circulation du champ &#233;lectrique le long de ce parcours :</p>
+<div class="math-display">$$\oint \vec E\cdot d\vec\ell=-\frac{d\Phi_B}{dt}.$$</div>
+<p>La somme des chutes de potentiel le long des composants travers&#233;s est donc &#233;gale &#224; $-d\Phi_B/dt$, o&#249; $\Phi_B$ est le flux magn&#233;tique &#224; travers la maille. Dans le mod&#232;le des circuits localis&#233;s, ce flux est soit n&#233;gligeable, soit confin&#233; &#224; l&#39;int&#233;rieur des bobines, o&#249; il est pris en compte par leur tension aux bornes. La somme des tensions le long d&#39;une maille orient&#233;e est alors nulle :</p>
+<div class="math-display">$$\boxed{\sum_k s_k u_k=0}$$</div>
+<p>avec $s_k=+1$ si l&#39;on traverse le composant en sens inverse de sa fl&#232;che de tension, $s_k=-1$ dans le sens de la fl&#232;che.</p>
+<p>Cette remarque est importante : la loi des mailles n&#39;est pas une loi fondamentale suppl&#233;mentaire. C&#39;est la loi de Faraday, dans l&#39;approximation o&#249; le flux magn&#233;tique variable est localis&#233; dans les composants. Si un flux ext&#233;rieur variable traverse la maille, il faut revenir &#224; $\oint\vec E\cdot d\vec\ell=-d\Phi_B/dt$.</p></div>
+        <p><a href="electromagnetisme.html">← Retour à &#201;lectromagn&#233;tisme</a></p>
+      </section>
+    </main>
+  </body>
+</html>
