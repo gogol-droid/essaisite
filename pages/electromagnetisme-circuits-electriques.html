@@ -22,7 +22,7 @@
         <h1>Circuits &#233;lectriques : des champs aux dip&#244;les</h1>
         <nav class="topic-navigation" aria-label="Navigation de la page"><a href="electromagnetisme.html">← Retour à &#201;lectromagn&#233;tisme</a></nav>
         
-        <div class="topic-content"><h2>Circuits &#233;lectriques : des champs aux dip&#244;les</h2>
+        <div class="topic-content"><h2>Courants et tensions</h2>
 <p>Dans les pages pr&#233;c&#233;dentes, nous avons d&#233;crit les champs $\vec E$ et $\vec B$ en chaque point de l&#39;espace. Un circuit &#233;lectrique demande une description plus simple : un courant dans chaque branche, une tension aux bornes de chaque composant. Il faut d&#39;abord comprendre quand cette simplification est l&#233;gitime.</p>
 <h3>1. L&#39;approximation des r&#233;gimes quasi stationnaires</h3>
 <p>Les perturbations &#233;lectromagn&#233;tiques se propagent &#224; la vitesse $c$. Dans un circuit de taille $L$, le retard de propagation d&#39;un bout &#224; l&#39;autre est de l&#39;ordre de $L/c$. Si les courants et tensions varient sur un temps caract&#233;ristique $T$ beaucoup plus long,</p>
@@ -51,7 +51,70 @@
 <p>La somme des chutes de potentiel le long des composants travers&#233;s est donc &#233;gale &#224; $-d\Phi_B/dt$, o&#249; $\Phi_B$ est le flux magn&#233;tique &#224; travers la maille. Dans le mod&#232;le des circuits localis&#233;s, ce flux est soit n&#233;gligeable, soit confin&#233; &#224; l&#39;int&#233;rieur des bobines, o&#249; il est pris en compte par leur tension aux bornes. La somme des tensions le long d&#39;une maille orient&#233;e est alors nulle :</p>
 <div class="math-display">$$\boxed{\sum_k s_k u_k=0}$$</div>
 <p>avec $s_k=+1$ si l&#39;on traverse le composant en sens inverse de sa fl&#232;che de tension, $s_k=-1$ dans le sens de la fl&#232;che.</p>
-<p>Cette remarque est importante : la loi des mailles n&#39;est pas une loi fondamentale suppl&#233;mentaire. C&#39;est la loi de Faraday, dans l&#39;approximation o&#249; le flux magn&#233;tique variable est localis&#233; dans les composants. Si un flux ext&#233;rieur variable traverse la maille, il faut revenir &#224; $\oint\vec E\cdot d\vec\ell=-d\Phi_B/dt$.</p></div>
+<p>Cette remarque est importante : la loi des mailles n&#39;est pas une loi fondamentale suppl&#233;mentaire. C&#39;est la loi de Faraday, dans l&#39;approximation o&#249; le flux magn&#233;tique variable est localis&#233; dans les composants. Si un flux ext&#233;rieur variable traverse la maille, il faut revenir &#224; $\oint\vec E\cdot d\vec\ell=-d\Phi_B/dt$.</p>
+<hr>
+<h3>4. Les dip&#244;les &#233;l&#233;mentaires</h3>
+<p>Un dip&#244;le est caract&#233;ris&#233; par la relation entre sa tension $u$ et son courant $i$, en convention r&#233;cepteur sauf mention contraire. Quatre mod&#232;les suffisent &#224; d&#233;crire l&#39;essentiel des circuits lin&#233;aires.</p>
+<h4>4.1 La r&#233;sistance</h4>
+<p>Reprenons la loi d&#39;Ohm locale de la page mati&#232;re, $\vec j=\sigma\vec E$, dans un fil homog&#232;ne de longueur $\ell$ et de section $S$. Le champ y est uniforme, $E=u/\ell$, et le courant $i=jS$. Donc :</p>
+<div class="math-display">$$i=\sigma S\,\frac{u}{\ell},\qquad\text{soit}\qquad \boxed{u=Ri},\qquad \boxed{R=\frac{\ell}{\sigma S}=\rho_e\frac{\ell}{S}}$$</div>
+<p>o&#249; $\rho_e=1/\sigma$ est la r&#233;sistivit&#233;. La puissance absorb&#233;e, $p_{\mathrm{abs}}=ui=Ri^2=u^2/R$, est toujours positive : elle est dissip&#233;e en chaleur, c&#39;est l&#39;effet Joule. La r&#233;sistance ne stocke pas d&#39;&#233;nergie, elle la convertit de fa&#231;on irr&#233;versible. En pratique, $R$ d&#233;pend de la temp&#233;rature, et certains composants, thermistances, diodes, ont une caract&#233;ristique $u(i)$ non lin&#233;aire.</p>
+<h4>4.2 Le g&#233;n&#233;rateur</h4>
+<p>Un g&#233;n&#233;rateur convertit une autre forme d&#39;&#233;nergie, chimique dans une pile, m&#233;canique dans un alternateur, en &#233;nergie &#233;lectrique. Sa force &#233;lectromotrice $\mathcal E$ est le travail fourni par unit&#233; de charge par les forces non &#233;lectrostatiques, ou par l&#39;induction dans le cas de l&#39;alternateur.</p>
+<p>Pour un g&#233;n&#233;rateur r&#233;el, on mod&#233;lise les pertes internes par une r&#233;sistance $r$ en s&#233;rie. Si $i_g$ est le courant sortant de la borne $+$, convention g&#233;n&#233;rateur, la tension aux bornes vaut :</p>
+<div class="math-display">$$\boxed{u=\mathcal E-r\,i_g}$$</div>
+<p>&#192; vide, $i_g=0$ et $u=\mathcal E$. En court-circuit, $u=0$ et $i_g=\mathcal E/r$, en g&#233;n&#233;ral destructeur. La puissance convertie est $\mathcal E i_g$, dont $r i_g^2$ est perdue par effet Joule interne et $u i_g$ effectivement fournie au circuit.</p>
+<p>Le g&#233;n&#233;rateur de tension id&#233;al est la limite $r=0$ : il impose $u=\mathcal E$ quel que soit le courant. Sym&#233;triquement, un g&#233;n&#233;rateur de courant id&#233;al impose $i$ quelle que soit la tension.</p>
+<h4>4.3 Le condensateur</h4>
+<p>Un condensateur est form&#233; de deux armatures conductrices s&#233;par&#233;es par un isolant. Lorsqu&#39;on applique une tension $u$, les armatures portent des charges oppos&#233;es $+q$ et $-q$, proportionnelles &#224; $u$ :</p>
+<div class="math-display">$$\boxed{q=Cu}$$</div>
+<p>o&#249; $C$ est la capacit&#233;, en farads. Pour un condensateur plan d&#39;aire $S$, d&#39;&#233;paisseur d&#39;isolant $d$ et de permittivit&#233; $\varepsilon$, le champ entre armatures vaut $E=q/(\varepsilon S)$ et $u=Ed$, d&#39;o&#249; :</p>
+<div class="math-display">$$C=\frac{\varepsilon S}{d}.$$</div>
+<p>En convention r&#233;cepteur, le courant entre par l&#39;armature portant $+q$, donc :</p>
+<div class="math-display">$$\boxed{i=\frac{dq}{dt}=C\frac{du}{dt}}$$</div>
+<p>Aucune charge ne traverse l&#39;isolant : le courant dans les fils correspond &#224; l&#39;accumulation de charge sur les armatures, et la continuit&#233; du courant total est assur&#233;e entre armatures par le courant de d&#233;placement de Maxwell. En r&#233;gime continu &#233;tabli, $du/dt=0$ : le condensateur se comporte comme un circuit ouvert.</p>
+<p>L&#39;&#233;nergie stock&#233;e s&#39;obtient en chargeant progressivement, $dU=u\,dq=q\,dq/C$ :</p>
+<div class="math-display">$$\boxed{U=\frac{q^2}{2C}=\frac12 Cu^2}$$</div>
+<p>Elle est localis&#233;e dans le champ &#233;lectrique entre les armatures.</p>
+<h4>4.4 La bobine</h4>
+<p>Une bobine est un enroulement de fil parcouru par un courant $i$, qui cr&#233;e un flux magn&#233;tique &#224; travers ses propres spires. Le flux totalis&#233;, somme des flux &#224; travers chaque spire, est proportionnel &#224; $i$ :</p>
+<div class="math-display">$$\Psi=Li,$$</div>
+<p>o&#249; $L$ est l&#39;inductance, en henrys. Si $i$ varie, la loi de Faraday produit une force &#233;lectromotrice induite $-\,d\Psi/dt$ qui s&#39;oppose &#224; la variation, loi de Lenz. Pour imposer la variation, le circuit doit fournir aux bornes, en convention r&#233;cepteur :</p>
+<div class="math-display">$$\boxed{u=L\frac{di}{dt}}$$</div>
+<p>En r&#233;gime continu &#233;tabli, $di/dt=0$ : la bobine id&#233;ale se comporte comme un court-circuit. Une bobine r&#233;elle poss&#232;de en plus la r&#233;sistance de son fil.</p>
+<p>Pour un sol&#233;no&#239;de long de $N$ spires, de longueur $\ell$ et de section $S$, le champ int&#233;rieur vaut $B\simeq\mu_0(N/\ell)i$, le flux totalis&#233; $\Psi\simeq NBS$, d&#39;o&#249; :</p>
+<div class="math-display">$$L\simeq\frac{\mu_0N^2S}{\ell}.$$</div>
+<p>Un noyau ferromagn&#233;tique multiplie approximativement $L$ par la perm&#233;abilit&#233; relative du mat&#233;riau. L&#39;&#233;nergie stock&#233;e, obtenue par $p_{\mathrm{abs}}=ui=Li\,di/dt$, est :</p>
+<div class="math-display">$$\boxed{U=\frac12 Li^2}$$</div>
+<p>Elle est localis&#233;e dans le champ magn&#233;tique de la bobine.</p>
+<h4>4.5 R&#233;capitulatif</h4>
+<div class="table-scroll" role="region" aria-label="Tableau" tabindex="0">
+<table><thead><tr>
+<th scope="col">Dip&#244;le</th>
+<th scope="col">Relation en convention r&#233;cepteur</th>
+<th scope="col">&#201;nergie</th>
+<th scope="col">R&#233;gime continu &#233;tabli</th>
+</tr></thead><tbody>
+<tr>
+<td>R&#233;sistance</td>
+<td>$u=Ri$</td>
+<td>dissip&#233;e : $Ri^2$</td>
+<td>$u=Ri$</td>
+</tr>
+<tr>
+<td>Condensateur</td>
+<td>$i=C\,du/dt$</td>
+<td>stock&#233;e : $\tfrac12Cu^2$</td>
+<td>circuit ouvert</td>
+</tr>
+<tr>
+<td>Bobine</td>
+<td>$u=L\,di/dt$</td>
+<td>stock&#233;e : $\tfrac12Li^2$</td>
+<td>court-circuit</td>
+</tr>
+</tbody></table></div>
+<p>La r&#233;sistance dissipe, le condensateur et la bobine stockent, l&#39;un dans le champ &#233;lectrique, l&#39;autre dans le champ magn&#233;tique. C&#39;est l&#39;&#233;change d&#39;&#233;nergie entre ces deux r&#233;servoirs qui produira les oscillations des circuits LC.</p></div>
         <p><a href="electromagnetisme.html">← Retour à &#201;lectromagn&#233;tisme</a></p>
       </section>
     </main>
