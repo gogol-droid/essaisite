@@ -184,7 +184,7 @@ $$\boxed{i(t)=\frac{\mathcal E}{R}\left(1-e^{-t/\tau}\right)},\qquad u_L(t)=\mat
 
 En décroissance libre, générateur retiré, la loi des mailles donne $L\,di/dt+Ri=0$. Si le régime établi était atteint, $i(0)=\mathcal E/R$, donc $i(t)=(\mathcal E/R)e^{-t/\tau}$ et $u_L(t)=-\mathcal E e^{-t/\tau}$.
 
-Le courant s'établit exponentiellement, freiné par la force électromotrice induite dans la bobine. C'est aussi pour cela qu'ouvrir brutalement un circuit inductif produit une surtension : la bobine impose la continuité de son courant, $u_L=L\,di/dt$ devient très grande si l'on force $i$ à s'annuler vite. C'est l'étincelle des interrupteurs, et le principe de la bobine d'allumage. en électronique, on évite l’arc par une diode de roue libre en parallèle sur la bobine, qui offre au courant le chemin de décroissance ; au laboratoire, un GBF en créneau joue le rôle du commutateur, son palier à zéro volt refermant la maille à travers son impédance de sortie.
+Le courant s'établit exponentiellement, freiné par la force électromotrice induite dans la bobine. C'est aussi pour cela qu'ouvrir brutalement un circuit inductif produit une surtension : la bobine impose la continuité de son courant, $u_L=L\,di/dt$ devient très grande si l'on force $i$ à s'annuler vite. C'est l'étincelle des interrupteurs, et le principe de la bobine d'allumage. En électronique, on évite l’arc par une diode de roue libre en parallèle sur la bobine, qui offre au courant le chemin de décroissance ; au laboratoire, un GBF en créneau joue le rôle du commutateur, son palier à zéro volt refermant la maille à travers son impédance de sortie.
 
 ### 5.3 Circuit LC : oscillations libres
 
@@ -266,7 +266,7 @@ La largeur de la résonance, entre les pulsations où $I_0$ tombe à $I_{0,\max}
 
 ![Amplitude réduite du courant, $I_0/(\mathcal E_0/R)$, en fonction de $\omega/\omega_0$, pour $Q=1$, $3$ et $10$. Chaque courbe est normalisée par sa valeur à la résonance : le graphe compare les largeurs, $\Delta\omega=\omega_0/Q$, pas les hauteurs.](../photos/SousPage3Electro_Circuits6.png)
 
-[programme de simulation d'une courbe de résonance RLC](progjava/Resonnance_RLC.html)
+[On peut explorer les ordres de grandeur avec cette simulation](progjava/Resonnance_RLC.html)
 
 ### 6.4 Analogie mécanique
 
@@ -309,3 +309,64 @@ $$\underline{H}(\omega)=\frac{\underline{u}_s}{\underline{u}_e}
 =\frac{1}{1+jRC\omega}.$$
 
 À basse fréquence, $\underline{H}\simeq1$ : le signal passe. À haute fréquence, $|\underline{H}|\simeq1/(RC\omega)$ : le signal est atténué et retardé. La transition se fait à la pulsation de coupure $\omega_c=1/(RC)=1/\tau$, où $|\underline{H}|=1/\sqrt{2}$ et la phase vaut $-\pi/4$. On retrouve la constante de temps du régime transitoire : un circuit lent à se charger est un circuit qui ne suit pas les signaux rapides.
+
+---
+
+## 7. Associations et équivalences
+
+### 7.1 Associations en série et en parallèle
+
+En série, le courant est commun et les tensions s'ajoutent. En parallèle, la tension est commune et les courants s'ajoutent. Pour les résistances :
+
+$$R_{\mathrm{eq}}=\sum_k R_k\quad\text{(série)},\qquad
+\frac{1}{R_{\mathrm{eq}}}=\sum_k\frac{1}{R_k}\quad\text{(parallèle)}.$$
+
+Les bobines sans couplage magnétique entre elles suivent les mêmes règles, avec $L$ à la place de $R$. Les condensateurs font l'inverse : en parallèle les charges s'ajoutent à tension commune, en série la charge est commune et les tensions s'ajoutent, donc
+
+$$C_{\mathrm{eq}}=\sum_k C_k\quad\text{(parallèle)},\qquad
+\frac{1}{C_{\mathrm{eq}}}=\sum_k\frac{1}{C_k}\quad\text{(série)}.$$
+
+En régime sinusoïdal, les mêmes formules valent pour les impédances complexes $\underline{Z}$.
+
+Deux formules reviennent sans cesse. Le diviseur de tension : deux impédances en série, tension aux bornes de $\underline{Z}_2$,
+
+$$\boxed{\underline{u}_2=\underline{u}\,\frac{\underline{Z}_2}{\underline{Z}_1+\underline{Z}_2}}.$$
+
+C'est lui qui a donné la fonction de transfert du filtre RC. Le diviseur de courant : deux branches en parallèle, courant dans la branche $\underline{Z}_1$,
+
+$$\boxed{\underline{i}_1=\underline{i}\,\frac{\underline{Z}_2}{\underline{Z}_1+\underline{Z}_2}}.$$
+
+Attention au croisement : le courant dans une branche est proportionnel à l'impédance de l'autre branche, car le courant préfère le chemin de moindre impédance.
+
+### 7.2 Théorème de Thévenin
+
+Vu de deux bornes, n'importe quel réseau linéaire se comporte comme le générateur réel de la section 4.2 : une source idéale $\mathcal E_{\mathrm{th}}$ en série avec une résistance $R_{\mathrm{th}}$. Sa caractéristique est une droite,
+
+$$\boxed{u=\mathcal E_{\mathrm{th}}-R_{\mathrm{th}}\,i_g},$$
+
+où $i_g$ est le courant sortant de la borne positive. Deux mesures suffisent à déterminer le modèle : $\mathcal E_{\mathrm{th}}$ est la tension à vide entre les bornes, et $R_{\mathrm{th}}$ est la résistance vue entre les bornes quand on éteint les sources indépendantes du réseau, source de tension remplacée par un fil, source de courant par un circuit ouvert.
+
+Exemple : un diviseur formé d'une source $\mathcal E$, d'une résistance $R_1$ en série et d'une résistance $R_2$ entre les bornes de sortie. À vide, le diviseur donne $\mathcal E_{\mathrm{th}}=\mathcal E R_2/(R_1+R_2)$. Sources éteintes, $R_1$ et $R_2$ sont en parallèle vues de la sortie, donc $R_{\mathrm{th}}=R_1R_2/(R_1+R_2)$. Brancher une charge sur la sortie fait chuter la tension exactement comme avec un générateur de résistance interne $R_{\mathrm{th}}$ : c'est pour cela qu'un diviseur de tension ne peut pas alimenter une charge gourmande sans s'écrouler.
+
+En régime sinusoïdal, le même théorème vaut avec une impédance complexe $\underline{Z}_{\mathrm{th}}$ à la place de $R_{\mathrm{th}}$.
+
+### 7.3 Théorème de Norton
+
+Le même réseau peut aussi être représenté par une source de courant idéale $I_N$ en parallèle avec la même résistance $R_{\mathrm{th}}$. Le courant de Norton est le courant de court-circuit entre les bornes,
+
+$$\boxed{I_N=\frac{\mathcal E_{\mathrm{th}}}{R_{\mathrm{th}}}}.$$
+
+Les modèles de Thévenin et de Norton sont équivalents vus de l'extérieur : même caractéristique $u(i_g)$, donc même comportement pour toute charge branchée aux bornes. On choisit celui qui simplifie le calcul, Thévenin pour une charge en série, Norton pour une charge en parallèle.
+
+### 7.4 Adaptation d'impédance
+
+Branchons une charge $R_L$ sur un générateur de Thévenin $\mathcal E_{\mathrm{th}}$, $R_{\mathrm{th}}$. La puissance reçue par la charge vaut
+
+$$P=\frac{\mathcal E_{\mathrm{th}}^2 R_L}{(R_{\mathrm{th}}+R_L)^2}.$$
+
+Elle est maximale pour
+
+$$\boxed{R_L=R_{\mathrm{th}}},\qquad
+P_{\max}=\frac{\mathcal E_{\mathrm{th}}^2}{4R_{\mathrm{th}}}.$$
+
+C'est l'adaptation d'impédance, essentielle quand le signal disponible est faible, antenne, capteur, étage d'entrée : on veut en récupérer le maximum. Mais le rendement n'est alors que de moitié, l'autre moitié de la puissance étant dissipée dans $R_{\mathrm{th}}$. Pour distribuer de l'énergie, on fait l'inverse : $R_{\mathrm{th}}\ll R_L$, tension presque constante et rendement proche de un, au prix d'une puissance très inférieure au maximum théorique. En régime sinusoïdal, l'optimum devient $\underline{Z}_L=\underline{Z}_{\mathrm{th}}^{*}$, conjuguée de l'impédance de Thévenin.
