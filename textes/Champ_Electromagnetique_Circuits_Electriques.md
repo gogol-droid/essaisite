@@ -266,7 +266,7 @@ La largeur de la résonance, entre les pulsations où $I_0$ tombe à $I_{0,\max}
 
 ![Amplitude réduite du courant, $I_0/(\mathcal E_0/R)$, en fonction de $\omega/\omega_0$, pour $Q=1$, $3$ et $10$. Chaque courbe est normalisée par sa valeur à la résonance : le graphe compare les largeurs, $\Delta\omega=\omega_0/Q$, pas les hauteurs.](../photos/SousPage3Electro_Circuits6.png)
 
-[programme de simulation d'une courbe de résonance RLC](../progjava/Resonnance_RLC.html)
+[programme de simulation d'une courbe de résonance RLC](progjava/Resonnance_RLC.html)
 
 ### 6.4 Analogie mécanique
 
