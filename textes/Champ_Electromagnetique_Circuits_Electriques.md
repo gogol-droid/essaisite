@@ -164,15 +164,15 @@ $$\boxed{u(t)=\mathcal E\left(1-e^{-t/\tau}\right)},\qquad i(t)=\frac{\mathcal E
 
 Le condensateur se charge exponentiellement, le courant décroît de même. Après quelques $\tau$, le régime continu est établi : $u=\mathcal E$, $i=0$.
 
-En décharge, on obtient symétriquement $u(t)=u_0e^{-t/\tau}$.
-
 ![En décharge dans $R$, sans générateur, la loi des mailles donne $RC\,du/dt+u=0$, d’où $u(t)=u_0e^{-t/\tau}$. Les deux courbes sont symétriques si le condensateur a été chargé jusqu'à $\mathcal E$ et se décharge depuis $\mathcal E$. Dans les deux cas, $i=(\mathcal E/R)e^{-t/\tau}$](../photos/SousPage3Electro_Circuits4.png)
 
 Le bilan d'énergie de la charge réserve une surprise. Le générateur fournit $\int\mathcal E i\,dt=\mathcal E\Delta q=C\mathcal E^2$. Le condensateur ne stocke que $\tfrac12C\mathcal E^2$. L'autre moitié est dissipée par effet Joule, quelle que soit la valeur de $R$ : diminuer $R$ augmente le courant mais raccourcit la charge d'autant. Si $R$ tend vers zéro, ce sont l'inductance des fils et le rayonnement, négligés dans l'ARQS, qui limitent le courant.
 
-### 5.2 Circuit RL : établissement du courant
+### 5.2 Circuit RL : établissement et décroissance du courant
 
-![Pour le condensateur, $u$ gardait son signe et $i$ s’inverse entre charge et décharge. Pour la bobine, si on la court-circuite sur $R$ après l’établissement du courant, c’est l’inverse : $i$ garde son sens en décroissant, et c’est $u_L$ qui change de signe, $u_L=-Ri$ pendant la décroissance contre $u_L=\mathcal E e^{-t/\tau}$ pendant l’établissement.](../photos/SousPage3Electro_Circuits5.png)
+Les deux montages, établissement puis décroissance libre, sont les suivants :
+
+![Pour le condensateur, $u$ gardait son signe et $i$ s’inverse entre charge et décharge. Pour la bobine, si on retire le générateur et qu’on referme la maille bobine + $R$ sur elle-même après l’établissement du courant, c’est l’inverse : $i$ garde son sens en décroissant, et c’est $u_L$ qui change de signe, $u_L=-Ri$ pendant la décroissance contre $u_L=\mathcal E e^{-t/\tau}$ pendant l’établissement.](../photos/SousPage3Electro_Circuits5.png)
 
 Branchons maintenant $\mathcal E$, $R$ et une bobine $L$ en série. La loi des mailles donne :
 
@@ -182,7 +182,9 @@ La constante de temps est $\tau=L/R$. Si le courant initial est nul :
 
 $$\boxed{i(t)=\frac{\mathcal E}{R}\left(1-e^{-t/\tau}\right)},\qquad u_L(t)=\mathcal E e^{-t/\tau}.$$
 
-Le courant s'établit exponentiellement, freiné par la force électromotrice induite dans la bobine. C'est aussi pour cela qu'ouvrir brutalement un circuit inductif produit une surtension : la bobine impose la continuité de son courant, $u_L=L\,di/dt$ devient très grande si l'on force $i$ à s'annuler vite. C'est l'étincelle des interrupteurs, et le principe de la bobine d'allumage.
+En décroissance libre, générateur retiré, la loi des mailles donne $L\,di/dt+Ri=0$. Si le régime établi était atteint, $i(0)=\mathcal E/R$, donc $i(t)=(\mathcal E/R)e^{-t/\tau}$ et $u_L(t)=-\mathcal E e^{-t/\tau}$.
+
+Le courant s'établit exponentiellement, freiné par la force électromotrice induite dans la bobine. C'est aussi pour cela qu'ouvrir brutalement un circuit inductif produit une surtension : la bobine impose la continuité de son courant, $u_L=L\,di/dt$ devient très grande si l'on force $i$ à s'annuler vite. C'est l'étincelle des interrupteurs, et le principe de la bobine d'allumage. en électronique, on évite l’arc par une diode de roue libre en parallèle sur la bobine, qui offre au courant le chemin de décroissance ; au laboratoire, un GBF en créneau joue le rôle du commutateur, son palier à zéro volt refermant la maille à travers son impédance de sortie.
 
 ### 5.3 Circuit LC : oscillations libres
 
@@ -217,3 +219,65 @@ On mesure la faiblesse de l'amortissement par le facteur de qualité :
 $$\boxed{Q=\frac{\omega_0}{2\delta}=\frac{1}{R}\sqrt{\frac{L}{C}}}$$
 
 Plus $Q$ est grand, plus les oscillations persistent, et plus la résonance du régime sinusoïdal forcé, section suivante, sera aiguë.
+
+---
+
+## 6. Régime sinusoïdal forcé
+
+### 6.1 Notation complexe
+
+Alimentons un circuit linéaire par une source sinusoïdale, $\mathcal E(t)=\mathcal E_0\cos(\omega t)$. Une fois le régime transitoire éteint, toutes les tensions et tous les courants du circuit sont sinusoïdaux de même pulsation $\omega$ : ils ne diffèrent que par leur amplitude et leur phase. On les représente par des amplitudes complexes, soulignées, telles que $i(t)=\mathrm{Re}\left[\underline{i}\,e^{j\omega t}\right]$ avec $\underline{i}=I_0e^{j\varphi_i}$.
+
+L'intérêt est que dériver revient à multiplier par $j\omega$ : si $u=L\,di/dt$, alors $\underline{u}=jL\omega\,\underline{i}$. Les équations différentielles deviennent algébriques.
+
+### 6.2 Impédances
+
+Pour chaque dipôle, on définit l'impédance complexe $\underline{Z}=\underline{u}/\underline{i}$, en convention récepteur. Les relations de la section 4 donnent :
+
+$$\boxed{\underline{Z}_R=R},\qquad
+\boxed{\underline{Z}_L=jL\omega},\qquad
+\boxed{\underline{Z}_C=\frac{1}{jC\omega}=-\frac{j}{C\omega}}.$$
+
+Le module de $\underline{Z}$ donne le rapport des amplitudes, $U_0=|\underline{Z}|I_0$, et son argument donne l'avance de phase de la tension sur le courant. Pour la résistance, tension et courant sont en phase. Pour la bobine, la tension avance de $\pi/2$ sur le courant : il faut d'abord appliquer une tension pour faire croître $i$. Pour le condensateur, la tension retarde de $\pi/2$ : il faut d'abord un courant pour charger les armatures.
+
+Les impédances s'ajoutent en série, et leurs inverses s'ajoutent en parallèle, exactement comme les résistances. Toute l'algèbre des circuits résistifs se transpose donc au régime sinusoïdal, au prix de nombres complexes.
+
+### 6.3 Résonance du circuit RLC série
+
+Pour $R$, $L$, $C$ en série alimentés par $\mathcal E(t)=\mathcal E_0\cos(\omega t)$ :
+
+$$\underline{Z}=R+j\left(L\omega-\frac{1}{C\omega}\right),
+\qquad
+\underline{i}=\frac{\mathcal E_0}{\underline{Z}}.$$
+
+L'amplitude du courant, $I_0=\mathcal E_0/|\underline{Z}|$, est maximale quand la partie imaginaire s'annule, c'est-à-dire à la pulsation propre déjà rencontrée en régime libre :
+
+$$\boxed{\omega_0=\frac{1}{\sqrt{LC}}}.$$
+
+C'est la résonance. L'impédance y est minimale et réelle, $\underline{Z}=R$, le courant est maximal, $I_0=\mathcal E_0/R$, et en phase avec la source. Les tensions aux bornes de la bobine et du condensateur sont égales en amplitude et opposées en phase : elles se compensent exactement. Chacune vaut pourtant
+
+$$U_{L,0}=L\omega_0 I_0=Q\,\mathcal E_0,
+\qquad
+U_{C,0}=\frac{I_0}{C\omega_0}=Q\,\mathcal E_0,$$
+
+où $Q=(1/R)\sqrt{L/C}$ est le facteur de qualité de la section 5.4. Si $Q$ est grand, les tensions internes dépassent largement celle du générateur : c'est la surtension à la résonance, utile dans les circuits accordés, dangereuse si on l'oublie.
+
+La largeur de la résonance, entre les pulsations où $I_0$ tombe à $I_{0,\max}/\sqrt{2}$, vaut $\Delta\omega=R/L=\omega_0/Q$. Le même $Q$ mesure donc trois choses : la persistance des oscillations libres, l'acuité de la résonance, et le rapport de surtension.
+
+### 6.4 Puissance moyenne
+
+La puissance instantanée absorbée par un dipôle, $p(t)=u(t)i(t)$, oscille à la pulsation $2\omega$. Sa moyenne sur une période vaut, avec $\varphi$ l'avance de phase de $u$ sur $i$ :
+
+$$\boxed{\langle p\rangle=\frac12 U_0I_0\cos\varphi
+=U_{\mathrm{eff}}I_{\mathrm{eff}}\cos\varphi}.$$
+
+Le facteur $\cos\varphi$ est le facteur de puissance. Pour une bobine ou un condensateur idéaux, $\varphi=\pm\pi/2$ et la puissance moyenne est nulle : l'énergie fait des allers-retours entre le générateur et le champ magnétique ou électrique, sans dissipation. Seule la partie résistive consomme en moyenne, $\langle p\rangle=\tfrac12 RI_0^2$ pour une résistance parcourue par un courant d'amplitude $I_0$.
+
+### 6.5 Un exemple : le filtre RC passe-bas
+
+Prenons $R$ et $C$ en série, la tension d'entrée aux bornes de l'ensemble, la tension de sortie aux bornes du condensateur. Le diviseur de tension en impédances complexes donne la fonction de transfert :
+
+$$\underline{H}(\omega)=\frac{\underline{u}_s}{\underline{u}_e}
+=\frac{1}{1+jRC\omega}.$$
+
+À basse fréquence, $\underline{H}\simeq1$ : le signal passe. À haute fréquence, $|\underline{H}|\simeq1/(RC\omega)$ : le signal est atténué et retardé. La transition se fait à la pulsation de coupure $\omega_c=1/(RC)=1/\tau$, où $|\underline{H}|=1/\sqrt{2}$ et la phase vaut $-\pi/4$. On retrouve la constante de temps du régime transitoire : un circuit lent à se charger est un circuit qui ne suit pas les signaux rapides.
