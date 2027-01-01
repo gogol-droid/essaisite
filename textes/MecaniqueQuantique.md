@@ -44,8 +44,6 @@ Les expériences d'interférences montrent que la matière et la lumière peuven
 
 La dualité onde-particule ne signifie pas qu'une particule classique serait alternativement une petite bille et une onde matérielle. Elle révèle plutôt les limites de nos représentations classiques.
 
-*Sous-page à développer :* [*Les expériences fondatrices de la physique quantique*]
-
 ---
 
 ## 2. L'état quantique et les probabilités
@@ -89,8 +87,6 @@ Les coefficients complexes $a$ et $b$ sont des amplitudes de probabilité.
 La superposition est l'une des propriétés fondamentales de la mécanique quantique. Elle est à l'origine des phénomènes d'interférences.
 
 Il faut cependant souligner que la superposition dépend de la base choisie : un état qui est une superposition dans une représentation peut être un état propre dans une autre.
-
-*Sous-page à développer :* [*États quantiques, espaces de Hilbert et probabilités*]
 
 ---
 
@@ -142,8 +138,6 @@ $$\Delta x\,\Delta p_x\geq\frac{\hbar}{2}$$
 
 L'incertitude quantique ne traduit pas simplement l'imprécision des instruments de mesure. Elle est une propriété intrinsèque de la structure mathématique des états quantiques.
 
-*Sous-page à développer :* [*Opérateurs, observables et mesure quantique*]
-
 ---
 
 ## 4. La dynamique quantique
@@ -175,8 +169,6 @@ Les énergies accessibles sont déterminées par les valeurs propres de l'Hamilt
 Dans les systèmes liés, les conditions physiques imposées aux fonctions d'onde conduisent souvent à un spectre discret d'énergie.
 
 Cette quantification explique notamment les spectres d'absorption et d'émission des atomes.
-
-*Sous-page à développer :* [*L'équation de Schrödinger et l'évolution temporelle*]
 
 ---
 
@@ -215,8 +207,6 @@ L'étude quantique de l'atome d'hydrogène permet de comprendre l'organisation d
 
 Elle conduit naturellement aux nombres quantiques, au moment cinétique orbital et au spin.
 
-*Sous-page à développer :* [*Applications de l'équation de Schrödinger*]
-
 ---
 
 ## 6. Moment cinétique et spin
@@ -244,8 +234,6 @@ $$\hat S_i=\frac{\hbar}{2}\sigma_i$$
 Ces matrices constituent un outil particulièrement simple pour étudier les systèmes quantiques à deux états.
 
 L'expérience de Stern et Gerlach met en évidence la quantification de la projection du moment cinétique et fournit une illustration expérimentale essentielle de la structure quantique.
-
-*Sous-page à développer :* [*Moment cinétique et spin*]
 
 ---
 
@@ -275,8 +263,6 @@ Cette distinction est à l'origine de propriétés fondamentales de la matière 
 
 Cette distinction permet de comprendre une grande partie de la structure électronique des atomes et des propriétés des solides.
 
-*Sous-page à développer :* [*Bosons, fermions et particules identiques*]
-
 ---
 
 ## 8. Intrication et non-localité quantique
@@ -301,8 +287,6 @@ Cela ne signifie pas que l'on puisse transmettre une information plus vite que l
 
 L'intrication révèle néanmoins une caractéristique profonde de la mécanique quantique : l'état global d'un système composé contient des informations qui ne sont pas réductibles aux états individuels de ses constituants.
 
-*Sous-page à développer :* [*Intrication, paradoxe EPR et inégalités de Bell*]
-
 ---
 
 ## 9. Mesure, décohérence et interprétations
@@ -322,8 +306,6 @@ Elle ne constitue cependant pas, à elle seule, une solution unanimement accept�
 Plusieurs interprétations de la mécanique quantique coexistent : interprétation de Copenhague, mondes multiples, approches à variables cachées, interprétations relationnelles ou informationnelles.
 
 Elles ne modifient pas nécessairement les prédictions expérimentales de la théorie, mais proposent des conceptions différentes de ce que représente l'état quantique.
-
-*Sous-page à développer :* [*Mesure quantique et décohérence*]
 
 ---
 
@@ -361,8 +343,6 @@ La théorie quantique des champs généralise ensuite la description quantique e
 
 Elle constitue le cadre théorique du modèle standard des particules et de la description quantique des interactions fondamentales, à l'exception de la gravitation quantique, qui reste un problème ouvert.
 
-*Développements ultérieurs :* [*Équation de Dirac*] *et* [*Introduction à la théorie quantique des champs*]
-
 ---
 
 ## Conclusion
@@ -380,6 +360,8 @@ La mécanique quantique fournit un cadre mathématique extrêmement puissant pou
 ---
 
 ## Pour approfondir
+
+[Sous-page 1 — Le formalisme quantique](mecanique-quantique-formalisme.html)
 
 Quelques références classiques :
 
