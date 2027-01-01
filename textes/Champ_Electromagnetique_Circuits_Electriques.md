@@ -264,6 +264,9 @@ où $Q=(1/R)\sqrt{L/C}$ est le facteur de qualité de la section 5.4. Si $Q$ est
 
 La largeur de la résonance, entre les pulsations où $I_0$ tombe à $I_{0,\max}/\sqrt{2}$, vaut $\Delta\omega=R/L=\omega_0/Q$. Le même $Q$ mesure donc trois choses : la persistance des oscillations libres, l'acuité de la résonance, et le rapport de surtension.
 
+![Amplitude réduite du courant, $I_0/(\mathcal E_0/R)$, en fonction de $\omega/\omega_0$, pour $Q=1$, $3$ et $10$. Chaque courbe est normalisée par sa valeur à la résonance : le graphe compare les largeurs, $\Delta\omega=\omega_0/Q$, pas les hauteurs.](../photos/SousPage3Electro_Circuits6.png)
+[programme de simulation d'une courbe de resonnance RLC](progjava/resonnance_RLC.html)
+
 ### 6.4 Analogie mécanique
 
 Le circuit RLC série est l'analogue exact de l'oscillateur mécanique forcé étudié dans la page [oscillateur harmonique](mecanique-classique-exemples-oscillateur.html), $m\ddot x+\alpha\dot x+kx=F_0\cos(\omega t)$. En écrivant l'équation du circuit pour la charge $q$ de l'armature repérée, avec $i=\dot q$ :

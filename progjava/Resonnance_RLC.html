@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Résonance du circuit RLC série</title>
+<style>
+  :root {
+    color-scheme: light;
+    --bleu: #2563eb;
+    --rouge: #dc2626;
+    --gris: #64748b;
+    --fond: #f8fafc;
+    --bord: #cbd5e1;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: #fff;
+    color: #0f172a;
+  }
+  .sim {
+    max-width: 920px;
+    margin: 0 auto;
+    padding: 16px;
+  }
+  h1 {
+    font-size: 1.25rem;
+    margin: 0 0 4px;
+  }
+  .intro {
+    margin: 0 0 14px;
+    color: #334155;
+  }
+  .controls {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .control {
+    display: grid;
+    grid-template-columns: 170px 1fr 110px;
+    align-items: center;
+    gap: 12px;
+  }
+  .control label { font-weight: 600; }
+  .control output {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  input[type="range"] {
+    width: 100%;
+    min-height: 32px;
+    accent-color: var(--bleu);
+    cursor: pointer;
+  }
+  canvas {
+    display: block;
+    width: 100%;
+    height: clamp(300px, 55vw, 420px);
+    background: var(--fond);
+    border: 1px solid var(--bord);
+    border-radius: 10px;
+  }
+  .readouts {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 8px;
+    margin-top: 12px;
+  }
+  .card {
+    border: 1px solid var(--bord);
+    border-radius: 8px;
+    padding: 8px 10px;
+    background: #fff;
+  }
+  .card .nom {
+    display: block;
+    color: var(--gris);
+    font-size: 0.82rem;
+  }
+  .card .valeur {
+    display: block;
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  .note {
+    color: #334155;
+    font-size: 0.92rem;
+    margin: 12px 0 0;
+  }
+  @media (max-width: 640px) {
+    .sim { padding: 12px; }
+    .control {
+      grid-template-columns: 1fr auto;
+      gap: 2px 12px;
+    }
+    .control input {
+      grid-column: 1 / -1;
+    }
+    .readouts { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body>
+<main class="sim">
+  <h1>Résonance du circuit RLC série</h1>
+  <p class="intro">Amplitude du courant en fonction de la fréquence, pour une source sinusoïdale d’amplitude ℰ<sub>0</sub> = 1 V. Les curseurs sont logarithmiques.</p>
+
+  <section class="controls" aria-label="Paramètres du circuit">
+    <div class="control">
+      <label for="r">Résistance R</label>
+      <input id="r" type="range" min="0" max="1000" step="1">
+      <output id="rVal" for="r"></output>
+    </div>
+    <div class="control">
+      <label for="l">Inductance L</label>
+      <input id="l" type="range" min="0" max="1000" step="1">
+      <output id="lVal" for="l"></output>
+    </div>
+    <div class="control">
+      <label for="c">Capacité C</label>
+      <input id="c" type="range" min="0" max="1000" step="1">
+      <output id="cVal" for="c"></output>
+    </div>
+  </section>
+
+  <canvas id="plot" role="img" aria-label="Courbe de résonance du courant en fonction de la fréquence"></canvas>
+
+  <section class="readouts" aria-label="Grandeurs calculées">
+    <div class="card"><span class="nom">Fréquence propre f<sub>0</sub></span><span class="valeur" id="f0"></span></div>
+    <div class="card"><span class="nom">Pulsation propre ω<sub>0</sub></span><span class="valeur" id="w0"></span></div>
+    <div class="card"><span class="nom">Facteur de qualité Q</span><span class="valeur" id="q"></span></div>
+    <div class="card"><span class="nom">Courant maximal I<sub>max</sub></span><span class="valeur" id="imax"></span></div>
+    <div class="card"><span class="nom">Bande passante Δf</span><span class="valeur" id="df"></span></div>
+    <div class="card"><span class="nom">Bande passante Δω</span><span class="valeur" id="dw"></span></div>
+    <div class="card"><span class="nom">Fréquences à mi-puissance</span><span class="valeur" id="f12"></span></div>
+    <div class="card"><span class="nom">Tension max. du condensateur</span><span class="valeur" id="ucmax"></span></div>
+  </section>
+
+  <p class="note">L’échelle des fréquences est logarithmique, de f<sub>0</sub>/10 à 10 f<sub>0</sub>. Le trait horizontal en pointillés marque I<sub>max</sub>/√2, entre les deux fréquences à mi-puissance.</p>
+</main>
+
+<script>
+"use strict";
+
+const E0 = 1; // amplitude de la source, en volts
+
+const parametres = {
+  r: { min: 1,    max: 1000, defaut: 10,   unite: "Ω" },
+  l: { min: 1e-5, max: 1,    defaut: 0.01, unite: "H" },
+  c: { min: 1e-10, max: 1e-4, defaut: 1e-6, unite: "F" }
+};
+
+const curseurs = {};
+for (const nom of Object.keys(parametres)) {
+  curseurs[nom] = document.getElementById(nom);
+  const p = parametres[nom];
+  curseurs[nom].value = Math.round(
+    1000 * (Math.log(p.defaut) - Math.log(p.min)) / (Math.log(p.max) - Math.log(p.min))
+  );
+  curseurs[nom].addEventListener("input", mettreAJour);
+}
+
+function valeurCurseur(nom) {
+  const p = parametres[nom];
+  const t = Number(curseurs[nom].value) / 1000;
+  return Math.exp(Math.log(p.min) + t * (Math.log(p.max) - Math.log(p.min)));
+}
+
+function formatNombre(x) {
+  if (!isFinite(x)) return "∞";
+  if (x !== 0 && (Math.abs(x) >= 10000 || Math.abs(x) < 0.001)) {
+    return x.toExponential(2).replace(".", ",").replace("e+", "×10^").replace("e-", "×10^-");
+  }
+  const decimales = Math.abs(x) >= 100 ? 0 : Math.abs(x) >= 10 ? 1 : Math.abs(x) >= 1 ? 2 : 3;
+  return x.toLocaleString("fr-FR", {
+    minimumFractionDigits: 0,
+    maximumFractionDigits: decimales
+  });
+}
+
+function formatSI(x, unite) {
+  const prefixes = [
+    [1e9, "G"], [1e6, "M"], [1e3, "k"], [1, ""],
+    [1e-3, "m"], [1e-6, "µ"], [1e-9, "n"], [1e-12, "p"]
+  ];
+  for (const [facteur, prefixe] of prefixes) {
+    if (Math.abs(x) >= facteur * 0.9995) {
+      return formatNombre(x / facteur) + " " + prefixe + unite;
+    }
+  }
+  return formatNombre(x) + " " + unite;
+}
+
+const canvas = document.getElementById("plot");
+const ctx = canvas.getContext("2d");
+let etat = null;
+
+function calculer() {
+  const R = valeurCurseur("r");
+  const L = valeurCurseur("l");
+  const C = valeurCurseur("c");
+  const w0 = 1 / Math.sqrt(L * C);
+  const f0 = w0 / (2 * Math.PI);
+  const Q = Math.sqrt(L / C) / R;
+  const dw = R / L;
+  const df = dw / (2 * Math.PI);
+  const demi = dw / 2;
+  const racine = Math.sqrt(demi * demi + w0 * w0);
+  const f1 = (-demi + racine) / (2 * Math.PI);
+  const f2 = (demi + racine) / (2 * Math.PI);
+  const imax = E0 / R;
+  return { R, L, C, w0, f0, Q, dw, df, f1, f2, imax, ucmax: Q * E0 };
+}
+
+function courant(f, e) {
+  const w = 2 * Math.PI * f;
+  const reactance = e.L * w - 1 / (e.C * w);
+  return E0 / Math.sqrt(e.R * e.R + reactance * reactance);
+}
+
+function pointsCourbe(e) {
+  const frequences = new Set();
+  const fMin = e.f0 / 10;
+  const fMax = e.f0 * 10;
+
+  // Grille logarithmique régulière.
+  for (let i = 0; i <= 700; i++) {
+    frequences.add(fMin * Math.pow(100, i / 700));
+  }
+
+  // Points resserrés autour du pic, indispensables si Q est grand.
+  // On paramètre par u = Q (f/f0 - f0/f), pour lequel I/I_max = 1/sqrt(1+u^2).
+  for (let i = -240; i <= 240; i++) {
+    const t = i / 240;
+    const u = 30 * Math.sinh(2 * t) / Math.sinh(2);
+    const a = u / e.Q;
+    const rapport = (a + Math.sqrt(a * a + 4)) / 2;
+    const f = e.f0 * rapport;
+    if (f >= fMin && f <= fMax) frequences.add(f);
+  }
+
+  frequences.add(e.f0);
+  if (e.f1 >= fMin) frequences.add(e.f1);
+  if (e.f2 <= fMax) frequences.add(e.f2);
+
+  return [...frequences].sort((a, b) => a - b)
+    .map(f => [f, courant(f, e)]);
+}
+
+function dessiner() {
+  if (!etat) return;
+  const e = etat;
+  const largeur = canvas.clientWidth;
+  const hauteur = canvas.clientHeight;
+  const marge = { gauche: 68, droite: 18, haut: 20, bas: 52 };
+  const x0 = marge.gauche;
+  const x1 = largeur - marge.droite;
+  const y0 = marge.haut;
+  const y1 = hauteur - marge.bas;
+  const fMin = e.f0 / 10;
+  const fMax = e.f0 * 10;
+  const iMaxAxe = e.imax * 1.15;
+
+  const X = f => x0 + (Math.log10(f / fMin) / 2) * (x1 - x0);
+  const Y = i => y1 - (i / iMaxAxe) * (y1 - y0);
+
+  ctx.clearRect(0, 0, largeur, hauteur);
+  ctx.font = "12px system-ui, sans-serif";
+  ctx.lineWidth = 1;
+
+  // Grille verticale et étiquettes de fréquence.
+  const rapports = [0.1, 0.2, 0.5, 1, 2, 5, 10];
+  const rapportsEtiquetes = new Set([0.1, 0.5, 1, 2, 10]);
+  ctx.textAlign = "center";
+  ctx.textBaseline = "top";
+  for (const rapport of rapports) {
+    const f = e.f0 * rapport;
+    const x = X(f);
+    ctx.strokeStyle = rapport === 1 ? "#94a3b8" : "#e2e8f0";
+    ctx.beginPath();
+    ctx.moveTo(x, y0);
+    ctx.lineTo(x, y1);
+    ctx.stroke();
+    if (rapportsEtiquetes.has(rapport)) {
+      ctx.fillStyle = "#334155";
+      ctx.fillText(formatSI(f, "Hz"), x, y1 + 7);
+    }
+  }
+
+  // Grille horizontale et étiquettes de courant.
+  const fractions = [0, 0.25, 0.5, Math.SQRT1_2, 1];
+  ctx.textAlign = "right";
+  ctx.textBaseline = "middle";
+  for (const fraction of fractions) {
+    const i = fraction * e.imax;
+    const y = Y(i);
+    ctx.strokeStyle = "#e2e8f0";
+    ctx.beginPath();
+    ctx.moveTo(x0, y);
+    ctx.lineTo(x1, y);
+    ctx.stroke();
+    ctx.fillStyle = "#334155";
+    ctx.fillText(formatSI(i, "A"), x0 - 7, y);
+  }
+
+  // Axes.
+  ctx.strokeStyle = "#64748b";
+  ctx.beginPath();
+  ctx.moveTo(x0, y0);
+  ctx.lineTo(x0, y1);
+  ctx.lineTo(x1, y1);
+  ctx.stroke();
+
+  ctx.fillStyle = "#0f172a";
+  ctx.textAlign = "center";
+  ctx.textBaseline = "alphabetic";
+  ctx.fillText("fréquence f (échelle logarithmique)", (x0 + x1) / 2, hauteur - 8);
+  ctx.save();
+  ctx.translate(16, (y0 + y1) / 2);
+  ctx.rotate(-Math.PI / 2);
+  ctx.fillText("amplitude du courant I0", 0, 0);
+  ctx.restore();
+
+  // Bande passante à mi-puissance.
+  const yMi = Y(e.imax * Math.SQRT1_2);
+  ctx.strokeStyle = "#64748b";
+  ctx.setLineDash([5, 5]);
+  ctx.beginPath();
+  ctx.moveTo(Math.max(x0, X(e.f1)), yMi);
+  ctx.lineTo(Math.min(x1, X(e.f2)), yMi);
+  ctx.stroke();
+  ctx.setLineDash([]);
+
+  // Courbe.
+  const points = pointsCourbe(e);
+  ctx.beginPath();
+  points.forEach(([f, i], index) => {
+    if (index === 0) ctx.moveTo(X(f), Y(i));
+    else ctx.lineTo(X(f), Y(i));
+  });
+  ctx.strokeStyle = "#2563eb";
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+
+  // Remplissage léger sous la courbe.
+  ctx.lineTo(X(points[points.length - 1][0]), y1);
+  ctx.lineTo(X(points[0][0]), y1);
+  ctx.closePath();
+  ctx.fillStyle = "rgba(37, 99, 235, 0.10)";
+  ctx.fill();
+
+  // Pic de résonance.
+  ctx.beginPath();
+  ctx.arc(X(e.f0), Y(e.imax), 4.5, 0, 2 * Math.PI);
+  ctx.fillStyle = "#dc2626";
+  ctx.fill();
+  ctx.fillStyle = "#0f172a";
+  ctx.textAlign = "center";
+  ctx.textBaseline = "bottom";
+  ctx.fillText("f0", X(e.f0), Y(e.imax) - 8);
+}
+
+function redimensionner() {
+  const dpr = Math.min(window.devicePixelRatio || 1, 2);
+  canvas.width = Math.round(canvas.clientWidth * dpr);
+  canvas.height = Math.round(canvas.clientHeight * dpr);
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  dessiner();
+}
+
+function mettreAJour() {
+  etat = calculer();
+  document.getElementById("rVal").textContent = formatSI(etat.R, "Ω");
+  document.getElementById("lVal").textContent = formatSI(etat.L, "H");
+  document.getElementById("cVal").textContent = formatSI(etat.C, "F");
+  document.getElementById("f0").textContent = formatSI(etat.f0, "Hz");
+  document.getElementById("w0").textContent = formatSI(etat.w0, "rad/s");
+  document.getElementById("q").textContent = formatNombre(etat.Q);
+  document.getElementById("imax").textContent = formatSI(etat.imax, "A");
+  document.getElementById("df").textContent = formatSI(etat.df, "Hz");
+  document.getElementById("dw").textContent = formatSI(etat.dw, "rad/s");
+  document.getElementById("f12").textContent =
+    formatSI(etat.f1, "Hz") + " – " + formatSI(etat.f2, "Hz");
+  document.getElementById("ucmax").textContent = formatSI(etat.ucmax, "V");
+  dessiner();
+}
+
+window.addEventListener("resize", redimensionner);
+mettreAJour();
+redimensionner();
+</script>
+</body>
+</html>
