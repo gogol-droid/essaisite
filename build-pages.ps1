@@ -176,6 +176,20 @@ function Convert-Markdown([string]$content) {
       Write-Paragraph
       $formula = $displayMathMatch.Groups["formula"].Value.Replace("<", "&lt;").Replace(">", "&gt;")
       $result.Add('<div class="math-display">$$' + $formula + '$$</div>')
+    } elseif ($line.Trim() -eq '$$') {
+      Write-List
+      Write-Paragraph
+      $formulaLines = [Collections.Generic.List[string]]::new()
+      $lineIndex++
+      while ($lineIndex -lt $lines.Count -and $lines[$lineIndex].Trim() -ne '$$') {
+        $formulaLines.Add($lines[$lineIndex].Trim())
+        $lineIndex++
+      }
+      if ($lineIndex -ge $lines.Count) {
+        throw "Bloc LaTeX non fermé dans le fichier Markdown."
+      }
+      $formula = ($formulaLines -join "`n").Replace("<", "&lt;").Replace(">", "&gt;")
+      $result.Add('<div class="math-display">$$' + $formula + '$$</div>')
     } else {
       $imageMatch = [Regex]::Match($line.Trim(), '^!\[(?<alt>[^\]]+)\]\((?<path>\.\./photos/(?<file>[A-Za-z0-9._-]+\.png))\)$')
       if ($imageMatch.Success) {
