@@ -151,6 +151,7 @@ $links
             <li><a href="progjava/random_walk.html">Simulation locale : marche aléatoire</a></li>
             <li><a href="progjava/Binet.html">Simulation locale : orbites gravitationnelles</a></li>
             <li><a href="progjava/resonance.html">Simulation locale : phénomène de résonance</a></li>
+            <li><a href="progjava/Resonnance_RLC.html">Simulation locale : courbee de résonance RLC</a></li>
             <li><a href="progjava/tableau_periodique.html">Simulation locale : tableau périodique</a></li>
             <li><a href="progjava/Equilibre_reaction.html">Simulation locale : équilibre chimique</a></li>
             <li><a href="progjava/gazpiston.html">Simulation locale : équilibre thermodynamique entre deux gaz</a></li>
