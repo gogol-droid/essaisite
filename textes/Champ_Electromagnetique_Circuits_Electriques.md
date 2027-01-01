@@ -264,7 +264,31 @@ où $Q=(1/R)\sqrt{L/C}$ est le facteur de qualité de la section 5.4. Si $Q$ est
 
 La largeur de la résonance, entre les pulsations où $I_0$ tombe à $I_{0,\max}/\sqrt{2}$, vaut $\Delta\omega=R/L=\omega_0/Q$. Le même $Q$ mesure donc trois choses : la persistance des oscillations libres, l'acuité de la résonance, et le rapport de surtension.
 
-### 6.4 Puissance moyenne
+### 6.4 Analogie mécanique
+
+Le circuit RLC série est l'analogue exact de l'oscillateur mécanique forcé étudié dans la page [oscillateur harmonique](mecanique-classique-exemples-oscillateur.html), $m\ddot x+\alpha\dot x+kx=F_0\cos(\omega t)$. En écrivant l'équation du circuit pour la charge $q$ de l'armature repérée, avec $i=\dot q$ :
+
+$$L\ddot q+R\dot q+\frac{q}{C}=\mathcal E_0\cos(\omega t).$$
+
+La correspondance terme à terme est :
+
+| Mécanique | Circuit RLC |
+| --- | --- |
+| Déplacement $x$ | Charge $q$ |
+| Vitesse $\dot x$ | Courant $i$ |
+| Masse $m$ | Inductance $L$ |
+| Frottement visqueux $\alpha$ | Résistance $R$ |
+| Raideur $k$ | Inverse de capacité $1/C$ |
+| Force appliquée $F$ | Force électromotrice $\mathcal E$ |
+| Quantité de mouvement $m\dot x$ | Flux totalisé $Li$ |
+| Énergie cinétique $\tfrac12 m\dot x^2$ | Énergie magnétique $\tfrac12 Li^2$ |
+| Énergie potentielle $\tfrac12 kx^2$ | Énergie électrique $q^2/(2C)$ |
+
+La pulsation propre $\omega_0=\sqrt{k/m}$ devient $1/\sqrt{LC}$, et le coefficient d'amortissement $\gamma=\alpha/(2m)$ de la page mécanique correspond au $\delta=R/(2L)$ de la section 5.4. L'impédance mécanique, rapport de la force à la vitesse, $\alpha+j(m\omega-k/\omega)$, correspond de même à $\underline{Z}=R+j(L\omega-1/(C\omega))$.
+
+Une nuance de lecture : la page mécanique trace l'amplitude du déplacement $X(\omega)$, dont le maximum est légèrement décalé sous $\omega_0$, à $\omega_r=\sqrt{\omega_0^2-2\gamma^2}$. L'analogue électrique du déplacement est la charge $q$, ou la tension du condensateur $u_C=q/C$ : leur amplitude culmine aussi légèrement sous $\omega_0$. En revanche le courant $i$, analogue de la vitesse, culmine exactement à $\omega_0$, comme la vitesse de l'oscillateur mécanique. C'est pour cela que la résonance en courant de la section précédente est centrée sur $\omega_0$ alors que le pic de déplacement de la page mécanique ne l'est pas tout à fait.
+
+### 6.5 Puissance moyenne
 
 La puissance instantanée absorbée par un dipôle, $p(t)=u(t)i(t)$, oscille à la pulsation $2\omega$. Sa moyenne sur une période vaut, avec $\varphi$ l'avance de phase de $u$ sur $i$ :
 
@@ -273,7 +297,7 @@ $$\boxed{\langle p\rangle=\frac12 U_0I_0\cos\varphi
 
 Le facteur $\cos\varphi$ est le facteur de puissance. Pour une bobine ou un condensateur idéaux, $\varphi=\pm\pi/2$ et la puissance moyenne est nulle : l'énergie fait des allers-retours entre le générateur et le champ magnétique ou électrique, sans dissipation. Seule la partie résistive consomme en moyenne, $\langle p\rangle=\tfrac12 RI_0^2$ pour une résistance parcourue par un courant d'amplitude $I_0$.
 
-### 6.5 Un exemple : le filtre RC passe-bas
+### 6.6 Un exemple : le filtre RC passe-bas
 
 Prenons $R$ et $C$ en série, la tension d'entrée aux bornes de l'ensemble, la tension de sortie aux bornes du condensateur. Le diviseur de tension en impédances complexes donne la fonction de transfert :
 
