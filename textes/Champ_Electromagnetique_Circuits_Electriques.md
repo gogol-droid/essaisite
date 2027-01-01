@@ -150,8 +150,9 @@ Lorsqu'on branche ou débranche un circuit, les tensions et courants ne prennent
 
 ### 5.1 Circuit RC : charge et décharge
 
-Les deux montages, charge puis décharge, sont les suivants.
-![La boucle bleue indique le sens de parcours choisi pour la loi des mailles, arbitraire et indépendant du sens du courant. $i$ est réorienté dans le sens réel entre les deux schémas, pour rester positif. En décharge, le condensateur n’est donc plus en convention récepteur, d’où le signe moins dans $i=-C\,du/dt$.](../photos/SousPage3Electro_Circuits3.png)
+Les deux montages, charge puis décharge, sont les suivants:
+
+![La boucle bleue indique le sens de parcours choisi pour la loi des mailles, arbitraire. $i$ est réorienté dans le sens réel entre les deux schémas, pour rester positif. En décharge, le condensateur n’est donc plus en convention récepteur, d’où le signe moins dans $i=-C\,du/dt$.](../photos/SousPage3Electro_Circuits3.png)
 
 Branchons en série un générateur idéal $\mathcal E$, une résistance $R$ et un condensateur $C$ initialement déchargé. La loi des mailles donne, avec $u$ la tension du condensateur et $i=C\,du/dt$ :
 
@@ -165,11 +166,13 @@ Le condensateur se charge exponentiellement, le courant décroît de même. Apr�
 
 En décharge, on obtient symétriquement $u(t)=u_0e^{-t/\tau}$.
 
-![En décharge dans $R$, sans générateur, la loi des mailles donne $RC\,du/dt+u=0$, d’où $u(t)=u_0e^{-t/\tau}$. Les deux corbes sont symétrique si le condensateur a été chargé jusqu'à $\mathcal E$ et se décharge depuis $\mathcal E$. $i(t)$ a la même forme décroissante dans les deux cas, $i=(\mathcal E/R)e^{-t/\tau}$](../photos/SousPage3Electro_Circuits4.png)
+![En décharge dans $R$, sans générateur, la loi des mailles donne $RC\,du/dt+u=0$, d’où $u(t)=u_0e^{-t/\tau}$. Les deux courbes sont symétriques si le condensateur a été chargé jusqu'à $\mathcal E$ et se décharge depuis $\mathcal E$. Dans les deux cas, $i=(\mathcal E/R)e^{-t/\tau}$](../photos/SousPage3Electro_Circuits4.png)
 
 Le bilan d'énergie de la charge réserve une surprise. Le générateur fournit $\int\mathcal E i\,dt=\mathcal E\Delta q=C\mathcal E^2$. Le condensateur ne stocke que $\tfrac12C\mathcal E^2$. L'autre moitié est dissipée par effet Joule, quelle que soit la valeur de $R$ : diminuer $R$ augmente le courant mais raccourcit la charge d'autant. Si $R$ tend vers zéro, ce sont l'inductance des fils et le rayonnement, négligés dans l'ARQS, qui limitent le courant.
 
 ### 5.2 Circuit RL : établissement du courant
+
+![Pour le condensateur, $u$ gardait son signe et $i$ s’inverse entre charge et décharge. Pour la bobine, si on la court-circuite sur $R$ après l’établissement du courant, c’est l’inverse : $i$ garde son sens en décroissant, et c’est $u_L$ qui change de signe, $u_L=-Ri$ pendant la décroissance contre $u_L=\mathcal E e^{-t/\tau}$ pendant l’établissement.](../photos/SousPage3Electro_Circuits5.png)
 
 Branchons maintenant $\mathcal E$, $R$ et une bobine $L$ en série. La loi des mailles donne :
 
