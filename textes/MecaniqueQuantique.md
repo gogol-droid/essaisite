@@ -362,6 +362,7 @@ La mécanique quantique fournit un cadre mathématique extrêmement puissant pou
 ## Pour approfondir
 
 [Sous-page 1 — Le formalisme quantique](mecanique-quantique-formalisme.html)
+[Sous-page 2 — Dynamique quantique](mecanique-quantique-dynamique.html)
 
 Quelques références classiques :
 
